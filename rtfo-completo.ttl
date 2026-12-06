@@ -275234,9 +275234,9 @@ d:Pub_Chapter_29 a owl:NamedIndividual,
         "Ontologia Real-To-Fictional (RTFO)"@it ;
     vann:preferredNamespacePrefix "rtfo" ;
     vann:preferredNamespaceUri "https://w3id.org/rtfo/ontology#" ;
-    rdfs:comment "Complete file (rtfo-completo.ttl): the structure (as in rtfo-struttura.owl) and all the population: research data, Grasso's apparatus, mentions of entities in the texts and the inferences of rules R0–R7. The named graphs of data/rtfo-data-derived.trig are merged; the stage of each attribution is given by rtfo:inStage, and attributions inherited by persistence (R7) have rtfo:inferredByPersistence true."@en,
+    rdfs:comment "Complete file (rtfo-completo.ttl): the structure (as in rtfo-struttura.owl) and all the population: research data, Grasso's apparatus, mentions of entities in the texts and derived links. The stage of each attribution is given by rtfo:inStage; attributions inherited by persistence have rtfo:inferredByPersistence true."@en,
         "Term identifiers (https://w3id.org/rtfo/ontology#…) are stable across versions; each version has its own versionIRI (https://w3id.org/rtfo/ontology/<version>)."@en,
-        "File completo (rtfo-completo.ttl): la struttura (come rtfo-struttura.owl) e tutto il popolamento: dati di ricerca, apparato di Grasso, menzioni delle entità nei testi e inferenze delle regole R0–R7. I grafi nominati di data/rtfo-data-derived.trig sono uniti; lo stadio di ogni attribuzione è dato da rtfo:inStage, e le attribuzioni ereditate per persistenza (R7) hanno rtfo:inferredByPersistence true."@it,
+        "File completo (rtfo-completo.ttl): la struttura (come rtfo-struttura.owl) e tutto il popolamento: dati di ricerca, apparato di Grasso, menzioni delle entità nei testi e collegamenti dedotti. Lo stadio di ogni attribuzione è dato da rtfo:inStage; le attribuzioni ereditate per persistenza hanno rtfo:inferredByPersistence true."@it,
         "Gli identificativi dei termini (https://w3id.org/rtfo/ontology#…) restano stabili fra le versioni; ogni versione ha un proprio versionIRI (https://w3id.org/rtfo/ontology/<versione>)."@it ;
     rdfs:seeAlso <https://github.com/giu-arena/RTFO> ;
     owl:priorVersion <https://w3id.org/rtfo/ontology/1.0> ;
