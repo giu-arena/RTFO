@@ -3115,20 +3115,6 @@ d:ER_Discovery_victim_dA__E_Edition1950a a owl:NamedIndividual,
     rtfo:inStage d:E_Edition1950a ;
     rtfo:inferredByPersistence true .
 
-d:ER_Discovery_victim_dA__E_Edition1950b a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) [source: app_XII_35] (Second edition, Einaudi, October 1950 (base text of Grasso 2020 and Oscar 2021), inherited by persistence)"@en,
-        "la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) [fonte: Apparato, cap. XII] (Seconda edizione, Einaudi, ottobre 1950 (testo base di Grasso 2020 e Oscar 2021), ereditata per persistenza)"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    prov:wasDerivedFrom d:ER_Discovery_victim_dA ;
-    rtfo:assignsRelationPropertyOfType d:eventVictim ;
-    rtfo:hasObject d:RepublicanSpies_fictional ;
-    rtfo:hasSource d:app_XII_35 ;
-    rtfo:hasSubject d:DiscoveryCorpses_fictional ;
-    rtfo:inStage d:E_Edition1950b ;
-    rtfo:inferredByPersistence true .
-
 d:ER_FateOfSantaBody_participant_Nuto a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the fate of the murdered woman's body (Santa) — has participant — Nuto [source: passage «Ci pensò Baracca. Fece tagliare tant…]"@en,
@@ -3313,6 +3299,40 @@ d:ER_Hearing_agent a owl:NamedIndividual,
     rtfo:hasSubject d:HearingOfNuto_fictional ;
     rtfo:inStage d:E_Appunti_API10,
         d:E_Edition1950b .
+
+d:ER_Hearing_place_final__E_Edition1950a a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the narrator hears of Nuto the musician — takes place at — Oakland (California) (First edition, Einaudi, April 1950, inherited by persistence)"@en,
+        "il narratore sente parlare di Nuto musicante — si svolge a — Oakland (California) (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    prov:wasDerivedFrom d:ER_Hearing_place_final ;
+    rtfo:assignsRelationPropertyOfType d:eventPlace ;
+    rtfo:hasObject d:Oakland_fictional ;
+    rtfo:hasSource d:TC_III_Oakland,
+        d:TextChunk_10,
+        d:TextualUnit_8,
+        d:app_II_231 ;
+    rtfo:hasSubject d:HearingOfNuto_fictional ;
+    rtfo:inStage d:E_Edition1950a ;
+    rtfo:inferredByPersistence true .
+
+d:ER_Hearing_place_final__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the narrator hears of Nuto the musician — takes place at — Oakland (California) (Typescript dA (FE 16), inherited by persistence)"@en,
+        "il narratore sente parlare di Nuto musicante — si svolge a — Oakland (California) (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    prov:wasDerivedFrom d:ER_Hearing_place_final ;
+    rtfo:assignsRelationPropertyOfType d:eventPlace ;
+    rtfo:hasObject d:Oakland_fictional ;
+    rtfo:hasSource d:TC_III_Oakland,
+        d:TextChunk_10,
+        d:TextualUnit_8,
+        d:app_II_231 ;
+    rtfo:hasSubject d:HearingOfNuto_fictional ;
+    rtfo:inStage d:E_Typescript_FE16RomanziIV ;
+    rtfo:inferredByPersistence true .
 
 d:ER_IreneArturo_participant_Arturo a owl:NamedIndividual,
         rtfo:EventRelation ;
@@ -6637,7 +6657,7 @@ d:Split_Angiolina a owl:NamedIndividual,
         d:Silvia_fictional .
 
 d:Split_Mentina a owl:NamedIndividual,
-        rtfo:FictionalTransformation ;
+        rtfo:RealToFictionalTransformation ;
     rdfs:label "transfer: Mentina Roggero → Nuto and Valino"@en,
         "trasferimento: Mentina Roggero → Nuto e Valino"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
@@ -7157,16 +7177,27 @@ d:TME_Body_ending a owl:NamedIndividual,
 
 d:TME_BubbioMan_origin a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
-    rdfs:label "alteration: the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Cassinasco → the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Bubbio"@en,
-        "alterazione: l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — origin — viene da Cassinasco → l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — origin — viene da Bubbio"@it ;
+    rdfs:label "alteration: the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Canelli → the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Bubbio"@en,
+        "alterazione: l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Canelli → l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Bubbio"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     crm:P16_used_specific_object d:app_III_62 ;
-    rdfs:comment "In A la patria del messaggero cambia due volte in interlinea: Cassinasco → Canelli → Bubbio (SR_BubbioMan_Canelli_A è lo stadio intermedio). Anche nell'abbozzo in calce al cap. I «a Canelli» cede il posto («alla Mora»): Grasso spiega che Canelli deve restare «la porta del mondo» per Anguilla (p. XVIII)."@it ;
+    rdfs:comment "Secondo passaggio in A: Canelli → Bubbio (il primo, Cassinasco → Canelli, è TME_BubbioMan_origin_Cassinasco). Anche nell'abbozzo in calce al cap. I «a Canelli» cede il posto («alla Mora»): Grasso spiega che Canelli deve restare «la porta del mondo» per Anguilla (p. XVIII)."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
     rtfo:hasOperationType op:alteration ;
     rtfo:modifiesAttribution d:SR_BubbioMan_Bubbio ;
-    rtfo:overridesAttribution d:SR_BubbioMan_Canelli_A,
-        d:SR_BubbioMan_Cassinasco_A .
+    rtfo:overridesAttribution d:SR_BubbioMan_Canelli_A .
+
+d:TME_BubbioMan_origin_Cassinasco a owl:NamedIndividual,
+        rtfo:TextModificationEvent ;
+    rdfs:label "alteration: the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Cassinasco → the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Canelli"@en,
+        "alterazione: l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Cassinasco → l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Canelli"@it ;
+    crm:P14_carried_out_by d:CesarePavese ;
+    crm:P16_used_specific_object d:app_III_62 ;
+    rdfs:comment "Primo passaggio in A, in interlinea: Cassinasco (prima penna) → Canelli (seconda penna); poi Canelli → Bubbio (TME_BubbioMan_origin)."@it ;
+    rtfo:carriedOutBy d:CesarePavese ;
+    rtfo:hasOperationType op:alteration ;
+    rtfo:modifiesAttribution d:SR_BubbioMan_Canelli_A ;
+    rtfo:overridesAttribution d:SR_BubbioMan_Cassinasco_A .
 
 d:TME_BuonConsiglio_g11_g12 a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
@@ -7293,14 +7324,14 @@ d:TME_DV_place a owl:NamedIndividual,
 
 d:TME_Discovery_victim_dA a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
-    rdfs:label "retention: the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) → the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X)"@en,
-        "mantenimento: la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) → la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X)"@it ;
+    rdfs:label "retention: the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) [typescript] → the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) [1950 print]"@en,
+        "mantenimento: la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) [dattiloscritto] → la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) [stampa 1950]"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
-    rdfs:comment "Il dattiloscritto conferma e rafforza l'identità delle vittime come spie repubblichine."@it ;
+    rdfs:comment "Il dattiloscritto rafforza l'identità delle vittime come spie repubblichine («hanno fatto davvero la spia»); la stampa la mantiene."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
     rtfo:hasOperationType op:retention ;
-    rtfo:modifiesAttribution d:ER_Discovery_victim_dA ;
-    rtfo:overridesAttribution d:ER_Discovery_victim_final .
+    rtfo:modifiesAttribution d:ER_Discovery_victim_final ;
+    rtfo:overridesAttribution d:ER_Discovery_victim_dA .
 
 d:TME_Discovery_victims a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
@@ -99235,6 +99266,20 @@ d:deriv_Draft_9_TextChunk_10 a owl:NamedIndividual,
     rtfo:hasSource d:Arena2025 ;
     rtfo:hasSubject d:TextChunk_10 .
 
+d:deriv_Draft_I_incipitII_TC_II_Angelo a owl:NamedIndividual,
+        rtfo:DerivationAssignment ;
+    rdfs:label "passage «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (ch. II) — derives from — draft of the incipit of ch. II, at the foot of ch. I of A"@en,
+        "passo «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (cap. II) — deriva da — abbozzo dell'incipit del cap. II, in calce al cap. I di A"@it ;
+    hico:hasInterpretationCriterion crit:criticalInterpretation ;
+    crm:P140_assigned_attribute_to d:TC_II_Angelo ;
+    crm:P141_assigned d:Draft_I_incipitII ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P17_was_motivated_by d:Arena2025 ;
+    rtfo:hasNote "L'abbozzo fa scendere il narratore «all'albergo della Posta»; il cap. II lo fa scendere all'albergo dell'Angelo: stesso arrivo in paese, nome dell'albergo cambiato."@it ;
+    rtfo:hasObject d:Draft_I_incipitII ;
+    rtfo:hasSource d:Arena2025 ;
+    rtfo:hasSubject d:TC_II_Angelo .
+
 d:deriv_JE_19490412_Man_Chapter_18 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
     rdfs:label "chapter XVIII (manuscript A) — derives from — Il mestiere di vivere, 12 aprile 1949"@en,
@@ -100638,16 +100683,16 @@ d:socialRelation a owl:NamedIndividual,
 
 <https://w3id.org/rtfo/graph/derivato/R0> a owl:NamedIndividual,
         prov:Entity ;
-    dcterms:description "Triples inferred by rules R0 (2488 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R0 (2488 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R0 (2493 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R0 (2493 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
 
 <https://w3id.org/rtfo/graph/derivato/R1> a owl:NamedIndividual,
         prov:Entity ;
-    dcterms:description "Triples inferred by rules R1 (88 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R1 (88 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R1 (90 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R1 (90 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
@@ -100702,24 +100747,16 @@ d:socialRelation a owl:NamedIndividual,
 
 <https://w3id.org/rtfo/graph/derivato/R7/E_Edition1950a> a owl:NamedIndividual,
         prov:Entity ;
-    dcterms:description "Attributions by Giuseppe Arena inherited by persistence (rule R7, defeasible closed-world inference): 184 triples."@en,
-        "Attribuzioni di Giuseppe Arena ereditate per persistenza (regola R7, inferenza rivedibile a mondo chiuso): 184 triple."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
-
-<https://w3id.org/rtfo/graph/derivato/R7/E_Edition1950b> a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Attributions by Giuseppe Arena inherited by persistence (rule R7, defeasible closed-world inference): 12 triples."@en,
-        "Attribuzioni di Giuseppe Arena ereditate per persistenza (regola R7, inferenza rivedibile a mondo chiuso): 12 triple."@it ;
+    dcterms:description "Attributions by Giuseppe Arena inherited by persistence (rule R7, defeasible closed-world inference): 199 triples."@en,
+        "Attribuzioni di Giuseppe Arena ereditate per persistenza (regola R7, inferenza rivedibile a mondo chiuso): 199 triple."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
 
 <https://w3id.org/rtfo/graph/derivato/R7/E_Typescript_FE16RomanziIV> a owl:NamedIndividual,
         prov:Entity ;
-    dcterms:description "Attributions by Giuseppe Arena inherited by persistence (rule R7, defeasible closed-world inference): 128 triples."@en,
-        "Attribuzioni di Giuseppe Arena ereditate per persistenza (regola R7, inferenza rivedibile a mondo chiuso): 128 triple."@it ;
+    dcterms:description "Attributions by Giuseppe Arena inherited by persistence (rule R7, defeasible closed-world inference): 143 triples."@en,
+        "Attribuzioni di Giuseppe Arena ereditate per persistenza (regola R7, inferenza rivedibile a mondo chiuso): 143 triple."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
@@ -106959,29 +106996,6 @@ d:ER_Genoa_place_notes a owl:NamedIndividual,
     rtfo:hasSubject d:FlightToGenoa_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
 
-d:ER_Hearing_place_final a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the narrator hears of Nuto the musician — takes place at — Oakland (California)"@en,
-        "il narratore sente parlare di Nuto musicante — si svolge a — Oakland (California)"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:HearingOfNuto_fictional ;
-    crm:P141_assigned d:Oakland_fictional ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:eventPlace ;
-    crm:P17_was_motivated_by d:TC_III_Oakland,
-        d:TextChunk_10,
-        d:TextualUnit_8 ;
-    rtfo:assignsRelationPropertyOfType d:eventPlace ;
-    rtfo:hasNote "Seconda penna dell'annotazione («a Oakland») e cap. III."@it ;
-    rtfo:hasObject d:Oakland_fictional ;
-    rtfo:hasSource d:TC_III_Oakland,
-        d:TextChunk_10,
-        d:TextualUnit_8 ;
-    rtfo:hasSubject d:HearingOfNuto_fictional ;
-    rtfo:inStage d:E_Appunti_API10,
-        d:E_Edition1950b ;
-    rtfo:sourceLocus "app. II.231; cap. III" .
-
 d:ER_Hearing_place_notes1 a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the narrator hears of Nuto the musician — takes place at — Cassinasco"@en,
@@ -107893,24 +107907,6 @@ d:SR_Anguilla_wealthy a owl:NamedIndividual,
     rtfo:hasSource d:TC_IV_soldi ;
     rtfo:hasSubject d:Anguilla_fictional ;
     rtfo:inStage d:E_Edition1950b .
-
-d:SR_BubbioMan_Canelli_A a owl:NamedIndividual,
-        rtfo:StateRelation ;
-    rdfs:label "the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Canelli"@en,
-        "l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Canelli"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:BubbioMan_fictional ;
-    crm:P141_assigned d:origin_Canelli ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:origin ;
-    crm:P17_was_motivated_by d:app_III_62 ;
-    rtfo:assignsRelationPropertyOfType d:origin ;
-    rtfo:hasNote "A, cap. III, seconda penna: «da Canelli»."@it ;
-    rtfo:hasObject d:origin_Canelli ;
-    rtfo:hasSource d:app_III_62 ;
-    rtfo:hasSubject d:BubbioMan_fictional ;
-    rtfo:inStage d:E_Manuscript_API10 ;
-    rtfo:sourceLocus "app. III.62" .
 
 d:SR_BubbioMan_Cassinasco_A a owl:NamedIndividual,
         rtfo:StateRelation ;
@@ -150480,6 +150476,23 @@ d:ER_Body_cremation_notes a owl:NamedIndividual,
     rtfo:hasSubject d:FateOfSantaBody_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
 
+d:ER_Discovery_victim_dA a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) [source: app_XII_35]"@en,
+        "la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) [fonte: Apparato, cap. XII]"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:DiscoveryCorpses_fictional ;
+    crm:P141_assigned d:RepublicanSpies_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventVictim ;
+    crm:P17_was_motivated_by d:app_XII_35 ;
+    rtfo:assignsRelationPropertyOfType d:eventVictim ;
+    rtfo:hasNote "Il dattiloscritto aggiunge che i due «hanno fatto davvero la spia»."@it ;
+    rtfo:hasObject d:RepublicanSpies_fictional ;
+    rtfo:hasSource d:app_XII_35 ;
+    rtfo:hasSubject d:DiscoveryCorpses_fictional ;
+    rtfo:inStage d:E_Typescript_FE16RomanziIV .
+
 d:ER_Discovery_victim_final a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) [source: passage «C'era che uno, scassando un incolto…]"@en,
@@ -151078,6 +151091,24 @@ d:SR_Anguilla_prov_dA a owl:NamedIndividual,
     rtfo:inStage d:E_Edition1950b,
         d:E_Typescript_FE16RomanziIV ;
     rtfo:sourceLocus "Grasso 2020, apparato II.191, X.54, XI.113 (dA), I.43 e I.53 (A)" .
+
+d:SR_BubbioMan_Canelli_A a owl:NamedIndividual,
+        rtfo:StateRelation ;
+    rdfs:label "the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Canelli"@en,
+        "l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Canelli"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:BubbioMan_fictional ;
+    crm:P141_assigned d:origin_Canelli ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:origin ;
+    crm:P17_was_motivated_by d:app_III_62 ;
+    rtfo:assignsRelationPropertyOfType d:origin ;
+    rtfo:hasNote "A, cap. III, seconda penna: «da Canelli»."@it ;
+    rtfo:hasObject d:origin_Canelli ;
+    rtfo:hasSource d:app_III_62 ;
+    rtfo:hasSubject d:BubbioMan_fictional ;
+    rtfo:inStage d:E_Manuscript_API10 ;
+    rtfo:sourceLocus "app. III.62" .
 
 d:SR_Gisella_Nizza_A a owl:NamedIndividual,
         rtfo:StateRelation ;
@@ -213284,23 +213315,6 @@ d:ER_Courtship_Irene_final a owl:NamedIndividual,
         d:E_Manuscript_API10 ;
     rtfo:sourceLocus "cap. XXIX" .
 
-d:ER_Discovery_victim_dA a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) [source: app_XII_35]"@en,
-        "la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) [fonte: Apparato, cap. XII]"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:DiscoveryCorpses_fictional ;
-    crm:P141_assigned d:RepublicanSpies_fictional ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:eventVictim ;
-    crm:P17_was_motivated_by d:app_XII_35 ;
-    rtfo:assignsRelationPropertyOfType d:eventVictim ;
-    rtfo:hasNote "Il dattiloscritto aggiunge che i due «hanno fatto davvero la spia»."@it ;
-    rtfo:hasObject d:RepublicanSpies_fictional ;
-    rtfo:hasSource d:app_XII_35 ;
-    rtfo:hasSubject d:DiscoveryCorpses_fictional ;
-    rtfo:inStage d:E_Typescript_FE16RomanziIV .
-
 d:ER_FestaLontana_A a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — has participant — the Serafina"@en,
@@ -213316,6 +213330,32 @@ d:ER_FestaLontana_A a owl:NamedIndividual,
     rtfo:hasSource d:app_XIX_80 ;
     rtfo:hasSubject d:FestaLontana_fictional ;
     rtfo:inStage d:E_Manuscript_API10 .
+
+d:ER_Hearing_place_final a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the narrator hears of Nuto the musician — takes place at — Oakland (California)"@en,
+        "il narratore sente parlare di Nuto musicante — si svolge a — Oakland (California)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:HearingOfNuto_fictional ;
+    crm:P141_assigned d:Oakland_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventPlace ;
+    crm:P17_was_motivated_by d:TC_III_Oakland,
+        d:TextChunk_10,
+        d:TextualUnit_8,
+        d:app_II_231 ;
+    rtfo:assignsRelationPropertyOfType d:eventPlace ;
+    rtfo:hasNote "Seconda penna dell'annotazione («a Oakland») e cap. III."@it ;
+    rtfo:hasObject d:Oakland_fictional ;
+    rtfo:hasSource d:TC_III_Oakland,
+        d:TextChunk_10,
+        d:TextualUnit_8,
+        d:app_II_231 ;
+    rtfo:hasSubject d:HearingOfNuto_fictional ;
+    rtfo:inStage d:E_Appunti_API10,
+        d:E_Edition1950b,
+        d:E_Manuscript_API10 ;
+    rtfo:sourceLocus "app. II.231; cap. III" .
 
 d:ER_Lodging_place_final a owl:NamedIndividual,
         rtfo:EventRelation ;
@@ -214063,30 +214103,26 @@ d:Zone_frag2_API10292 a owl:NamedIndividual,
     crm:P3_has_note "XV. Il giro dei lavori. / Gente varia. Le donne / in casa. Servitori e / Signorine. L'inverno. / Prima volta che entro / nelle sale."@it ;
     rtfo:isPhysicalPartOf d:Page_API10292 .
 
-d:app_II_231 a owl:NamedIndividual,
+d:app_XII_35 a owl:NamedIndividual,
         cao:VariationUnit,
         rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus, ch. II: reading of A"@en,
-        "Apparato II.231: «tornato»"@it,
-        "Apparato, cap. II: lezione di A"@it ;
-    crm:P3_has_note "tornato] tornato apposta con tornato in interl. sotto venuto cass. Nel marg. inf. sono presenti una scaletta ricopiata e integrata tra gli appunti preparatori, per cui cfr. Appendice II, 8, e un’annotazione: 1Dello 2Di Nuto musicante sentii parlare a 1Cassinasco 2Oakland" ;
-    cao:hasBaseReading d:rdg_app_II_231_T ;
-    cao:hasReading d:rdg_app_II_231_1,
-        d:rdg_app_II_231_2,
-        d:rdg_app_II_231_3,
-        d:rdg_app_II_231_4,
-        d:rdg_app_II_231_5,
-        d:rdg_app_II_231_6,
-        d:rdg_app_II_231_7,
-        d:rdg_app_II_231_8,
-        d:rdg_app_II_231_T ;
+    rdfs:label "Apparatus XII.35: «Probabilmente questi due hanno fatto davvero la spia…»"@en,
+        "Apparato XII.35: «Probabilmente questi due hanno fatto davvero la spia…»"@it,
+        "Apparato, cap. XII"@it ;
+    crm:P3_has_note "Probabilmente… spia…] 1manca A 2dA = T (davvero] agg. in interl. sup. la spia] su le spie)" ;
+    cao:hasBaseReading d:rdg_app_XII_35_T ;
+    cao:hasReading d:rdg_app_XII_35_1,
+        d:rdg_app_XII_35_2,
+        d:rdg_app_XII_35_3,
+        d:rdg_app_XII_35_4,
+        d:rdg_app_XII_35_T ;
     rtfo:apparatusWarning "ordine delle lezioni da verificare sull'edizione"@it ;
-    rtfo:hasNote "È l'annotazione TextualUnit_8; Grasso la registra nell'apparato del cap. II."@it ;
+    rtfo:hasTextContent "Probabilmente questi due hanno fatto davvero la spia… [manca A; agg. dA]" ;
     rtfo:inStage d:E_Manuscript_API10,
         d:E_Typescript_FE16RomanziIV ;
-    rtfo:isOnPage d:Page_API1022 ;
-    rtfo:isWithin d:Pub_Chapter_2 ;
-    rtfo:lemma "tornato" .
+    rtfo:isOnPage d:Page_API10108 ;
+    rtfo:isWithin d:Pub_Chapter_12 ;
+    rtfo:lemma "Probabilmente questi due hanno fatto davvero la spia…" .
 
 d:app_XVI_64 a owl:NamedIndividual,
         cao:VariationUnit,
@@ -266302,27 +266338,6 @@ d:WritingMedium a crm:E55_Type,
     rdfs:label "writing medium"@en,
         "strumento di scrittura"@it .
 
-d:app_XII_35 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus XII.35: «Probabilmente questi due hanno fatto davvero la spia…»"@en,
-        "Apparato XII.35: «Probabilmente questi due hanno fatto davvero la spia…»"@it,
-        "Apparato, cap. XII"@it ;
-    crm:P3_has_note "Probabilmente… spia…] 1manca A 2dA = T (davvero] agg. in interl. sup. la spia] su le spie)" ;
-    cao:hasBaseReading d:rdg_app_XII_35_T ;
-    cao:hasReading d:rdg_app_XII_35_1,
-        d:rdg_app_XII_35_2,
-        d:rdg_app_XII_35_3,
-        d:rdg_app_XII_35_4,
-        d:rdg_app_XII_35_T ;
-    rtfo:apparatusWarning "ordine delle lezioni da verificare sull'edizione"@it ;
-    rtfo:hasTextContent "Probabilmente questi due hanno fatto davvero la spia… [manca A; agg. dA]" ;
-    rtfo:inStage d:E_Manuscript_API10,
-        d:E_Typescript_FE16RomanziIV ;
-    rtfo:isOnPage d:Page_API10108 ;
-    rtfo:isWithin d:Pub_Chapter_12 ;
-    rtfo:lemma "Probabilmente questi due hanno fatto davvero la spia…" .
-
 d:app_XIV_140 a owl:NamedIndividual,
         cao:VariationUnit,
         rtfo:ApparatusEntry ;
@@ -266533,8 +266548,8 @@ rtfo:RealCity a owl:Class ;
 rtfo:SymbolicRelation a owl:Class ;
     rdfs:label "Symbolic attribution"@en,
         "Attribuzione simbolica"@it ;
-    rdfs:comment "Links an entity to a symbolic meaning."@en,
-        "Collega un'entità a un significato simbolico."@it ;
+    rdfs:comment "Links a passage (an expression, lrmoo:F2) to a symbolic meaning."@en,
+        "Collega un passo (un'espressione, lrmoo:F2) a un significato simbolico."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom lrmoo:F2_Expression ;
@@ -266543,8 +266558,8 @@ rtfo:SymbolicRelation a owl:Class ;
             owl:allValuesFrom rtfo:Symbol ;
             owl:onProperty rtfo:hasObject ],
         rtfo:InterpretativeRelation ;
-    skos:definition "Links an entity to a symbolic meaning."@en,
-        "Collega un'entità a un significato simbolico."@it .
+    skos:definition "Links a passage (an expression, lrmoo:F2) to a symbolic meaning."@en,
+        "Collega un passo (un'espressione, lrmoo:F2) a un significato simbolico."@it .
 
 op:textual a skos:ConceptScheme ;
     dcterms:description "Operations on the text are the four reading types of the Critical Apparatus Ontology, used with their IRIs: addition, deletion, correction (substitution), transposition."@en,
@@ -267245,19 +267260,6 @@ d:SymbolicAssignment a owl:NamedIndividual,
     rdfs:label "symbolic assignment"@en,
         "attribuzione di simbolo"@it .
 
-d:TC_III_Oakland a owl:NamedIndividual,
-        rtfo:TextChunk ;
-    rdfs:label "passage «avevamo una stanza in un vicolo di Oakland…» (ch. III)"@en,
-        "passo «avevamo una stanza in un vicolo di Oakland…» (cap. III)"@it ;
-    rtfo:hasTextContent "avevamo una stanza in un vicolo di Oakland […] Fu una di quelle notti che sentii raccontare di Nuto. Da un uomo che veniva da Bubbio." ;
-    rtfo:inStage d:E_Edition1950b ;
-    rtfo:isPassageOf d:Pub_Chapter_3 ;
-    rtfo:refersTo d:BubbioMan_fictional,
-        d:Bubbio_fictional,
-        d:HearingOfNuto_fictional,
-        d:Nuto_fictional,
-        d:Oakland_fictional .
-
 d:TC_XII_maestra a owl:NamedIndividual,
         rtfo:TextChunk ;
     rdfs:label "passage «Poi passò la maestra – una donnetta con…» (ch. XII)"@en,
@@ -267766,6 +267768,11 @@ d:PianaSantoStefano_real a owl:NamedIndividual,
         "la Piana di Santo Stefano Belbo, sulla strada per Canelli (falegnameria Scaglione)"@it ;
     rtfo:isRealAnalogOf d:Salto_fictional .
 
+d:RepublicanSpies_fictional a owl:NamedIndividual,
+        rtfo:FictionalCharacter ;
+    rdfs:label "the two Republican spies (ch. X)"@en,
+        "le due spie repubblichine (cap. X)"@it .
+
 d:ResistenzaLanghe_real a owl:NamedIndividual,
         rtfo:HistoricalEvent ;
     rdfs:label "the Resistance in the Langhe (1943–1945)"@en,
@@ -267854,6 +267861,31 @@ d:UnknownPlace a owl:NamedIndividual,
         rtfo:FictionalPlace ;
     rdfs:label "unidentified place"@en,
         "luogo non identificato"@it .
+
+d:app_II_231 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus, ch. II: reading of A"@en,
+        "Apparato II.231: «tornato»"@it,
+        "Apparato, cap. II: lezione di A"@it ;
+    crm:P3_has_note "tornato] tornato apposta con tornato in interl. sotto venuto cass. Nel marg. inf. sono presenti una scaletta ricopiata e integrata tra gli appunti preparatori, per cui cfr. Appendice II, 8, e un’annotazione: 1Dello 2Di Nuto musicante sentii parlare a 1Cassinasco 2Oakland" ;
+    cao:hasBaseReading d:rdg_app_II_231_T ;
+    cao:hasReading d:rdg_app_II_231_1,
+        d:rdg_app_II_231_2,
+        d:rdg_app_II_231_3,
+        d:rdg_app_II_231_4,
+        d:rdg_app_II_231_5,
+        d:rdg_app_II_231_6,
+        d:rdg_app_II_231_7,
+        d:rdg_app_II_231_8,
+        d:rdg_app_II_231_T ;
+    rtfo:apparatusWarning "ordine delle lezioni da verificare sull'edizione"@it ;
+    rtfo:hasNote "È l'annotazione TextualUnit_8; Grasso la registra nell'apparato del cap. II."@it ;
+    rtfo:inStage d:E_Manuscript_API10,
+        d:E_Typescript_FE16RomanziIV ;
+    rtfo:isOnPage d:Page_API1022 ;
+    rtfo:isWithin d:Pub_Chapter_2 ;
+    rtfo:lemma "tornato" .
 
 d:app_XXIV_76 a owl:NamedIndividual,
         cao:VariationUnit,
@@ -268192,12 +268224,6 @@ d:NutoWife_fictional a owl:NamedIndividual,
     rdfs:label "Nuto's wife"@en,
         "la moglie di Nuto"@it .
 
-d:Oakland_fictional a owl:NamedIndividual,
-        rtfo:FictionalCity ;
-    rdfs:label "Oakland (California)"@en,
-        "Oakland (California)"@it ;
-    skos:hiddenLabel "Oakland"@it .
-
 d:Orto_fictional a owl:NamedIndividual,
         rtfo:FictionalPlace ;
     rdfs:label "the Orto"@en,
@@ -268276,22 +268302,18 @@ d:Remo_fictional a owl:NamedIndividual,
     skos:hiddenLabel "Remo"@it ;
     rtfo:hasNote "Romanzo, cap. XXVI: «con Guido, con Remo, con Cerreti e tutti gli altri», «nel cantiere di Remo avessero trovato» (apparato XXVI.116, XXVI.152)."@it .
 
-d:RepublicanSpies_fictional a owl:NamedIndividual,
-        rtfo:FictionalCharacter ;
-    rdfs:label "the two Republican spies (ch. X)"@en,
-        "le due spie repubblichine (cap. X)"@it .
-
-d:TC_II_Angelo a owl:NamedIndividual,
+d:TC_III_Oakland a owl:NamedIndividual,
         rtfo:TextChunk ;
-    rdfs:label "passage «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (ch. II)"@en,
-        "passo «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (cap. II)"@it ;
-    rtfo:hasTextContent "Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del paese" ;
+    rdfs:label "passage «avevamo una stanza in un vicolo di Oakland…» (ch. III)"@en,
+        "passo «avevamo una stanza in un vicolo di Oakland…» (cap. III)"@it ;
+    rtfo:hasTextContent "avevamo una stanza in un vicolo di Oakland […] Fu una di quelle notti che sentii raccontare di Nuto. Da un uomo che veniva da Bubbio." ;
     rtfo:inStage d:E_Edition1950b ;
-    rtfo:isPassageOf d:Pub_Chapter_2 ;
-    rtfo:refersTo d:AlbergoAngelo_fictional,
-        d:AlbergoPosta_real,
-        d:Anguilla_fictional,
-        d:Lodging_fictional .
+    rtfo:isPassageOf d:Pub_Chapter_3 ;
+    rtfo:refersTo d:BubbioMan_fictional,
+        d:Bubbio_fictional,
+        d:HearingOfNuto_fictional,
+        d:Nuto_fictional,
+        d:Oakland_fictional .
 
 d:TC_I_ritorno a owl:NamedIndividual,
         rtfo:TextChunk ;
@@ -268449,6 +268471,17 @@ rtfo:CompleteExpression a owl:Class ;
         rtfo:PhysicalSupport ;
     skos:definition "Expression realising the whole work (manuscript, typescript, printed edition): complete, not necessarily final. Whether it is a manuscript, a typescript or a print follows from the manifestation that embodies it (lrmoo:R4_embodies). In v1.0: DefinitiveExpression, with subclasses ManuscriptVersion, TypescriptVersion and PrintedVersion."@en,
         "Espressione che realizza l'opera per intero (manoscritto, dattiloscritto, edizione a stampa), compiuta ma non necessariamente definitiva. Se si tratta di un manoscritto, di un dattiloscritto o di una stampa si ricava dalla manifestazione che la incorpora (lrmoo:R4_embodies). Nella v1.0: DefinitiveExpression, con le sottoclassi ManuscriptVersion, TypescriptVersion e PrintedVersion."@it .
+
+rtfo:FictionalTransformation a owl:Class ;
+    rdfs:label "Fictional transformation"@en,
+        "Trasformazione finzionale"@it ;
+    rdfs:comment "Genetic operation on fictional entities or on their attributions: split, merge, trait transfer, displacement, return, renaming."@en,
+        "Operazione genetica su entità finzionali o sulle loro attribuzioni: scissione, fusione, trasferimento di tratto, dislocazione, ritorno, rinominazione."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:GeneticOperation ;
+    owl:disjointWith rtfo:TextualOperation ;
+    skos:definition "Genetic operation on fictional entities or on their attributions: split, merge, trait transfer, displacement, return, renaming."@en,
+        "Operazione genetica su entità finzionali o sulle loro attribuzioni: scissione, fusione, trasferimento di tratto, dislocazione, ritorno, rinominazione."@it .
 
 rtfo:Sketch a owl:Class ;
     rdfs:label "Sketch"@en,
@@ -268669,24 +268702,6 @@ d:Virgilia_fictional a owl:NamedIndividual,
         "la Virgilia"@it ;
     skos:hiddenLabel "Virgilia"@it .
 
-d:app_III_62 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus, ch. III: reading of A"@en,
-        "Apparato III.62: «Bubbio»"@it,
-        "Apparato, cap. III: lezione di A"@it ;
-    crm:P3_has_note "Bubbio] in interl. sopra 1Cassinasco 2Canelli cass." ;
-    cao:hasBaseReading d:rdg_app_III_62_T ;
-    cao:hasReading d:rdg_app_III_62_1,
-        d:rdg_app_III_62_2,
-        d:rdg_app_III_62_3,
-        d:rdg_app_III_62_4,
-        d:rdg_app_III_62_T ;
-    rtfo:inStage d:E_Manuscript_API10 ;
-    rtfo:isOnPage d:Page_API1025 ;
-    rtfo:isWithin d:Pub_Chapter_3 ;
-    rtfo:lemma "Bubbio" .
-
 rtfo:FictionalCity a owl:Class ;
     rdfs:label "Fictional town"@en,
         "Centro abitato finzionale"@it ;
@@ -268696,17 +268711,6 @@ rtfo:FictionalCity a owl:Class ;
     rdfs:subClassOf rtfo:FictionalPlace ;
     skos:definition "Town of the storyworld."@en,
         "Centro abitato del mondo narrativo."@it .
-
-rtfo:FictionalTransformation a owl:Class ;
-    rdfs:label "Fictional transformation"@en,
-        "Trasformazione finzionale"@it ;
-    rdfs:comment "Genetic operation on fictional entities or on their attributions: split, merge, trait transfer, displacement, return, renaming."@en,
-        "Operazione genetica su entità finzionali o sulle loro attribuzioni: scissione, fusione, trasferimento di tratto, dislocazione, ritorno, rinominazione."@it ;
-    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
-    rdfs:subClassOf rtfo:GeneticOperation ;
-    owl:disjointWith rtfo:TextualOperation ;
-    skos:definition "Genetic operation on fictional entities or on their attributions: split, merge, trait transfer, displacement, return, renaming."@en,
-        "Operazione genetica su entità finzionali o sulle loro attribuzioni: scissione, fusione, trasferimento di tratto, dislocazione, ritorno, rinominazione."@it .
 
 rtfo:Trait a owl:Class ;
     rdfs:label "Trait"@en,
@@ -268753,6 +268757,12 @@ d:Nora_fictional a owl:NamedIndividual,
         "Nora, la donna di Oakland (cap. III)"@it ;
     skos:hiddenLabel "Nora"@it ;
     rtfo:hasNote "Romanzo, cap. III: «come Nora e gli avventori mi facevano paura» (apparato III.126, III.159)."@it .
+
+d:Oakland_fictional a owl:NamedIndividual,
+        rtfo:FictionalCity ;
+    rdfs:label "Oakland (California)"@en,
+        "Oakland (California)"@it ;
+    skos:hiddenLabel "Oakland"@it .
 
 d:OldWomanDeath_fictional a owl:NamedIndividual,
         rtfo:FictionalEvent ;
@@ -268887,6 +268897,24 @@ d:ValinoViolence_fictional a owl:NamedIndividual,
         "il Valino frusta le donne e Cinto"@it ;
     rtfo:hasFictionalParticipant d:Valino_fictional .
 
+d:app_III_62 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus, ch. III: reading of A"@en,
+        "Apparato III.62: «Bubbio»"@it,
+        "Apparato, cap. III: lezione di A"@it ;
+    crm:P3_has_note "Bubbio] in interl. sopra 1Cassinasco 2Canelli cass." ;
+    cao:hasBaseReading d:rdg_app_III_62_T ;
+    cao:hasReading d:rdg_app_III_62_1,
+        d:rdg_app_III_62_2,
+        d:rdg_app_III_62_3,
+        d:rdg_app_III_62_4,
+        d:rdg_app_III_62_T ;
+    rtfo:inStage d:E_Manuscript_API10 ;
+    rtfo:isOnPage d:Page_API1025 ;
+    rtfo:isWithin d:Pub_Chapter_3 ;
+    rtfo:lemma "Bubbio" .
+
 d:mfn_emphasis a crm:E55_Type,
         owl:NamedIndividual ;
     rdfs:label "emphasis"@en,
@@ -268990,16 +269018,6 @@ d:CourtshipArturo_fictional a owl:NamedIndividual,
         d:Gisella_fictional,
         d:Irene_fictional ;
     rtfo:hasStoryTime d:TS_story_CourtshipArturo .
-
-d:HearingOfNuto_fictional a owl:NamedIndividual,
-        rtfo:FictionalEvent ;
-    rdfs:label "the narrator hears of Nuto the musician"@en,
-        "il narratore sente parlare di Nuto musicante"@it ;
-    rtfo:fictionallyTookPlaceIn d:Cassinasco_fictional,
-        d:Oakland_fictional ;
-    rtfo:hasFictionalParticipant d:Anguilla_fictional,
-        d:Nuto_fictional ;
-    rtfo:hasStoryTime d:TS_story_HearingOfNuto .
 
 d:JournalEntry_3 a owl:NamedIndividual,
         rtfo:JournalEntry ;
@@ -269121,6 +269139,19 @@ d:PigKilling_fictional a owl:NamedIndividual,
         d:Matteo_fictional,
         d:Santina_fictional ;
     rtfo:hasStoryTime d:TS_story_PigKilling .
+
+d:TC_II_Angelo a owl:NamedIndividual,
+        rtfo:TextChunk ;
+    rdfs:label "passage «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (ch. II)"@en,
+        "passo «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (cap. II)"@it ;
+    rtfo:evolvesFrom d:Draft_I_incipitII ;
+    rtfo:hasTextContent "Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del paese" ;
+    rtfo:inStage d:E_Edition1950b ;
+    rtfo:isPassageOf d:Pub_Chapter_2 ;
+    rtfo:refersTo d:AlbergoAngelo_fictional,
+        d:AlbergoPosta_real,
+        d:Anguilla_fictional,
+        d:Lodging_fictional .
 
 d:TC_XIX_festa a owl:NamedIndividual,
         rtfo:TextChunk ;
@@ -269337,22 +269368,6 @@ In First Order Logic:
     rdfs:range lrmoo:F2_Expression ;
     rdfs:subPropertyOf crm:P130_shows_features_of ;
     owl:inverseOf lrmoo:R76i_has_derivative .
-
-d:Draft_I_incipitII a owl:NamedIndividual,
-        rtfo:Draft ;
-    rdfs:label "Draft: dell'incipit del cap. II, in calce al cap. I di A"@en,
-        "Abbozzo dell'incipit del cap. II, in calce al cap. I di A"@it ;
-    rtfo:hasNote "L'abbozzo non ha data: si colloca tra l'inizio del cap. I (18 settembre) e la data del cap. II (20 settembre)."@it,
-        "Trascrizione di Grasso 2020, Introduzione, p. XVIII; nello stesso abbozzo «alla Mora» è aggiunto sotto «a Canelli» cassato."@it ;
-    rtfo:hasTextContent "Ma quest'anno qualcosa è successo. Ci sono venuto per la festa d'agosto e mi sono piantato sulla piazza del paese, all'albergo della Posta." ;
-    rtfo:hasWritingDate d:TS_Draft_I_incipitII ;
-    rtfo:inStage d:E_Manuscript_API10 ;
-    rtfo:isAnnotatedIn d:Page_API1011 ;
-    rtfo:isPassageOf d:Man_Chapter_1 ;
-    rtfo:refersTo d:AlbergoAngelo_fictional,
-        d:AlbergoPosta_fictional,
-        d:AlbergoPosta_real,
-        d:Lodging_fictional .
 
 d:HistoricalSource_2 a owl:NamedIndividual,
         rtfo:Testimony ;
@@ -269579,6 +269594,16 @@ d:Cassinasco_fictional a owl:NamedIndividual,
     rdfs:label "Cassinasco"@en,
         "Cassinasco"@it ;
     skos:hiddenLabel "Cassinasco"@it .
+
+d:HearingOfNuto_fictional a owl:NamedIndividual,
+        rtfo:FictionalEvent ;
+    rdfs:label "the narrator hears of Nuto the musician"@en,
+        "il narratore sente parlare di Nuto musicante"@it ;
+    rtfo:fictionallyTookPlaceIn d:Cassinasco_fictional,
+        d:Oakland_fictional ;
+    rtfo:hasFictionalParticipant d:Anguilla_fictional,
+        d:Nuto_fictional ;
+    rtfo:hasStoryTime d:TS_story_HearingOfNuto .
 
 d:Man_Chapter_31 a owl:NamedIndividual,
         rtfo:Chapter ;
@@ -270081,6 +270106,23 @@ d:CintoMagic_fictional a owl:NamedIndividual,
         d:Cinto_fictional ;
     rtfo:hasStoryTime d:TS_story_CintoMagic .
 
+d:Draft_I_incipitII a owl:NamedIndividual,
+        rtfo:Draft ;
+    rdfs:label "Draft of the incipit of ch. II, at the foot of ch. I of A"@en,
+        "Abbozzo dell'incipit del cap. II, in calce al cap. I di A"@it ;
+    rtfo:evolvesTo d:TC_II_Angelo ;
+    rtfo:hasNote "L'abbozzo non ha data: si colloca tra l'inizio del cap. I (18 settembre) e la data del cap. II (20 settembre)."@it,
+        "Trascrizione di Grasso 2020, Introduzione, p. XVIII; nello stesso abbozzo «alla Mora» è aggiunto sotto «a Canelli» cassato."@it ;
+    rtfo:hasTextContent "Ma quest'anno qualcosa è successo. Ci sono venuto per la festa d'agosto e mi sono piantato sulla piazza del paese, all'albergo della Posta." ;
+    rtfo:hasWritingDate d:TS_Draft_I_incipitII ;
+    rtfo:inStage d:E_Manuscript_API10 ;
+    rtfo:isAnnotatedIn d:Page_API1011 ;
+    rtfo:isPassageOf d:Man_Chapter_1 ;
+    rtfo:refersTo d:AlbergoAngelo_fictional,
+        d:AlbergoPosta_fictional,
+        d:AlbergoPosta_real,
+        d:Lodging_fictional .
+
 d:Man_Chapter_10 a owl:NamedIndividual,
         rtfo:Chapter ;
     rdfs:label "chapter X (manuscript A)"@en,
@@ -270174,19 +270216,16 @@ d:Return_fictional a owl:NamedIndividual,
     rtfo:hasStoryTime d:TS_story_Return ;
     rtfo:isFictionalAnalogOf d:SoggiorniSantoStefano_real .
 
-d:TextChunk_10 a owl:NamedIndividual,
-        rtfo:TextChunk ;
-    rdfs:label "passage «Di Nuto musicante avevo avuto notizie fresche addirittura…» (ch. III)"@en,
-        "passo «Di Nuto musicante avevo avuto notizie fresche addirittura…» (cap. III)"@it ;
-    rtfo:evolvesFrom d:Draft_9 ;
-    rtfo:hasTextContent "Di Nuto musicante avevo avuto notizie fresche addirittura in America – quanti anni fa? – quando ancora non pensavo a tornare, quando avevo mollato la squadra ferrovieri e di stazione in stazione ero arrivato in California e vedendo quelle lunghe colline sotto il sole avevo detto: «Sono a casa»." ;
-    rtfo:inStage d:E_Edition1950b ;
-    rtfo:isPassageOf d:Pub_Chapter_3 ;
-    rtfo:refersTo d:America_fictional,
-        d:Anguilla_fictional,
-        d:HearingOfNuto_fictional,
-        d:Nuto_fictional,
-        d:Oakland_fictional .
+d:derivazione a owl:NamedIndividual,
+        prov:Activity ;
+    rdfs:label "Application of the RTFO derivation rules"@en,
+        "Applicazione delle regole di derivazione RTFO"@it ;
+    prov:endedAtTime "2026-12-06T16:10:52+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-06T16:07:22+00:00"^^xsd:dateTime ;
+    prov:used g:apparato-grasso,
+        g:rtfo,
+        <https://w3id.org/rtfo/rules/rtfo-rules.ru> ;
+    prov:wasAssociatedWith d:GiuseppeArena .
 
 rtfo:ChapterPlan a owl:Class ;
     rdfs:label "Chapter plan"@en,
@@ -270462,34 +270501,6 @@ d:biographicalSimilarity a owl:NamedIndividual,
     rdfs:label "biographical similarity"@en,
         "somiglianza biografica"@it .
 
-d:derivazione a owl:NamedIndividual,
-        prov:Activity ;
-    rdfs:label "Application of the RTFO derivation rules"@en,
-        "Applicazione delle regole di derivazione RTFO"@it ;
-    prov:endedAtTime "2026-12-06T15:45:52+00:00"^^xsd:dateTime ;
-    prov:startedAtTime "2026-12-06T15:41:28+00:00"^^xsd:dateTime ;
-    prov:used g:apparato-grasso,
-        g:rtfo,
-        <https://w3id.org/rtfo/rules/rtfo-rules.ru> ;
-    prov:wasAssociatedWith d:GiuseppeArena .
-
-rtfo:RealToFictionalTransformation a owl:Class ;
-    rdfs:label "Real-to-fictional transformation"@en,
-        "Trasposizione dal reale al finzionale"@it ;
-    rdfs:comment "Fictional transformation that starts from an attribution about a real entity."@en,
-        "Trasformazione finzionale che parte da un'attribuzione su un'entità reale."@it ;
-    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
-    rdfs:subClassOf rtfo:FictionalTransformation ;
-    owl:disjointWith rtfo:TextModificationEvent ;
-    skos:definition "Fictional transformation that starts from an attribution about a real entity."@en,
-        "Trasformazione finzionale che parte da un'attribuzione su un'entità reale."@it .
-
-d:E_Edition1950a a owl:NamedIndividual,
-        rtfo:CompleteExpression ;
-    rdfs:label "First edition, Einaudi, April 1950"@en,
-        "Prima edizione, Einaudi, aprile 1950"@it ;
-    rtfo:evolvesFrom d:E_Typescript_FE16RomanziIV .
-
 d:Elvira_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "signora Elvira, the stepmother"@en,
@@ -270657,6 +270668,47 @@ d:TU_298v_utensili a owl:NamedIndividual,
     rtfo:isAnnotatedIn d:Page_API10298v ;
     rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
     rtfo:refersTo d:Valino_fictional .
+
+d:TextChunk_10 a owl:NamedIndividual,
+        rtfo:TextChunk ;
+    rdfs:label "passage «Di Nuto musicante avevo avuto notizie fresche addirittura…» (ch. III)"@en,
+        "passo «Di Nuto musicante avevo avuto notizie fresche addirittura…» (cap. III)"@it ;
+    rtfo:evolvesFrom d:Draft_9 ;
+    rtfo:hasTextContent "Di Nuto musicante avevo avuto notizie fresche addirittura in America – quanti anni fa? – quando ancora non pensavo a tornare, quando avevo mollato la squadra ferrovieri e di stazione in stazione ero arrivato in California e vedendo quelle lunghe colline sotto il sole avevo detto: «Sono a casa»." ;
+    rtfo:inStage d:E_Edition1950b ;
+    rtfo:isPassageOf d:Pub_Chapter_3 ;
+    rtfo:refersTo d:America_fictional,
+        d:Anguilla_fictional,
+        d:HearingOfNuto_fictional,
+        d:Nuto_fictional,
+        d:Oakland_fictional .
+
+g:rtfo a owl:NamedIndividual,
+        prov:Entity ;
+    rdfs:label "RTFO: attributions, texts, avant-text, characters and places"@en,
+        "RTFO: attribuzioni, testi, avantesto, personaggi e luoghi"@it ;
+    dcterms:creator "Giuseppe Arena"@it ;
+    dcterms:description "Giuseppe Arena's research graph on the genesis of La luna e i falò. Each attribution (crm:E13_Attribute_Assignment) states who holds it (crm:P14_carried_out_by), on which source (rtfo:hasSource) and with which criterion (hico:hasInterpretationCriterion): attributions by other scholars (Grasso, Di Silvestro, Sichera, Vaccaneo) remain in their names. Derived shortcuts are generated only from Giuseppe Arena's attributions."@en,
+        "Grafo di ricerca di Giuseppe Arena sulla genesi della Luna e i falò. Ogni attribuzione (crm:E13_Attribute_Assignment) dice chi la sostiene (crm:P14_carried_out_by), su quale fonte (rtfo:hasSource) e con quale criterio (hico:hasInterpretationCriterion): le attribuzioni di altri studiosi (Grasso, Di Silvestro, Sichera, Vaccaneo) restano a nome loro. Le scorciatoie derivate partono solo dalle attribuzioni di Giuseppe Arena."@it ;
+    prov:wasAttributedTo d:GiuseppeArena ;
+    prov:wasDerivedFrom <https://doi.org/10.3390/h14080162> .
+
+rtfo:RealToFictionalTransformation a owl:Class ;
+    rdfs:label "Real-to-fictional transformation"@en,
+        "Trasposizione dal reale al finzionale"@it ;
+    rdfs:comment "Fictional transformation that starts from an attribution about a real entity."@en,
+        "Trasformazione finzionale che parte da un'attribuzione su un'entità reale."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:FictionalTransformation ;
+    owl:disjointWith rtfo:TextModificationEvent ;
+    skos:definition "Fictional transformation that starts from an attribution about a real entity."@en,
+        "Trasformazione finzionale che parte da un'attribuzione su un'entità reale."@it .
+
+d:E_Edition1950a a owl:NamedIndividual,
+        rtfo:CompleteExpression ;
+    rdfs:label "First edition, Einaudi, April 1950"@en,
+        "Prima edizione, Einaudi, aprile 1950"@it ;
+    rtfo:evolvesFrom d:E_Typescript_FE16RomanziIV .
 
 d:Man_Chapter_9 a owl:NamedIndividual,
         rtfo:Chapter ;
@@ -270892,39 +270944,11 @@ d:Testimony_Lajolo_p252 a owl:NamedIndividual,
         d:PinoloScaglione,
         d:Salto_fictional .
 
-d:TextualUnit_8 a owl:NamedIndividual,
-        rtfo:TextualUnit ;
-    rdfs:label "note «Di Nuto musicante sentii parlare a Oakland» (f. 22)"@en,
-        "appunto «Di Nuto musicante sentii parlare a Oakland» (c. 22)"@it ;
-    rtfo:evolvesTo d:Draft_9 ;
-    rtfo:hasNote "Oakland preceduto da «Cassinasco» cassato; abbiamo dunque un salto dal Piemonte agli Stati Uniti."@it,
-        "Prima di «Di» c'è «Detto» cassato (non registrato da Grasso)."@it ;
-    rtfo:hasTextContent "Di Nuto musicante sentii parlare a Oakland" ;
-    rtfo:hasWritingDate d:TimeSpan_19 ;
-    rtfo:inStage d:E_Appunti_API10 ;
-    rtfo:isAnnotatedIn d:Page_API1022 ;
-    rtfo:isInfluencedBy d:BiographicalSource_8 ;
-    rtfo:refersTo d:Anguilla_fictional,
-        d:Cassinasco_fictional,
-        d:HearingOfNuto_fictional,
-        d:Nuto_fictional,
-        d:Oakland_fictional .
-
 d:wishToEscape a owl:NamedIndividual,
         rtfo:Trait ;
     rdfs:label "wish to escape, to leave the village"@en,
         "desiderio di evadere, di andarsene dal paese"@it ;
     crm:P127_has_broader_term d:personalityTrait .
-
-g:rtfo a owl:NamedIndividual,
-        prov:Entity ;
-    rdfs:label "RTFO: attributions, texts, avant-text, characters and places"@en,
-        "RTFO: attribuzioni, testi, avantesto, personaggi e luoghi"@it ;
-    dcterms:creator "Giuseppe Arena"@it ;
-    dcterms:description "Giuseppe Arena's research graph on the genesis of La luna e i falò. Each attribution (crm:E13_Attribute_Assignment) states who holds it (crm:P14_carried_out_by), on which source (rtfo:hasSource) and with which criterion (hico:hasInterpretationCriterion): attributions by other scholars (Grasso, Di Silvestro, Sichera, Vaccaneo) remain in their names. Derived shortcuts are generated only from Giuseppe Arena's attributions."@en,
-        "Grafo di ricerca di Giuseppe Arena sulla genesi della Luna e i falò. Ogni attribuzione (crm:E13_Attribute_Assignment) dice chi la sostiene (crm:P14_carried_out_by), su quale fonte (rtfo:hasSource) e con quale criterio (hico:hasInterpretationCriterion): le attribuzioni di altri studiosi (Grasso, Di Silvestro, Sichera, Vaccaneo) restano a nome loro. Le scorciatoie derivate partono solo dalle attribuzioni di Giuseppe Arena."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom <https://doi.org/10.3390/h14080162> .
 
 rtfo:HumanRelation a owl:Class ;
     rdfs:label "Human relation attribution"@en,
@@ -271393,6 +271417,24 @@ d:TU_299r_vigna a owl:NamedIndividual,
     rtfo:inStage d:E_Appunti_API10 ;
     rtfo:isAnnotatedIn d:Page_API10299 ;
     rtfo:isAvantTextOf d:W_LaLunaEIFalo .
+
+d:TextualUnit_8 a owl:NamedIndividual,
+        rtfo:TextualUnit ;
+    rdfs:label "note «Di Nuto musicante sentii parlare a Oakland» (f. 22)"@en,
+        "appunto «Di Nuto musicante sentii parlare a Oakland» (c. 22)"@it ;
+    rtfo:evolvesTo d:Draft_9 ;
+    rtfo:hasNote "Oakland preceduto da «Cassinasco» cassato; abbiamo dunque un salto dal Piemonte agli Stati Uniti."@it,
+        "Prima di «Di» c'è «Detto» cassato (non registrato da Grasso)."@it ;
+    rtfo:hasTextContent "Di Nuto musicante sentii parlare a Oakland" ;
+    rtfo:hasWritingDate d:TimeSpan_19 ;
+    rtfo:inStage d:E_Appunti_API10 ;
+    rtfo:isAnnotatedIn d:Page_API1022 ;
+    rtfo:isInfluencedBy d:BiographicalSource_8 ;
+    rtfo:refersTo d:Anguilla_fictional,
+        d:Cassinasco_fictional,
+        d:HearingOfNuto_fictional,
+        d:Nuto_fictional,
+        d:Oakland_fictional .
 
 d:Ascent_fictional a owl:NamedIndividual,
         rtfo:FictionalEvent ;
@@ -272504,8 +272546,8 @@ d:personalityTrait a owl:NamedIndividual,
 rtfo:ThematicRelation a owl:Class ;
     rdfs:label "Thematic attribution"@en,
         "Attribuzione tematica"@it ;
-    rdfs:comment "Links a passage or an entity to a theme."@en,
-        "Collega un passo o un'entità a un tema."@it ;
+    rdfs:comment "Links a passage (an expression, lrmoo:F2) to a theme."@en,
+        "Collega un passo (un'espressione, lrmoo:F2) a un tema."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom lrmoo:F2_Expression ;
@@ -272514,8 +272556,8 @@ rtfo:ThematicRelation a owl:Class ;
             owl:allValuesFrom rtfo:Theme ;
             owl:onProperty rtfo:hasObject ],
         rtfo:InterpretativeRelation ;
-    skos:definition "Links a passage or an entity to a theme."@en,
-        "Collega un passo o un'entità a un tema."@it .
+    skos:definition "Links a passage (an expression, lrmoo:F2) to a theme."@en,
+        "Collega un passo (un'espressione, lrmoo:F2) a un tema."@it .
 
 d:Page_API10185 a owl:NamedIndividual,
         rtfo:Page ;
@@ -272693,6 +272735,11 @@ d:Rosina_fictional a owl:NamedIndividual,
         "Rosina, la cognata del Valino"@it ;
     skos:hiddenLabel "Rosina"@it .
 
+d:eventVictim a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event victim"@en,
+        "vittima dell'evento"@it .
+
 d:residence a owl:NamedIndividual,
         rtfo:StateType ;
     rdfs:label "residence"@en,
@@ -272724,21 +272771,6 @@ d:CP_9ott a owl:NamedIndividual,
         d:Nuto_fictional,
         d:Salto_fictional .
 
-d:eventVictim a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event victim"@en,
-        "vittima dell'evento"@it .
-
-crit:laterTestimony a hico:InterpretationCriterion,
-        skos:Concept,
-        rtfo:InterpretationCriterion ;
-    skos:definition "The attribution rests on a testimony given after 1950 (memoirs, interviews, biographies)."@en,
-        "L'attribuzione si fonda su una testimonianza resa dopo il 1950 (ricordi, interviste, biografie)."@it ;
-    skos:inScheme crit: ;
-    skos:prefLabel "later testimony"@en,
-        "testimonianza posteriore"@it ;
-    skos:topConceptOf crit: .
-
 d:DiscoveryCorpses_fictional a owl:NamedIndividual,
         rtfo:FictionalEvent ;
     rdfs:label "the discovery of the corpses on the hill"@en,
@@ -272751,6 +272783,16 @@ d:DiscoveryCorpses_fictional a owl:NamedIndividual,
         d:UnknownParticipant ;
     rtfo:hasStoryTime d:TS_story_DiscoveryCorpses ;
     rtfo:isFictionalAnalogOf d:DiscoveryCorpses_real .
+
+crit:laterTestimony a hico:InterpretationCriterion,
+        skos:Concept,
+        rtfo:InterpretationCriterion ;
+    skos:definition "The attribution rests on a testimony given after 1950 (memoirs, interviews, biographies)."@en,
+        "L'attribuzione si fonda su una testimonianza resa dopo il 1950 (ricordi, interviste, biografie)."@it ;
+    skos:inScheme crit: ;
+    skos:prefLabel "later testimony"@en,
+        "testimonianza posteriore"@it ;
+    skos:topConceptOf crit: .
 
 rtfo:StateRelation a owl:Class ;
     rdfs:label "State attribution"@en,
@@ -273034,6 +273076,15 @@ d:Nido_fictional a owl:NamedIndividual,
         "il Nido, la palazzina dei signori sopra Canelli"@it ;
     skos:hiddenLabel "Nido"@it .
 
+d:Angiolina_fictional a owl:NamedIndividual,
+        rtfo:FictionalCharacter ;
+    rdfs:label "Angiolina"@en,
+        "Angiolina"@it ;
+    skos:hiddenLabel "Angiolina"@it ;
+    rtfo:hasState d:residence_Nizza ;
+    rtfo:hasTrait d:Trait_languid,
+        d:wishToEscape .
+
 op:alteration a crm:E55_Type,
         skos:Concept ;
     skos:definition "Same bearer, different value: the subject stays, the object changes (a trait, a state, a kinship, the chapter in which an event is told)."@en,
@@ -273044,15 +273095,6 @@ op:alteration a crm:E55_Type,
     skos:prefLabel "alteration"@en,
         "alterazione"@it ;
     skos:topConceptOf op:fictional .
-
-d:Angiolina_fictional a owl:NamedIndividual,
-        rtfo:FictionalCharacter ;
-    rdfs:label "Angiolina"@en,
-        "Angiolina"@it ;
-    skos:hiddenLabel "Angiolina"@it ;
-    rtfo:hasState d:residence_Nizza ;
-    rtfo:hasTrait d:Trait_languid,
-        d:wishToEscape .
 
 crit:contemporaryDocument a hico:InterpretationCriterion,
         skos:Concept,
@@ -273275,12 +273317,6 @@ rtfo:DerivationAssignment a owl:Class ;
     skos:definition "States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena rule R1 generates rtfo:evolvesTo between expressions and rule R1c rtfo:isGeneticPartOf between works."@en,
         "Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo fra espressioni e la regola R1c rtfo:isGeneticPartOf fra opere."@it .
 
-d:Arena2025 a owl:NamedIndividual,
-        rtfo:Essay ;
-    rdfs:label "Arena 2025, Avant-Texts, Characters and Factoids, Humanities 14: 162"@en,
-        "Arena 2025, Avant-Texts, Characters and Factoids, Humanities 14: 162"@it ;
-    rdfs:seeAlso <https://doi.org/10.3390/h14080162> .
-
 rtfo:GeneticRoleAssignment a owl:Class ;
     rdfs:label "Genetic role assignment"@en,
         "Attribuzione di ruolo genetico"@it ;
@@ -273300,6 +273336,12 @@ rtfo:GeneticRoleAssignment a owl:Class ;
         rtfo:Attribution ;
     skos:definition "States that a document belongs to the avant-text of a work, with a role (endogenetic, exogenetic, biographical, historical, epigenetic). It makes the avant-text a signed critical reconstruction."@en,
         "Afferma che un documento fa parte dell'avantesto di un'opera, con un ruolo (endogenetico, esogenetico, biografico). Rende l'avantesto una ricostruzione critica firmata."@it .
+
+d:Arena2025 a owl:NamedIndividual,
+        rtfo:Essay ;
+    rdfs:label "Arena 2025, Avant-Texts, Characters and Factoids, Humanities 14: 162"@en,
+        "Arena 2025, Avant-Texts, Characters and Factoids, Humanities 14: 162"@it ;
+    rdfs:seeAlso <https://doi.org/10.3390/h14080162> .
 
 rtfo:TextChunk a owl:Class ;
     rdfs:label "Text passage"@en,
@@ -273411,24 +273453,24 @@ cao:transposition a cao:ReadingType ;
         "trasposizione"@it ;
     skos:inScheme op:textual .
 
-rtfo:TextModificationEvent a owl:Class ;
-    rdfs:label "Inter-stage modification"@en,
-        "Modifica tra stadi"@it ;
-    rdfs:comment "Fictional transformation between two stages of the text: an attribution of one stage replaces another."@en,
-        "Trasformazione finzionale tra due stadi del testo: un'attribuzione di uno stadio ne sostituisce un'altra."@it ;
-    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
-    rdfs:subClassOf rtfo:FictionalTransformation ;
-    skos:definition "Fictional transformation between two stages of the text: an attribution of one stage replaces another."@en,
-        "Trasformazione finzionale tra due stadi del testo: un'attribuzione di uno stadio ne sostituisce un'altra."@it ;
-    skos:editorialNote "IRI kept from version 1.0: the class covers the structural operations on fictional entities between two stages, as the label says."@en,
-        "IRI conservato dalla versione 1.0: la classe comprende le operazioni strutturali sulle entità finzionali tra due stadi, come dice l'etichetta."@it .
-
 d:Canelli_fictional a owl:NamedIndividual,
         rtfo:FictionalCity ;
     rdfs:label "Canelli (in the novel)"@en,
         "Canelli (nel romanzo)"@it ;
     skos:hiddenLabel "Canelli"@it ;
     rtfo:isFictionalAnalogOf d:Canelli_real .
+
+rtfo:TextModificationEvent a owl:Class ;
+    rdfs:label "Inter-stage modification"@en,
+        "Modifica tra stadi"@it ;
+    rdfs:comment "Fictional transformation between two stages of the text, or within one stage following its internal chronology (first and second pen, interlinear corrections, successive notes): a later attribution replaces an earlier one."@en,
+        "Trasformazione finzionale tra due stadi del testo, o dentro uno stesso stadio secondo la sua cronologia interna (prima e seconda penna, correzioni in interlinea, appunti successivi): un'attribuzione più tarda ne sostituisce una precedente."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:FictionalTransformation ;
+    skos:definition "Fictional transformation between two stages of the text, or within one stage following its internal chronology (first and second pen, interlinear corrections, successive notes): a later attribution replaces an earlier one."@en,
+        "Trasformazione finzionale tra due stadi del testo, o dentro uno stesso stadio secondo la sua cronologia interna (prima e seconda penna, correzioni in interlinea, appunti successivi): un'attribuzione più tarda ne sostituisce una precedente."@it ;
+    skos:editorialNote "IRI kept from version 1.0: the class covers the structural operations on fictional entities between two stages, as the label says."@en,
+        "IRI conservato dalla versione 1.0: la classe comprende le operazioni strutturali sulle entità finzionali tra due stadi, come dice l'etichetta."@it .
 
 d:Pub_Chapter_17 a owl:NamedIndividual,
         rtfo:Chapter ;
@@ -274246,8 +274288,8 @@ d:E_Manuscript_API10 a owl:NamedIndividual,
         rtfo:CompleteExpression ;
     rdfs:label "Manuscript A (AP I 10)"@en,
         "Manoscritto A (AP I 10)"@it ;
-    dcterms:description "Triples inferred by rules R4/R5 (814 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (814 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R4/R5 (819 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R4/R5 (819 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione ;

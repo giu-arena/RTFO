@@ -3466,6 +3466,43 @@ g:menzioni {
     d:rdg_app_X_96_2 rtfo:refersTo d:Giulia_fictional .
 }
 
+g:meta {
+    g:menzioni a prov:Entity ;
+        rdfs:label "Mentions of entities in the texts (apparatus and avant-text)"@en,
+            "Menzioni delle entità nei testi (apparato e avantesto)"@it ;
+        prov:wasDerivedFrom g:apparato-grasso,
+            g:rtfo ;
+        prov:wasGeneratedBy d:Activity_menzioni .
+
+    d:Activity_menzioni a prov:Activity ;
+        rdfs:label "Name recognition in the texts"@en,
+            "Riconoscimento dei nomi nei testi"@it ;
+        rdfs:comment "Every apparatus reading (rdf:value) and every text of the avant-text or of the novel (rtfo:hasTextContent of notes, plans, sketches, textual units, zones, passages) that contains a name form of a fictional entity (skos:hiddenLabel, whole word, capitalised) gets rtfo:refersTo to the entity. Ambiguous forms (Santa Ana, America del Sud, Angelo, Posta, casotto di Gaminella) are excluded or restricted. It is not an interpretation: it only says that the text names the entity."@en,
+            "Ogni lezione dell'apparato (rdf:value) e ogni testo d'avantesto o del romanzo (rtfo:hasTextContent di appunti, scalette, abbozzi, unità testuali, zone, passi) che contiene una forma del nome di un'entità finzionale (skos:hiddenLabel, a parola intera e con la maiuscola) riceve rtfo:refersTo verso l'entità. Le forme ambigue (Santa Ana, America del Sud, Angelo, Posta, casotto di Gaminella) sono escluse o ristrette. Non è un'interpretazione: dice solo che il testo nomina l'entità."@it ;
+        prov:endedAtTime "2026-12-06T00:00:00"^^xsd:dateTime ;
+        prov:wasAssociatedWith d:GiuseppeArena .
+
+    g:apparato-grasso a prov:Entity ;
+        rdfs:label "Genetic apparatus of the Grasso 2020 critical edition"@en,
+            "Apparato genetico dell'edizione critica Grasso 2020"@it ;
+        dcterms:description "The apparatus entries of M. Grasso's critical edition (2020), encoded by Giuseppe Arena with the Critical Apparatus Ontology: one reading per witness and phase. The apparatus notes (crm:P3_has_note) are by M. Grasso, reproduced with her permission. Entries with rtfo:apparatusWarning have a reading order to be checked against the edition."@en,
+            "Le voci d'apparato dell'edizione critica di M. Grasso (2020), codificate da Giuseppe Arena con la Critical Apparatus Ontology: una lezione per testimone e per fase. Le note d'apparato (crm:P3_has_note) sono di M. Grasso, riprodotte con la sua autorizzazione. Le voci con rtfo:apparatusWarning hanno un ordine delle lezioni da verificare sull'edizione."@it ;
+        prov:wasAttributedTo d:GiuseppeArena ;
+        prov:wasDerivedFrom d:Grasso2020 .
+
+    g:rtfo a prov:Entity ;
+        rdfs:label "RTFO: attributions, texts, avant-text, characters and places"@en,
+            "RTFO: attribuzioni, testi, avantesto, personaggi e luoghi"@it ;
+        dcterms:creator "Giuseppe Arena"@it ;
+        dcterms:description "Giuseppe Arena's research graph on the genesis of La luna e i falò. Each attribution (crm:E13_Attribute_Assignment) states who holds it (crm:P14_carried_out_by), on which source (rtfo:hasSource) and with which criterion (hico:hasInterpretationCriterion): attributions by other scholars (Grasso, Di Silvestro, Sichera, Vaccaneo) remain in their names. Derived shortcuts are generated only from Giuseppe Arena's attributions."@en,
+            "Grafo di ricerca di Giuseppe Arena sulla genesi della Luna e i falò. Ogni attribuzione (crm:E13_Attribute_Assignment) dice chi la sostiene (crm:P14_carried_out_by), su quale fonte (rtfo:hasSource) e con quale criterio (hico:hasInterpretationCriterion): le attribuzioni di altri studiosi (Grasso, Di Silvestro, Sichera, Vaccaneo) restano a nome loro. Le scorciatoie derivate partono solo dalle attribuzioni di Giuseppe Arena."@it ;
+        prov:wasAttributedTo d:GiuseppeArena ;
+        prov:wasDerivedFrom <https://doi.org/10.3390/h14080162> .
+
+    d:GiuseppeArena a prov:Agent ;
+        rdfs:label "Giuseppe Arena"@it .
+}
+
 g:rtfo {
     d:AE_I_43 a rtfo:ApparatusEntry ;
         rdfs:label "Apparatus, ch. I"@en,
@@ -6514,7 +6551,7 @@ g:rtfo {
         rtfo:yieldsEntity d:Irene_fictional,
             d:Silvia_fictional .
 
-    d:Split_Mentina a rtfo:FictionalTransformation ;
+    d:Split_Mentina a rtfo:RealToFictionalTransformation ;
         rdfs:label "transfer: Mentina Roggero → Nuto and Valino"@en,
             "trasferimento: Mentina Roggero → Nuto e Valino"@it ;
         rdfs:comment "La nota su Mentina Roggero (MV 25 giugno 1949; appunto del 2 settembre) confluisce in due personaggi, Nuto (cap. I) e Valino (cap. V). Caso di studio 1 di Arena 2025."@it ;
@@ -6877,15 +6914,24 @@ g:rtfo {
         rtfo:overridesAttribution d:CR_Body_chiusa_notes .
 
     d:TME_BubbioMan_origin a rtfo:TextModificationEvent ;
-        rdfs:label "alteration: the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Cassinasco → the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Bubbio"@en,
-            "alterazione: l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — origin — viene da Cassinasco → l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — origin — viene da Bubbio"@it ;
+        rdfs:label "alteration: the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Canelli → the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Bubbio"@en,
+            "alterazione: l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Canelli → l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Bubbio"@it ;
         crm:P16_used_specific_object d:app_III_62 ;
-        rdfs:comment "In A la patria del messaggero cambia due volte in interlinea: Cassinasco → Canelli → Bubbio (SR_BubbioMan_Canelli_A è lo stadio intermedio). Anche nell'abbozzo in calce al cap. I «a Canelli» cede il posto («alla Mora»): Grasso spiega che Canelli deve restare «la porta del mondo» per Anguilla (p. XVIII)."@it ;
+        rdfs:comment "Secondo passaggio in A: Canelli → Bubbio (il primo, Cassinasco → Canelli, è TME_BubbioMan_origin_Cassinasco). Anche nell'abbozzo in calce al cap. I «a Canelli» cede il posto («alla Mora»): Grasso spiega che Canelli deve restare «la porta del mondo» per Anguilla (p. XVIII)."@it ;
         rtfo:carriedOutBy d:CesarePavese ;
         rtfo:hasOperationType op:alteration ;
         rtfo:modifiesAttribution d:SR_BubbioMan_Bubbio ;
-        rtfo:overridesAttribution d:SR_BubbioMan_Canelli_A,
-            d:SR_BubbioMan_Cassinasco_A .
+        rtfo:overridesAttribution d:SR_BubbioMan_Canelli_A .
+
+    d:TME_BubbioMan_origin_Cassinasco a rtfo:TextModificationEvent ;
+        rdfs:label "alteration: the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Cassinasco → the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Canelli"@en,
+            "alterazione: l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Cassinasco → l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Canelli"@it ;
+        crm:P16_used_specific_object d:app_III_62 ;
+        rdfs:comment "Primo passaggio in A, in interlinea: Cassinasco (prima penna) → Canelli (seconda penna); poi Canelli → Bubbio (TME_BubbioMan_origin)."@it ;
+        rtfo:carriedOutBy d:CesarePavese ;
+        rtfo:hasOperationType op:alteration ;
+        rtfo:modifiesAttribution d:SR_BubbioMan_Canelli_A ;
+        rtfo:overridesAttribution d:SR_BubbioMan_Cassinasco_A .
 
     d:TME_BuonConsiglio_g11_g12 a rtfo:TextModificationEvent ;
         rdfs:label "alteration: the feast of the Buon Consiglio — appears in — chapter XXVII (manuscript A) → the feast of the Buon Consiglio — appears in — chapter XXVIII (manuscript A)"@en,
@@ -6989,13 +7035,13 @@ g:rtfo {
         rtfo:overridesAttribution d:ER_DV_place_notes .
 
     d:TME_Discovery_victim_dA a rtfo:TextModificationEvent ;
-        rdfs:label "retention: the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) → the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X)"@en,
-            "mantenimento: la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) → la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X)"@it ;
-        rdfs:comment "Il dattiloscritto conferma e rafforza l'identità delle vittime come spie repubblichine."@it ;
+        rdfs:label "retention: the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) [typescript] → the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) [1950 print]"@en,
+            "mantenimento: la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) [dattiloscritto] → la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) [stampa 1950]"@it ;
+        rdfs:comment "Il dattiloscritto rafforza l'identità delle vittime come spie repubblichine («hanno fatto davvero la spia»); la stampa la mantiene."@it ;
         rtfo:carriedOutBy d:CesarePavese ;
         rtfo:hasOperationType op:retention ;
-        rtfo:modifiesAttribution d:ER_Discovery_victim_dA ;
-        rtfo:overridesAttribution d:ER_Discovery_victim_final .
+        rtfo:modifiesAttribution d:ER_Discovery_victim_final ;
+        rtfo:overridesAttribution d:ER_Discovery_victim_dA .
 
     d:TME_Discovery_victims a rtfo:TextModificationEvent ;
         rdfs:label "alteration: the discovery of the corpses on the hill — has victim — the corpse of the «patriot» (notes of 4 September) → the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X)"@en,
@@ -9682,6 +9728,16 @@ g:rtfo {
         rtfo:hasSource d:Arena2025 ;
         rtfo:hasSubject d:TextChunk_10 .
 
+    d:deriv_Draft_I_incipitII_TC_II_Angelo a rtfo:DerivationAssignment ;
+        rdfs:label "passage «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (ch. II) — derives from — draft of the incipit of ch. II, at the foot of ch. I of A"@en,
+            "passo «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (cap. II) — deriva da — abbozzo dell'incipit del cap. II, in calce al cap. I di A"@it ;
+        hico:hasInterpretationCriterion crit:criticalInterpretation ;
+        crm:P14_carried_out_by d:GiuseppeArena ;
+        rtfo:hasNote "L'abbozzo fa scendere il narratore «all'albergo della Posta»; il cap. II lo fa scendere all'albergo dell'Angelo: stesso arrivo in paese, nome dell'albergo cambiato."@it ;
+        rtfo:hasObject d:Draft_I_incipitII ;
+        rtfo:hasSource d:Arena2025 ;
+        rtfo:hasSubject d:TC_II_Angelo .
+
     d:deriv_JE_19490412_Man_Chapter_18 a rtfo:DerivationAssignment ;
         rdfs:label "chapter XVIII (manuscript A) — derives from — Il mestiere di vivere, 12 aprile 1949"@en,
             "cap. XVIII (manoscritto A) — deriva da — Il mestiere di vivere, 12 aprile 1949"@it ;
@@ -11449,7 +11505,8 @@ g:rtfo {
         rtfo:hasObject d:Oakland_fictional ;
         rtfo:hasSource d:TC_III_Oakland,
             d:TextChunk_10,
-            d:TextualUnit_8 ;
+            d:TextualUnit_8,
+            d:app_II_231 ;
         rtfo:hasSubject d:HearingOfNuto_fictional ;
         rtfo:sourceLocus "app. II.231; cap. III" .
 
@@ -12596,18 +12653,6 @@ g:rtfo {
             d:app_III_62 ;
         rtfo:hasSubject d:BubbioMan_fictional ;
         rtfo:sourceLocus "cap. III; app. III.62" .
-
-    d:SR_BubbioMan_Canelli_A a rtfo:StateRelation ;
-        rdfs:label "the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Canelli"@en,
-            "l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Canelli"@it ;
-        hico:hasInterpretationCriterion crit:statedInSource ;
-        crm:P14_carried_out_by d:GiuseppeArena ;
-        rtfo:assignsRelationPropertyOfType d:origin ;
-        rtfo:hasNote "A, cap. III, seconda penna: «da Canelli»."@it ;
-        rtfo:hasObject d:origin_Canelli ;
-        rtfo:hasSource d:app_III_62 ;
-        rtfo:hasSubject d:BubbioMan_fictional ;
-        rtfo:sourceLocus "app. III.62" .
 
     d:SR_BubbioMan_Cassinasco_A a rtfo:StateRelation ;
         rdfs:label "the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Cassinasco"@en,
@@ -15815,6 +15860,18 @@ g:rtfo {
         rtfo:hasNote "Fidanzata americana di Anguilla."@it,
             "Romanzo, cap. XXI: «Nei mesi che Rosanne fu la mia ragazza»."@it .
 
+    d:SR_BubbioMan_Canelli_A a rtfo:StateRelation ;
+        rdfs:label "the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Canelli"@en,
+            "l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Canelli"@it ;
+        hico:hasInterpretationCriterion crit:statedInSource ;
+        crm:P14_carried_out_by d:GiuseppeArena ;
+        rtfo:assignsRelationPropertyOfType d:origin ;
+        rtfo:hasNote "A, cap. III, seconda penna: «da Canelli»."@it ;
+        rtfo:hasObject d:origin_Canelli ;
+        rtfo:hasSource d:app_III_62 ;
+        rtfo:hasSubject d:BubbioMan_fictional ;
+        rtfo:sourceLocus "app. III.62" .
+
     d:SR_Gisella_Nizza_A a rtfo:StateRelation ;
         rdfs:label "Gisella — lives in — lives in Nizza"@en,
             "Gisella — abita a — vive a Nizza"@it ;
@@ -16369,11 +16426,6 @@ g:rtfo {
             "c. 297 recto: scaletta del 26 ottobre: zona, appunto, frammento 8"@it ;
         crm:P3_has_note "28-30 (Nuto è soldato) io [[17]] ⟨18⟩ anni. / Mia ragazza. / Gisella incinta. Irene / ritorna al Nido – delusa. / Io la porta alla festa – Di- / sprezzato. Partire."@it ;
         rtfo:isPhysicalPartOf d:Page_API10297 .
-
-    d:app_II_231 rdfs:label "Apparatus, ch. II: reading of A"@en,
-            "Apparato, cap. II: lezione di A"@it ;
-        rtfo:hasNote "È l'annotazione TextualUnit_8; Grasso la registra nell'apparato del cap. II."@it ;
-        rtfo:inStage d:E_Manuscript_API10 .
 
     d:app_I_218 rdfs:label "Apparatus, ch. I: typescript"@en,
             "Apparato, cap. I: dattiloscritto"@it ;
@@ -17015,6 +17067,11 @@ g:rtfo {
         crm:P3_has_note "XV. Il giro dei lavori. / Gente varia. Le donne / in casa. Servitori e / Signorine. L'inverno. / Prima volta che entro / nelle sale."@it ;
         rtfo:isPhysicalPartOf d:Page_API10292 .
 
+    d:app_II_231 rdfs:label "Apparatus, ch. II: reading of A"@en,
+            "Apparato, cap. II: lezione di A"@it ;
+        rtfo:hasNote "È l'annotazione TextualUnit_8; Grasso la registra nell'apparato del cap. II."@it ;
+        rtfo:inStage d:E_Manuscript_API10 .
+
     d:app_VII_141 rdfs:label "Apparatus, ch. VII: typescript"@en,
             "Apparato, cap. VII: dattiloscritto"@it ;
         rtfo:hasNote "Il padre adottivo del bastardo: il Piola (A) diventa il Maurino sul dattiloscritto; i Piola restano come famiglia vicina (capp. IX, XVI, XXVI)."@it .
@@ -17306,13 +17363,6 @@ g:rtfo {
             "la vecchia di casa del Valino"@it ;
         rtfo:hasNote "Nel romanzo è «la vecchia» di casa del Valino (capp. V, VI, XXVI)."@it .
 
-    d:TC_II_Angelo a rtfo:TextChunk ;
-        rdfs:label "passage «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (ch. II)"@en,
-            "passo «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (cap. II)"@it ;
-        rtfo:hasTextContent "Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del paese" ;
-        rtfo:inStage d:E_Edition1950b ;
-        rtfo:isPassageOf d:Pub_Chapter_2 .
-
     d:TC_I_ritorno a rtfo:TextChunk ;
         rdfs:label "passage «C’è una ragione perché sono tornato in questo…» (ch. I)"@en,
             "passo «C’è una ragione perché sono tornato in questo…» (cap. I)"@it ;
@@ -17492,9 +17542,6 @@ g:rtfo {
         rdfs:label "writing medium"@en,
             "strumento di scrittura"@it .
 
-    d:app_III_62 rdfs:label "Apparatus, ch. III: reading of A"@en,
-            "Apparato, cap. III: lezione di A"@it .
-
     d:app_sys_Gisella_Silvia a rtfo:ApparatusEntry ;
         rdfs:label "Systematic correction in the typescript: Gisella → Silvia"@en,
             "Correzione sistematica del dattiloscritto: Gisella → Silvia"@it ;
@@ -17640,6 +17687,13 @@ g:rtfo {
             "il ritorno alla Mora: la Mora vista di passaggio"@it ;
         rtfo:hasStoryTime d:TS_story_SeeingMora .
 
+    d:TC_II_Angelo a rtfo:TextChunk ;
+        rdfs:label "passage «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (ch. II)"@en,
+            "passo «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (cap. II)"@it ;
+        rtfo:hasTextContent "Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del paese" ;
+        rtfo:inStage d:E_Edition1950b ;
+        rtfo:isPassageOf d:Pub_Chapter_2 .
+
     d:TC_XVII_maiale a rtfo:TextChunk ;
         rdfs:label "passage «ammazzavano il maiale e le donne eran tutte…» (ch. XVII)"@en,
             "passo «ammazzavano il maiale e le donne eran tutte…» (cap. XVII)"@it ;
@@ -17720,6 +17774,9 @@ g:rtfo {
         rdfs:label "f. 289 verso, continuation of the family tree: zone, annotation, family tree"@en,
             "c. 289 verso, seguito dell'albero genealogico: zona, annotazione, albero genealogico"@it ;
         rtfo:isPhysicalPartOf d:Page_API10289v .
+
+    d:app_III_62 rdfs:label "Apparatus, ch. III: reading of A"@en,
+            "Apparato, cap. III: lezione di A"@it .
 
     d:app_II_3 rdfs:label "Apparatus, ch. II: reading of A"@en,
             "Apparato, cap. II: lezione di A"@it ;
@@ -18213,17 +18270,6 @@ quindi fuga""" ;
             "la partenza del narratore e il congedo da Nuto"@it ;
         rtfo:hasStoryTime d:TS_story_Departure .
 
-    d:Draft_I_incipitII a rtfo:Draft ;
-        rdfs:label "Draft: dell'incipit del cap. II, in calce al cap. I di A"@en,
-            "Abbozzo dell'incipit del cap. II, in calce al cap. I di A"@it ;
-        rtfo:hasNote "L'abbozzo non ha data: si colloca tra l'inizio del cap. I (18 settembre) e la data del cap. II (20 settembre)."@it,
-            "Trascrizione di Grasso 2020, Introduzione, p. XVIII; nello stesso abbozzo «alla Mora» è aggiunto sotto «a Canelli» cassato."@it ;
-        rtfo:hasTextContent "Ma quest'anno qualcosa è successo. Ci sono venuto per la festa d'agosto e mi sono piantato sulla piazza del paese, all'albergo della Posta." ;
-        rtfo:hasWritingDate d:TS_Draft_I_incipitII ;
-        rtfo:inStage d:E_Manuscript_API10 ;
-        rtfo:isAnnotatedIn d:Page_API1011 ;
-        rtfo:isPassageOf d:Man_Chapter_1 .
-
     d:FestaLontana_fictional a rtfo:FictionalEvent ;
         rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora)"@en,
             "la festa lontana a Canelli (il narratore lasciato a guardia della Mora)"@it ;
@@ -18380,6 +18426,17 @@ di sabbia del Belbo mista all’amaro delle albere, di polvere e buoi""" ;
             d:Gaminella_fictional,
             d:Nuto_fictional,
             d:Santina_fictional .
+
+    d:Draft_I_incipitII a rtfo:Draft ;
+        rdfs:label "Draft of the incipit of ch. II, at the foot of ch. I of A"@en,
+            "Abbozzo dell'incipit del cap. II, in calce al cap. I di A"@it ;
+        rtfo:hasNote "L'abbozzo non ha data: si colloca tra l'inizio del cap. I (18 settembre) e la data del cap. II (20 settembre)."@it,
+            "Trascrizione di Grasso 2020, Introduzione, p. XVIII; nello stesso abbozzo «alla Mora» è aggiunto sotto «a Canelli» cassato."@it ;
+        rtfo:hasTextContent "Ma quest'anno qualcosa è successo. Ci sono venuto per la festa d'agosto e mi sono piantato sulla piazza del paese, all'albergo della Posta." ;
+        rtfo:hasWritingDate d:TS_Draft_I_incipitII ;
+        rtfo:inStage d:E_Manuscript_API10 ;
+        rtfo:isAnnotatedIn d:Page_API1011 ;
+        rtfo:isPassageOf d:Man_Chapter_1 .
 
     d:NidoGirls_fictional a rtfo:FictionalEvent ;
         rdfs:label "the girls and the Nido"@en,
@@ -19039,11 +19096,6 @@ VIC Grande festa ascensione.""" ;
             "Anguilla"@it ;
         skos:hiddenLabel "Anguilla"@it .
 
-    d:Arena2025 a rtfo:Essay ;
-        rdfs:label "Arena 2025, Avant-Texts, Characters and Factoids, Humanities 14: 162"@en,
-            "Arena 2025, Avant-Texts, Characters and Factoids, Humanities 14: 162"@it ;
-        rdfs:seeAlso <https://doi.org/10.3390/h14080162> .
-
     d:Matteo_fictional a rtfo:FictionalCharacter ;
         rdfs:label "sor Matteo"@en,
             "il sor Matteo"@it ;
@@ -19060,6 +19112,11 @@ VIC Grande festa ascensione.""" ;
         rdfs:label "Valino"@en,
             "Valino"@it ;
         skos:hiddenLabel "Valino"@it .
+
+    d:Arena2025 a rtfo:Essay ;
+        rdfs:label "Arena 2025, Avant-Texts, Characters and Factoids, Humanities 14: 162"@en,
+            "Arena 2025, Avant-Texts, Characters and Factoids, Humanities 14: 162"@it ;
+        rdfs:seeAlso <https://doi.org/10.3390/h14080162> .
 
     d:Crevalcuore_fictional a rtfo:FictionalPlace ;
         rdfs:label "Crevalcuore"@en,
@@ -181426,26 +181483,6 @@ g:apparato-grasso {
         rdf:value "un giardino" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:app_II_231 a cao:VariationUnit,
-            rtfo:ApparatusEntry ;
-        rdfs:label "Apparato II.231: «tornato»"@it ;
-        crm:P3_has_note "tornato] tornato apposta con tornato in interl. sotto venuto cass. Nel marg. inf. sono presenti una scaletta ricopiata e integrata tra gli appunti preparatori, per cui cfr. Appendice II, 8, e un’annotazione: 1Dello 2Di Nuto musicante sentii parlare a 1Cassinasco 2Oakland" ;
-        cao:hasBaseReading d:rdg_app_II_231_T ;
-        cao:hasReading d:rdg_app_II_231_1,
-            d:rdg_app_II_231_2,
-            d:rdg_app_II_231_3,
-            d:rdg_app_II_231_4,
-            d:rdg_app_II_231_5,
-            d:rdg_app_II_231_6,
-            d:rdg_app_II_231_7,
-            d:rdg_app_II_231_8,
-            d:rdg_app_II_231_T ;
-        rtfo:apparatusWarning "ordine delle lezioni da verificare sull'edizione"@it ;
-        rtfo:inStage d:E_Typescript_FE16RomanziIV ;
-        rtfo:isOnPage d:Page_API1022 ;
-        rtfo:isWithin d:Pub_Chapter_2 ;
-        rtfo:lemma "tornato" .
-
     d:app_I_218 a cao:VariationUnit,
             rtfo:ApparatusEntry ;
         rdfs:label "Apparato I.218: «del Salto»"@it ;
@@ -226039,6 +226076,26 @@ g:apparato-grasso {
         rtfo:hasSignature "API10,215" ;
         rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
 
+    d:app_II_231 a cao:VariationUnit,
+            rtfo:ApparatusEntry ;
+        rdfs:label "Apparato II.231: «tornato»"@it ;
+        crm:P3_has_note "tornato] tornato apposta con tornato in interl. sotto venuto cass. Nel marg. inf. sono presenti una scaletta ricopiata e integrata tra gli appunti preparatori, per cui cfr. Appendice II, 8, e un’annotazione: 1Dello 2Di Nuto musicante sentii parlare a 1Cassinasco 2Oakland" ;
+        cao:hasBaseReading d:rdg_app_II_231_T ;
+        cao:hasReading d:rdg_app_II_231_1,
+            d:rdg_app_II_231_2,
+            d:rdg_app_II_231_3,
+            d:rdg_app_II_231_4,
+            d:rdg_app_II_231_5,
+            d:rdg_app_II_231_6,
+            d:rdg_app_II_231_7,
+            d:rdg_app_II_231_8,
+            d:rdg_app_II_231_T ;
+        rtfo:apparatusWarning "ordine delle lezioni da verificare sull'edizione"@it ;
+        rtfo:inStage d:E_Typescript_FE16RomanziIV ;
+        rtfo:isOnPage d:Page_API1022 ;
+        rtfo:isWithin d:Pub_Chapter_2 ;
+        rtfo:lemma "tornato" .
+
     d:app_VII_141 a cao:VariationUnit,
             rtfo:ApparatusEntry ;
         rdfs:label "Apparato VII.141: «Maurino»"@it ;
@@ -228921,6 +228978,20 @@ g:apparato-grasso {
         rtfo:hasSignature "API10,156" ;
         rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
 
+    d:Page_API10125 a rtfo:Page ;
+        rdfs:label "manuscript A, f. 125 (= XIII.9 in Grasso's edition)"@en,
+            "manoscritto A, c. 125 (= XIII.9 nell'edizione Grasso)"@it ;
+        rtfo:hasPageNumber "125" ;
+        rtfo:hasSignature "API10,125" ;
+        rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
+
+    d:Page_API10187 a rtfo:Page ;
+        rdfs:label "manuscript A, f. 187 (= XXI.6 in Grasso's edition)"@en,
+            "manoscritto A, c. 187 (= XXI.6 nell'edizione Grasso)"@it ;
+        rtfo:hasPageNumber "187" ;
+        rtfo:hasSignature "API10,187" ;
+        rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
+
     d:app_III_62 a cao:VariationUnit,
             rtfo:ApparatusEntry ;
         rdfs:label "Apparato III.62: «Bubbio»"@it ;
@@ -228935,20 +229006,6 @@ g:apparato-grasso {
         rtfo:isOnPage d:Page_API1025 ;
         rtfo:isWithin d:Pub_Chapter_3 ;
         rtfo:lemma "Bubbio" .
-
-    d:Page_API10125 a rtfo:Page ;
-        rdfs:label "manuscript A, f. 125 (= XIII.9 in Grasso's edition)"@en,
-            "manoscritto A, c. 125 (= XIII.9 nell'edizione Grasso)"@it ;
-        rtfo:hasPageNumber "125" ;
-        rtfo:hasSignature "API10,125" ;
-        rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
-
-    d:Page_API10187 a rtfo:Page ;
-        rdfs:label "manuscript A, f. 187 (= XXI.6 in Grasso's edition)"@en,
-            "manoscritto A, c. 187 (= XXI.6 nell'edizione Grasso)"@it ;
-        rtfo:hasPageNumber "187" ;
-        rtfo:hasSignature "API10,187" ;
-        rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
 
     d:app_II_3 a cao:VariationUnit,
             rtfo:ApparatusEntry ;
@@ -230884,42 +230941,5 @@ g:apparato-grasso {
         rtfo:hasChapterTitle "XXIII" ;
         rtfo:inStage d:E_Edition1950b ;
         rtfo:isTextualPartOf d:E_Edition1950b .
-}
-
-g:meta {
-    g:menzioni a prov:Entity ;
-        rdfs:label "Mentions of entities in the texts (apparatus and avant-text)"@en,
-            "Menzioni delle entità nei testi (apparato e avantesto)"@it ;
-        prov:wasDerivedFrom g:apparato-grasso,
-            g:rtfo ;
-        prov:wasGeneratedBy d:Activity_menzioni .
-
-    d:Activity_menzioni a prov:Activity ;
-        rdfs:label "Name recognition in the texts"@en,
-            "Riconoscimento dei nomi nei testi"@it ;
-        rdfs:comment "Every apparatus reading (rdf:value) and every text of the avant-text or of the novel (rtfo:hasTextContent of notes, plans, sketches, textual units, zones, passages) that contains a name form of a fictional entity (skos:hiddenLabel, whole word, capitalised) gets rtfo:refersTo to the entity. Ambiguous forms (Santa Ana, America del Sud, Angelo, Posta, casotto di Gaminella) are excluded or restricted. It is not an interpretation: it only says that the text names the entity."@en,
-            "Ogni lezione dell'apparato (rdf:value) e ogni testo d'avantesto o del romanzo (rtfo:hasTextContent di appunti, scalette, abbozzi, unità testuali, zone, passi) che contiene una forma del nome di un'entità finzionale (skos:hiddenLabel, a parola intera e con la maiuscola) riceve rtfo:refersTo verso l'entità. Le forme ambigue (Santa Ana, America del Sud, Angelo, Posta, casotto di Gaminella) sono escluse o ristrette. Non è un'interpretazione: dice solo che il testo nomina l'entità."@it ;
-        prov:endedAtTime "2026-12-06T00:00:00"^^xsd:dateTime ;
-        prov:wasAssociatedWith d:GiuseppeArena .
-
-    g:apparato-grasso a prov:Entity ;
-        rdfs:label "Genetic apparatus of the Grasso 2020 critical edition"@en,
-            "Apparato genetico dell'edizione critica Grasso 2020"@it ;
-        dcterms:description "The apparatus entries of M. Grasso's critical edition (2020), encoded by Giuseppe Arena with the Critical Apparatus Ontology: one reading per witness and phase. The apparatus notes (crm:P3_has_note) are by M. Grasso, reproduced with her permission. Entries with rtfo:apparatusWarning have a reading order to be checked against the edition."@en,
-            "Le voci d'apparato dell'edizione critica di M. Grasso (2020), codificate da Giuseppe Arena con la Critical Apparatus Ontology: una lezione per testimone e per fase. Le note d'apparato (crm:P3_has_note) sono di M. Grasso, riprodotte con la sua autorizzazione. Le voci con rtfo:apparatusWarning hanno un ordine delle lezioni da verificare sull'edizione."@it ;
-        prov:wasAttributedTo d:GiuseppeArena ;
-        prov:wasDerivedFrom d:Grasso2020 .
-
-    g:rtfo a prov:Entity ;
-        rdfs:label "RTFO: attributions, texts, avant-text, characters and places"@en,
-            "RTFO: attribuzioni, testi, avantesto, personaggi e luoghi"@it ;
-        dcterms:creator "Giuseppe Arena"@it ;
-        dcterms:description "Giuseppe Arena's research graph on the genesis of La luna e i falò. Each attribution (crm:E13_Attribute_Assignment) states who holds it (crm:P14_carried_out_by), on which source (rtfo:hasSource) and with which criterion (hico:hasInterpretationCriterion): attributions by other scholars (Grasso, Di Silvestro, Sichera, Vaccaneo) remain in their names. Derived shortcuts are generated only from Giuseppe Arena's attributions."@en,
-            "Grafo di ricerca di Giuseppe Arena sulla genesi della Luna e i falò. Ogni attribuzione (crm:E13_Attribute_Assignment) dice chi la sostiene (crm:P14_carried_out_by), su quale fonte (rtfo:hasSource) e con quale criterio (hico:hasInterpretationCriterion): le attribuzioni di altri studiosi (Grasso, Di Silvestro, Sichera, Vaccaneo) restano a nome loro. Le scorciatoie derivate partono solo dalle attribuzioni di Giuseppe Arena."@it ;
-        prov:wasAttributedTo d:GiuseppeArena ;
-        prov:wasDerivedFrom <https://doi.org/10.3390/h14080162> .
-
-    d:GiuseppeArena a prov:Agent ;
-        rdfs:label "Giuseppe Arena"@it .
 }
 

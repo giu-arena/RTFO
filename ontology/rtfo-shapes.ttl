@@ -359,3 +359,29 @@ rs:R3OneWorkShape a sh:NodeShape ;
             ?w lrmoo:R3_is_realised_in|rtfo:isGeneticWorkOf $this } GROUP BY $this HAVING (COUNT(DISTINCT ?w) > 1)""" ;
             sh:severity sh:Violation ] ;
     sh:targetClass lrmoo:F2_Expression .
+
+rs:TransformationShape a sh:NodeShape ;
+    sh:or ( [ sh:property [ sh:path rtfo:overridesAttribution ; sh:minCount 1 ; sh:maxCount 1 ] , [ sh:path rtfo:modifiesAttribution ; sh:minCount 1 ; sh:maxCount 1 ] ]
+            [ sh:property [ sh:path rtfo:transformsEntity ; sh:minCount 1 ] , [ sh:path rtfo:yieldsEntity ; sh:minCount 1 ] ] ) ;
+    sh:message "Una trasposizione dal reale o una modifica del testo sostituisce esattamente un'attribuzione con un'altra (overridesAttribution e modifiesAttribution, una ciascuna) oppure opera su entità (transformsEntity e yieldsEntity). Sostituisce gli assiomi di cardinalità della 1.0."@it ;
+    sh:severity sh:Violation ;
+    sh:targetClass rtfo:RealToFictionalTransformation, rtfo:TextModificationEvent .
+
+rs:RealToFictionalDirectionShape a sh:NodeShape ;
+    sh:sparql [ sh:message "In una trasposizione dal reale il punto di partenza è un'entità reale (non finzionale) e il punto d'arrivo un'entità finzionale."@it ;
+            sh:prefixes rs:prefixes ;
+            sh:select """SELECT $this ?value WHERE {
+            { $this rtfo:overridesAttribution/rtfo:hasSubject ?value . FILTER EXISTS { ?value a/rdfs:subClassOf* rtfo:FictionalEntity } }
+            UNION { $this rtfo:transformsEntity ?value . FILTER EXISTS { ?value a/rdfs:subClassOf* rtfo:FictionalEntity } }
+            UNION { $this rtfo:modifiesAttribution/rtfo:hasSubject ?value . FILTER NOT EXISTS { ?value a/rdfs:subClassOf* rtfo:FictionalEntity } }
+            UNION { $this rtfo:yieldsEntity ?value . FILTER NOT EXISTS { ?value a/rdfs:subClassOf* rtfo:FictionalEntity } } }""" ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass rtfo:RealToFictionalTransformation .
+
+rs:FictionalEntityCreationShape a sh:NodeShape ;
+    sh:property [ sh:path crm:P94_has_created ;
+            sh:class rtfo:FictionalEntity ;
+            sh:minCount 1 ;
+            sh:message "La creazione di un'entità finzionale crea un'entità finzionale (crm:P94_has_created verso rtfo:FictionalEntity)."@it ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass rtfo:FictionalEntityCreation .

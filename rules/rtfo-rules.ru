@@ -60,6 +60,14 @@ WHERE  { GRAPH g:rtfo { ?t a rtfo:RealToFictionalTransformation ; rtfo:overrides
          FILTER(?fc IN (rtfo:FictionalCharacter, rtfo:FictionalEvent, rtfo:FictionalPlace, rtfo:FictionalCity, rtfo:FictionalLandscape, rtfo:FictionalBuilding))
          FILTER(?rc IN (crm:E21_Person, rtfo:RealPerson, rtfo:HistoricalEvent, rtfo:BiographicalEvent, rtfo:RealPlace, rtfo:RealCity, rtfo:RealLandscape, rtfo:RealBuilding)) } ;
 
+# R3b (operazioni su entità) — analogo finzionale da una trasposizione dal reale fatta su entità (sdoppiamento, fusione, ridenominazione):
+# l'entità reale di partenza e l'entità finzionale risultante; vale solo se l'operazione è firmata da Giuseppe Arena
+INSERT { GRAPH <https://w3id.org/rtfo/graph/derivato/R3b> { ?f rtfo:isFictionalAnalogOf ?r . ?r rtfo:isRealAnalogOf ?f } }
+WHERE  { GRAPH g:rtfo { ?t a rtfo:RealToFictionalTransformation ; rtfo:transformsEntity ?r ; rtfo:yieldsEntity ?f ; crm:P14_carried_out_by d:GiuseppeArena .
+                        ?f a ?fc . ?r a ?rc }
+         FILTER(?fc IN (rtfo:FictionalCharacter, rtfo:FictionalEvent, rtfo:FictionalPlace, rtfo:FictionalCity, rtfo:FictionalLandscape, rtfo:FictionalBuilding))
+         FILTER(?rc IN (crm:E21_Person, rtfo:RealPerson, rtfo:HistoricalEvent, rtfo:BiographicalEvent, rtfo:RealPlace, rtfo:RealCity, rtfo:RealLandscape, rtfo:RealBuilding)) } ;
+
 # R4 — grafi di stadio: ogni attribuzione di Giuseppe Arena va nel grafo dell'espressione che la attesta (fonte con rtfo:inStage) …
 INSERT { GRAPH ?stage { ?a a ?cls ; rtfo:inStage ?stage ; rtfo:hasSubject ?s ; rtfo:hasObject ?o ; rtfo:assignsRelationPropertyOfType ?pt ; rtfo:holdsBefore ?hb ; rtfo:holdsAfter ?ha } }
 WHERE  { GRAPH g:rtfo { ?a a ?cls ; rtfo:hasSubject ?s ; rtfo:hasObject ?o ; rtfo:hasSource ?src ; crm:P14_carried_out_by d:GiuseppeArena .

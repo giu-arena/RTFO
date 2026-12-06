@@ -1206,8 +1206,8 @@ rtfo:Symbol a owl:Class ;
 rtfo:SymbolicRelation a owl:Class ;
     rdfs:label "Symbolic attribution"@en,
         "Attribuzione simbolica"@it ;
-    rdfs:comment "Links an entity to a symbolic meaning."@en,
-        "Collega un'entità a un significato simbolico."@it ;
+    rdfs:comment "Links a passage (an expression, lrmoo:F2) to a symbolic meaning."@en,
+        "Collega un passo (un'espressione, lrmoo:F2) a un significato simbolico."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom lrmoo:F2_Expression ;
@@ -1216,18 +1216,18 @@ rtfo:SymbolicRelation a owl:Class ;
             owl:allValuesFrom rtfo:Symbol ;
             owl:onProperty rtfo:hasObject ],
         rtfo:InterpretativeRelation ;
-    skos:definition "Links an entity to a symbolic meaning."@en,
-        "Collega un'entità a un significato simbolico."@it .
+    skos:definition "Links a passage (an expression, lrmoo:F2) to a symbolic meaning."@en,
+        "Collega un passo (un'espressione, lrmoo:F2) a un significato simbolico."@it .
 
 rtfo:TextModificationEvent a owl:Class ;
     rdfs:label "Inter-stage modification"@en,
         "Modifica tra stadi"@it ;
-    rdfs:comment "Fictional transformation between two stages of the text: an attribution of one stage replaces another."@en,
-        "Trasformazione finzionale tra due stadi del testo: un'attribuzione di uno stadio ne sostituisce un'altra."@it ;
+    rdfs:comment "Fictional transformation between two stages of the text, or within one stage following its internal chronology (first and second pen, interlinear corrections, successive notes): a later attribution replaces an earlier one."@en,
+        "Trasformazione finzionale tra due stadi del testo, o dentro uno stesso stadio secondo la sua cronologia interna (prima e seconda penna, correzioni in interlinea, appunti successivi): un'attribuzione più tarda ne sostituisce una precedente."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf rtfo:FictionalTransformation ;
-    skos:definition "Fictional transformation between two stages of the text: an attribution of one stage replaces another."@en,
-        "Trasformazione finzionale tra due stadi del testo: un'attribuzione di uno stadio ne sostituisce un'altra."@it ;
+    skos:definition "Fictional transformation between two stages of the text, or within one stage following its internal chronology (first and second pen, interlinear corrections, successive notes): a later attribution replaces an earlier one."@en,
+        "Trasformazione finzionale tra due stadi del testo, o dentro uno stesso stadio secondo la sua cronologia interna (prima e seconda penna, correzioni in interlinea, appunti successivi): un'attribuzione più tarda ne sostituisce una precedente."@it ;
     skos:editorialNote "IRI kept from version 1.0: the class covers the structural operations on fictional entities between two stages, as the label says."@en,
         "IRI conservato dalla versione 1.0: la classe comprende le operazioni strutturali sulle entità finzionali tra due stadi, come dice l'etichetta."@it .
 
@@ -1245,8 +1245,8 @@ rtfo:TextualOperation a owl:Class ;
 rtfo:ThematicRelation a owl:Class ;
     rdfs:label "Thematic attribution"@en,
         "Attribuzione tematica"@it ;
-    rdfs:comment "Links a passage or an entity to a theme."@en,
-        "Collega un passo o un'entità a un tema."@it ;
+    rdfs:comment "Links a passage (an expression, lrmoo:F2) to a theme."@en,
+        "Collega un passo (un'espressione, lrmoo:F2) a un tema."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom lrmoo:F2_Expression ;
@@ -1255,8 +1255,8 @@ rtfo:ThematicRelation a owl:Class ;
             owl:allValuesFrom rtfo:Theme ;
             owl:onProperty rtfo:hasObject ],
         rtfo:InterpretativeRelation ;
-    skos:definition "Links a passage or an entity to a theme."@en,
-        "Collega un passo o un'entità a un tema."@it .
+    skos:definition "Links a passage (an expression, lrmoo:F2) to a theme."@en,
+        "Collega un passo (un'espressione, lrmoo:F2) a un tema."@it .
 
 rtfo:Theme a owl:Class ;
     rdfs:label "Theme"@en,

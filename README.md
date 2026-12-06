@@ -30,7 +30,7 @@
 | `rtfo_ontology/` | **version 1.0 (2025)**, the ontology published with the article in *Humanities*: kept unchanged for reference (also in tag `v1.0`); not used by 1.1 |
 
 ## Data in numbers (1.1.0)
-601 attributions (521 by G. Arena; 61 by M. Grasso; 12 by A. Di Silvestro; 4 by F. Vaccaneo; 3 by A. Sichera), each with source and interpretation criterion; 129 genetic operations (106 between stages of the text, 16 from the real to the fictional, 2 within the fiction, 5 on the text); 322 folios and 224 page zones of the manuscript and the notes; 5,404 apparatus entries of the critical edition (5,398 variation units and 6 notes). 1,805 mentions of characters and places in the texts.
+602 attributions (522 by G. Arena; 61 by M. Grasso; 12 by A. Di Silvestro; 4 by F. Vaccaneo; 3 by A. Sichera), each with source and interpretation criterion; 130 genetic operations (107 between stages of the text or within one stage, 17 from the real to the fictional, 1 within the fiction, 5 on the text); 322 folios and 224 page zones of the manuscript and the notes; 5,404 apparatus entries of the critical edition (5,398 variation units and 6 notes). 1,805 mentions of characters and places in the texts.
 
 ## Use
 - Open `rtfo-completo.ttl` in Protégé to browse classes and individuals together and run a reasoner (HermiT: consistent); open `rtfo-struttura.owl` for the structure alone.
