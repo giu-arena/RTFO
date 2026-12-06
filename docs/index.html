@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RTFO — Real-To-Fictional Ontology</title><style>
+:root{--bg:#fbfaf7;--fg:#1d1b18;--mut:#6b655c;--acc:#7a2e1c;--line:#e4dfd5;--card:#ffffff;--code:#f3efe7}
+@media (prefers-color-scheme:dark){:root{--bg:#161513;--fg:#ece8e1;--mut:#a39d93;--acc:#e28d6c;--line:#33302b;--card:#1e1c19;--code:#26231f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Georgia,"Iowan Old Style",serif}
+header,main,footer{max-width:960px;margin:0 auto;padding:0 16px}header{padding-top:40px;border-bottom:1px solid var(--line)}
+h1{font-size:2.1rem;margin:.2em 0}h2{margin-top:2.2em;border-bottom:1px solid var(--line);padding-bottom:.2em}h3{margin-bottom:.2em}
+a{color:var(--acc)}code{font:0.88em ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--code);padding:0 .25em;border-radius:3px}
+.kind{font:600 .72rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin-left:.4em}
+.term{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 18px;margin:14px 0}
+.labels{margin:.1em 0;color:var(--mut)}.iri{font-size:.85rem;color:var(--mut);overflow-wrap:anywhere}.note{font-size:.92rem;color:var(--mut)}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.2em 1em;font-size:.93rem}dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%;font-size:.88rem;display:block;overflow-x:auto}th,td{border-bottom:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.2em 1em;font-size:.95rem}.it{color:var(--mut);font-size:.9em}
+nav ul{columns:2;font-size:.92rem}ul ul{margin:0}.toc a{text-decoration:none}footer{color:var(--mut);font-size:.85rem;padding:40px 16px}
+@media(max-width:600px){nav ul{columns:1}dl,.meta{grid-template-columns:1fr}}</style></head><body>
+<header><p class="kind">w3id.org/rtfo</p><h1>Real-To-Fictional Ontology</h1>
+<p>An OWL 2 ontology and a knowledge graph for the genesis of literary works: avant-text, genetic apparatus, and the passage from real people and places to fictional ones. Case study: Cesare Pavese, <em>La luna e i falò</em> (1950).</p>
+<p class="it">Ontologia OWL 2 e grafo di conoscenza per la genesi delle opere letterarie: avantesto, apparato genetico, passaggio da persone e luoghi reali a personaggi e luoghi finzionali.</p></header>
+<main><h2>Resources</h2><ul>
+<li><a href="ontology/">Ontology documentation</a> (pyLODE; <a href="ontology/index-it.html">italiano</a>) · <a href="ontology/vocab.html">vocabularies</a> · <a href="ontology/cao.html">apparatus module</a> · <a href="ontology/indice-bilingue.html">bilingual index with usage counts</a> · <a href="https://service.tib.eu/webvowl/#iri=https://giu-arena.github.io/RTFO/ontology/rtfo.owl">diagram (WebVOWL)</a> (<a href="ontology/rtfo.ttl">Turtle</a>, <a href="ontology/rtfo.owl">RDF/XML</a>, <a href="ontology/rtfo.jsonld">JSON-LD</a>)</li>
+<li><a href="sparql.html">Query the knowledge graph in the browser (SPARQL)</a></li>
+<li><a href="data/rtfo-data-derived.trig">Data (TriG, public version)</a></li>
+<li><a href="https://github.com/giu-arena/RTFO">Source repository</a> · <a href="https://github.com/giu-arena/RTFO/releases">Releases (Zenodo DOI)</a></li></ul>
+<h2>Cite</h2><p>Arena, G. (2025). Avant-Texts, Characters and Factoids: Interpreting the Genesis of <em>La luna e i falò</em> Through an Ontology. <em>Humanities</em>, 14(8), 162. <a href="https://doi.org/10.3390/h14080162">doi:10.3390/h14080162</a></p>
+<p>Software and data: see the Zenodo DOI of the release (CITATION.cff in the repository).</p></main>
+<footer>RTFO 1.1.0 · CC BY 4.0</footer></body></html>

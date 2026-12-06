@@ -1,0 +1,342 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rtfo: <https://w3id.org/rtfo/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#ArchivalFond> dcterms:isReplacedBy crm:E78_Curated_Holding ;
+    skos:changeNote "Archival fonds are CIDOC CRM curated holdings (as in v1.0); see alignments/rtfo-align-rico.ttl for RiC-O record sets."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Archive> dcterms:isReplacedBy rtfo:Archive .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#AvantTextualMaterial> dcterms:isReplacedBy rtfo:AuthorialPreparatoryMaterial ;
+    skos:changeNote "Renamed: authorial preparatory material. Being avant-text of a work is an attribution (rtfo:GeneticRoleAssignment)."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#BiographicalAvantText> dcterms:isReplacedBy rtfo:ContextualMaterial ;
+    skos:changeNote "Being avant-text is an attribution (rtfo:GeneticRoleAssignment, role:biographical), not a class."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#BiographicalEvent> dcterms:isReplacedBy rtfo:BiographicalEvent .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#BiographicalRelation> dcterms:isReplacedBy rtfo:BiographicalRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#BiographicalSource> dcterms:isReplacedBy rtfo:ContextualMaterial,
+        rtfo:Testimony ;
+    skos:changeNote "Documents are typed by what they are; their biographical role is a rtfo:GeneticRoleAssignment with role:biographical."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Chapter> dcterms:isReplacedBy rtfo:Chapter .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#ChapterPlan> dcterms:isReplacedBy rtfo:ChapterPlan .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#ChapterRelation> dcterms:isReplacedBy rtfo:ChapterRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#ContextualMaterial> dcterms:isReplacedBy rtfo:ContextualMaterial .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#CriticalEdition> dcterms:isReplacedBy rtfo:CriticalEdition .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#CriticalSource> dcterms:isReplacedBy rtfo:CriticalSource .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#DefinitiveExpression> dcterms:isReplacedBy rtfo:CompleteExpression ;
+    skos:changeNote "Renamed: the class covers complete, not necessarily final, versions (manuscript, typescript, print)."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Diary> dcterms:isReplacedBy rtfo:Diary .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Draft> dcterms:isReplacedBy rtfo:Draft .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Edition> dcterms:isReplacedBy rtfo:Edition .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Essay> dcterms:isReplacedBy rtfo:Essay .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#EventRelation> dcterms:isReplacedBy rtfo:EventRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#EventRelationType> dcterms:isReplacedBy rtfo:EventRelationType .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#FictionalBuilding> dcterms:isReplacedBy rtfo:FictionalBuilding .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#FictionalCharacter> dcterms:isReplacedBy rtfo:FictionalCharacter .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#FictionalCity> dcterms:isReplacedBy rtfo:FictionalCity .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#FictionalEntity> dcterms:isReplacedBy rtfo:FictionalEntity .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#FictionalEntityCreation> dcterms:isReplacedBy rtfo:FictionalEntityCreation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#FictionalEvent> dcterms:isReplacedBy rtfo:FictionalEvent .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#FictionalLandscape> dcterms:isReplacedBy rtfo:FictionalLandscape .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#FictionalPlace> dcterms:isReplacedBy rtfo:FictionalPlace .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#GeneticExpression> dcterms:isReplacedBy rtfo:GeneticExpression .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#GeneticWork> dcterms:isReplacedBy rtfo:GeneticWork .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#HasPageSide> dcterms:isReplacedBy rtfo:hasPageSide .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#HistoricalEvent> dcterms:isReplacedBy rtfo:HistoricalEvent .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#HistoricalSource> dcterms:isReplacedBy rtfo:HistoricalDocument .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#HumanRelation> dcterms:isReplacedBy rtfo:HumanRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#HumanRelationType> dcterms:isReplacedBy rtfo:HumanRelationType .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#InterpretativeRelation> dcterms:isReplacedBy rtfo:InterpretativeRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#IntertextualRelation> dcterms:isReplacedBy rtfo:IntertextualRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#IntertextualityType> dcterms:isReplacedBy rtfo:IntertextualityType .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#IsDateOf> skos:changeNote "Inverse no longer declared: query rtfo:hasWritingDate / rtfo:hasPublicationDate in reverse."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#JournalEntry> dcterms:isReplacedBy rtfo:JournalEntry .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Keyword> dcterms:isReplacedBy rtfo:Keyword .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Letter> dcterms:isReplacedBy rtfo:Letter .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#LetterCollection> dcterms:isReplacedBy rtfo:LetterCollection .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#ListOfCharacters> dcterms:isReplacedBy rtfo:ListOfCharacters .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#LiteraryProjectMaterial> dcterms:isReplacedBy rtfo:LiteraryProjectMaterial .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#LiteraryReference> dcterms:isReplacedBy rtfo:LiteraryReference .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#LiteraryWork> dcterms:isReplacedBy rtfo:LiteraryWork .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Manuscript> dcterms:isReplacedBy rtfo:Manuscript .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#ManuscriptVersion> dcterms:isReplacedBy rtfo:CompleteExpression ;
+    skos:changeNote "Versions are complete expressions; manuscript, typescript or print follows from the manifestation that embodies them (lrmoo:R4_embodies)."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#MarginalNote> dcterms:isReplacedBy rtfo:MarginalNote .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#NarrativeModificationType> dcterms:isReplacedBy rtfo:NarrativeModificationType .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Novel> dcterms:isReplacedBy rtfo:Novel .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Organization> dcterms:isReplacedBy rtfo:Organization .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Page> dcterms:isReplacedBy rtfo:Page .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#PhisicalSupport> dcterms:isReplacedBy rtfo:PhysicalSupport ;
+    skos:changeNote "Typo corrected."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#PoetryCollection> dcterms:isReplacedBy rtfo:PoetryCollection .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#ProcessualFragment> dcterms:isReplacedBy rtfo:ProcessualFragment .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#PublishingHouse> dcterms:isReplacedBy rtfo:PublishingHouse .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#RealBuilding> dcterms:isReplacedBy rtfo:RealBuilding .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#RealCity> dcterms:isReplacedBy rtfo:RealCity .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#RealEvent> dcterms:isReplacedBy rtfo:RealEvent .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#RealLandscape> dcterms:isReplacedBy rtfo:RealLandscape .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#RealPerson> dcterms:isReplacedBy rtfo:RealPerson ;
+    skos:changeNote "Kept as a subclass of crm:E21_Person."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#RealPlace> dcterms:isReplacedBy rtfo:RealPlace ;
+    skos:changeNote "Kept as a subclass of crm:E53_Place, with rtfo:RealCity, rtfo:RealBuilding, rtfo:RealLandscape."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#RealToFictionalTransformation> dcterms:isReplacedBy rtfo:RealToFictionalTransformation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#RelationType> dcterms:isReplacedBy rtfo:RelationType .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#ShortStoryCollection> dcterms:isReplacedBy rtfo:ShortStoryCollection .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#SimilarityRelation> dcterms:isReplacedBy rtfo:SimilarityRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#SimilarityRelationType> dcterms:isReplacedBy rtfo:SimilarityRelationType .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Sketch> dcterms:isReplacedBy rtfo:Sketch .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#State> dcterms:isReplacedBy rtfo:State .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#StateRelation> dcterms:isReplacedBy rtfo:StateRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#StateType> dcterms:isReplacedBy rtfo:StateType .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Symbol> dcterms:isReplacedBy rtfo:Symbol .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#SymbolType> dcterms:isReplacedBy rtfo:SymbolType .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#SymbolicRelation> dcterms:isReplacedBy rtfo:SymbolicRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#TextChunk> dcterms:isReplacedBy rtfo:TextChunk .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#TextCreationEvent> dcterms:isReplacedBy rtfo:TextCreationEvent .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#TextModificationEvent> dcterms:isReplacedBy rtfo:TextModificationEvent .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#TextualRelation> dcterms:isReplacedBy rtfo:TextualRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#TextualUnit> dcterms:isReplacedBy rtfo:TextualUnit .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#ThematicRelation> dcterms:isReplacedBy rtfo:ThematicRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Theme> dcterms:isReplacedBy rtfo:Theme .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#ThemeType> dcterms:isReplacedBy rtfo:ThemeType .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Trait> dcterms:isReplacedBy rtfo:Trait .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#TraitRelation> dcterms:isReplacedBy rtfo:TraitRelation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#TraitType> dcterms:isReplacedBy rtfo:TraitType .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Typescript> dcterms:isReplacedBy rtfo:Typescript .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#TypescriptVersion> dcterms:isReplacedBy rtfo:CompleteExpression ;
+    skos:changeNote "Versions are complete expressions; manuscript, typescript or print follows from the manifestation that embodies them (lrmoo:R4_embodies)."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#VolumeOfEssays> dcterms:isReplacedBy rtfo:VolumeOfEssays .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#assignsRelationPropertyOfType> dcterms:isReplacedBy rtfo:assignsRelationPropertyOfType .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#carriedOutBy> dcterms:isReplacedBy rtfo:carriedOutBy .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#evolvesFrom> dcterms:isReplacedBy rtfo:evolvesFrom .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#evolvesTo> dcterms:isReplacedBy rtfo:evolvesTo .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasAnnotation> dcterms:isReplacedBy rtfo:hasAnnotation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasAuthor> dcterms:isReplacedBy rtfo:hasAuthor .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasChapterTitle> dcterms:isReplacedBy rtfo:hasChapterTitle .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasDate> dcterms:isReplacedBy rtfo:hasPublicationDate,
+        rtfo:hasWritingDate ;
+    skos:changeNote "Split by kind of date."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasEditor> dcterms:isReplacedBy crm:P14_carried_out_by ;
+    skos:changeNote "Editorship is the creation of the edition (P14 on the creation event)."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasGeneticFragment> dcterms:isReplacedBy rtfo:hasGeneticFragment .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasGeneticWork> dcterms:isReplacedBy rtfo:hasGeneticWork .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasInfluenced> dcterms:isReplacedBy rtfo:hasInfluenced .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasInspired> dcterms:isReplacedBy rtfo:hasInspired .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasName> dcterms:isReplacedBy rtfo:hasName .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasNickname> dcterms:isReplacedBy rtfo:hasNickname .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasNote> dcterms:isReplacedBy rtfo:hasNote .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasObject> dcterms:isReplacedBy rtfo:hasObject .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasPageNumber> dcterms:isReplacedBy rtfo:hasPageNumber .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasPart> dcterms:isReplacedBy rtfo:hasPhysicalPart,
+        rtfo:hasTextualPart ;
+    skos:changeNote "Split into textual (structural) and physical parts; passages use rtfo:isPassageOf."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasParticipant> dcterms:isReplacedBy crm:P11_had_participant,
+        rtfo:hasFictionalParticipant ;
+    skos:changeNote "Fictional vs real events."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasPublicationPlace> dcterms:isReplacedBy rtfo:hasPublicationPlace .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasPublisher> dcterms:isReplacedBy rtfo:hasPublisher .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasSignature> dcterms:isReplacedBy rtfo:hasSignature .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasSource> dcterms:isReplacedBy rtfo:hasSource .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasStated> dcterms:isReplacedBy rtfo:hasStated .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasStatement> dcterms:isReplacedBy rtfo:hasStatement .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasSubject> dcterms:isReplacedBy rtfo:hasSubject .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasSurname> dcterms:isReplacedBy rtfo:hasSurname .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasTextContent> dcterms:isReplacedBy rtfo:hasTextContent .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#hasTitle> dcterms:isReplacedBy rtfo:hasTitle .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#includesTransformation> dcterms:isReplacedBy rtfo:includesTransformation .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isAnnotatedIn> dcterms:isReplacedBy rtfo:isAnnotatedIn .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isAuthorOf> dcterms:isReplacedBy rtfo:isAuthorOf .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isEditorOf> dcterms:isReplacedBy crm:P14i_performed .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isFictionalAnalogOf> dcterms:isReplacedBy rtfo:isFictionalAnalogOf .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isGeneticPartOf> dcterms:isReplacedBy rtfo:isGeneticPartOf .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isGeneticWorkOf> dcterms:isReplacedBy rtfo:isGeneticWorkOf .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isInfluencedBy> dcterms:isReplacedBy rtfo:isInfluencedBy .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isInspiredBy> dcterms:isReplacedBy rtfo:isInspiredBy .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isLocationOf> dcterms:isReplacedBy crm:P7i_witnessed .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isModifiedAttributionBy> dcterms:isReplacedBy rtfo:isModifiedAttributionBy .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isObjectOf> dcterms:isReplacedBy rtfo:isObjectOf .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isOverriddenAttributionBy> dcterms:isReplacedBy rtfo:isOverriddenAttributionBy .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isPartOf> dcterms:isReplacedBy rtfo:isPassageOf,
+        rtfo:isPhysicalPartOf,
+        rtfo:isTextualPartOf ;
+    skos:changeNote "Split into textual, physical and passage relations."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isParticipantOf> dcterms:isReplacedBy crm:P11i_participated_in .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isPublicationPlaceOf> dcterms:isReplacedBy rtfo:isPublicationPlaceOf .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isPublisherOf> dcterms:isReplacedBy rtfo:isPublisherOf .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isRealAnalogOf> dcterms:isReplacedBy rtfo:isRealAnalogOf .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isReferredToBy> dcterms:isReplacedBy rtfo:isReferredToBy .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isSourceOf> dcterms:isReplacedBy rtfo:isSourceOf .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isStatedBy> dcterms:isReplacedBy rtfo:isStatedBy .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isStatedIn> dcterms:isReplacedBy rtfo:isStatedIn .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isStoredIn> dcterms:isReplacedBy crm:P50_has_current_keeper ;
+    skos:changeNote "Custody is CIDOC CRM P50 (and RiC-O for archival description)."@en .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isSubjectOf> dcterms:isReplacedBy rtfo:isSubjectOf .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isTransformationIncludedIn> dcterms:isReplacedBy rtfo:isTransformationIncludedIn .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#isTypeOfRelationPropertyAssigned> dcterms:isReplacedBy rtfo:isTypeOfRelationPropertyAssigned .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#modifiesAttribution> dcterms:isReplacedBy rtfo:modifiesAttribution .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#overridesAttribution> dcterms:isReplacedBy rtfo:overridesAttribution .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#performed> dcterms:isReplacedBy rtfo:performed .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#refersTo> dcterms:isReplacedBy rtfo:refersTo .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#stores> dcterms:isReplacedBy crm:P50i_is_current_keeper_of .
+
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#tookPlaceIn> dcterms:isReplacedBy crm:P7_took_place_at,
+        rtfo:fictionallyTookPlaceIn ;
+    skos:changeNote "Fictional vs real events."@en .
+
+<https://w3id.org/rtfo/align/v1.0> a owl:Ontology ;
+    dcterms:description "Each RTFO 1.0 term (http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#) is linked with dcterms:isReplacedBy to the RTFO 1.1 term with the same meaning. Terms without a successor are listed with a skos:changeNote."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:title "RTFO 1.0 → 1.1 term mapping"@en ;
+    owl:versionInfo "1.1.0" .
+

@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rtfo: <https://w3id.org/rtfo/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/rtfo/align/prov> a owl:Ontology ;
+    dcterms:description "Signed attributions and genetic operations read as PROV activities. The provenance of each named graph is recorded with PROV-O in g:meta."@en ;
+    dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-10-18"^^xsd:date ;
+    dcterms:title "RTFO — PROV-O alignment"@en,
+        "RTFO — allineamento a PROV-O"@it ;
+    owl:imports <http://www.w3.org/ns/prov-o>,
+        <https://w3id.org/rtfo/ontology> ;
+    owl:versionInfo "1.1.0" .
+
+rtfo:DatingAssignment rdfs:subClassOf prov:Activity .
+
+rtfo:DerivationAssignment rdfs:subClassOf prov:Activity .
+
+rtfo:GeneticOperation rdfs:subClassOf prov:Activity .
+
+rtfo:GeneticRoleAssignment rdfs:subClassOf prov:Activity .
+
+rtfo:carriedOutBy rdfs:subPropertyOf prov:wasAssociatedWith .
+
+rtfo:evolvesFrom rdfs:subPropertyOf prov:wasDerivedFrom .
+
+rtfo:hasSource rdfs:subPropertyOf prov:used .
+

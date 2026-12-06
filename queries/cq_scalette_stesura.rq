@@ -1,0 +1,15 @@
+# Per ogni episodio: in quale fonte compare, con quale capitolo previsto, quando la fonte è datata
+# (data scritta o datazione proposta) e quando fu scritto in A il capitolo che porta quel numero.
+PREFIX rtfo: <https://w3id.org/rtfo/ontology#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?episodio ?fonte ?dataFonte ?capitolo ?stadioCap ?dataCapitolo WHERE {
+  ?cr a rtfo:ChapterRelation ; rtfo:hasSubject ?ev ; rtfo:hasObject ?ch ; rtfo:hasSource ?src .
+  ?ev rdfs:label ?episodio . ?ch rtfo:hasChapterTitle ?capitolo ; rtfo:inStage ?stg .
+  OPTIONAL { ?src rtfo:hasWritingDate ?t1 . ?t1 crm:P82a_begin_of_the_begin ?d1 }
+  OPTIONAL { ?da a rtfo:DatingAssignment ; rtfo:hasSubject ?src ; rtfo:hasObject ?t2 . ?t2 crm:P82a_begin_of_the_begin ?d2 }
+  OPTIONAL { ?mc rtfo:hasChapterTitle ?capitolo ; rtfo:inStage <https://w3id.org/rtfo/data/E_Manuscript_API10> ; rtfo:hasWritingDate ?t3 .
+             ?t3 crm:P82a_begin_of_the_begin ?dataCapitolo }
+  BIND(COALESCE(SUBSTR(STR(?d1),1,10), CONCAT("≥",SUBSTR(STR(?d2),1,10)), "") AS ?dataFonte)
+  BIND(REPLACE(STR(?src),".*/","") AS ?fonte) BIND(REPLACE(STR(?stg),".*/","") AS ?stadioCap)
+} ORDER BY ?episodio ?dataFonte

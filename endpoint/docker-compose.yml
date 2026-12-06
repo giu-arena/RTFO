@@ -1,0 +1,13 @@
+services:
+  fuseki:
+    image: stain/jena-fuseki:5.1.0
+    environment:
+      ADMIN_PASSWORD: "change-me"
+      JVM_ARGS: "-Xmx2g"
+    ports:
+      - "3030:3030"
+    volumes:
+      - ./config.ttl:/fuseki/config.ttl:ro
+      - ../data:/staging:ro
+      - ../ontology:/ontology:ro
+    command: ["/jena-fuseki/fuseki-server", "--config=/fuseki/config.ttl"]

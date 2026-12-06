@@ -1,0 +1,197 @@
+@prefix cao: <https://w3id.org/cao/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rtfo: <https://w3id.org/rtfo/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+crm:P3_has_note skos:scopeNote "Sulle voci d'apparato: la nota dell'editrice, come stampata nell'edizione critica (come in CAO)."@it .
+
+cao:addition a cao:ReadingType ;
+    rdfs:label "addition"@en,
+        "aggiunta"@it .
+
+cao:conjecture a cao:ReadingType ;
+    rdfs:label "conjecture"@en,
+        "congettura"@it .
+
+cao:correction a cao:ReadingType ;
+    rdfs:label "correction"@en,
+        "correzione"@it .
+
+cao:deletion a cao:ReadingType ;
+    rdfs:label "deletion"@en,
+        "cassatura"@it .
+
+cao:hasAttributedHand a owl:ObjectProperty ;
+    rdfs:label "has attributed hand"@en,
+        "ha mano attribuita"@it ;
+    rdfs:comment "This property relates a reading to a specific scribal hand."@en ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range prov:Agent ;
+    skos:scopeNote "In RTFO: chi ha scritto una lezione, ad esempio le correzioni a mano di Pavese sul dattiloscritto dA."@it .
+
+cao:hasBaseReading a owl:ObjectProperty ;
+    rdfs:label "has base reading"@en,
+        "ha lezione a testo"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range cao:BaseReading ;
+    rdfs:subPropertyOf cao:hasReading .
+
+cao:hasReadingCause a owl:ObjectProperty ;
+    rdfs:label "has reading cause"@en,
+        "ha causa"@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range cao:ReadingCause .
+
+cao:hasReadingType a owl:ObjectProperty ;
+    rdfs:label "has reading type"@en,
+        "ha tipo di lezione"@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range cao:ReadingType .
+
+cao:isWitnessedBy a owl:ObjectProperty ;
+    rdfs:label "is witnessed by"@en,
+        "è attestata da"@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range lrmoo:F2_Expression ;
+    skos:scopeNote "In RTFO il codominio è il testo (lrmoo:F2_Expression) del testimone: manoscritto A, dattiloscritto dA, edizione a stampa."@it .
+
+cao:omission a cao:ReadingType ;
+    rdfs:label "omission"@en,
+        "omissione"@it .
+
+cao:transposition a cao:ReadingType ;
+    rdfs:label "transposition"@en,
+        "trasposizione"@it .
+
+cao:wasCorrectedTo a owl:ObjectProperty ;
+    rdfs:label "was corrected to"@en,
+        "fu corretta in"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subPropertyOf cao:isFollowedBy ;
+    skos:scopeNote "In RTFO lega due lezioni successive dello stesso testimone."@it .
+
+rtfo:apparatusWarning a owl:DatatypeProperty ;
+    rdfs:label "apparatus entry warning"@en,
+        "avvertenza sulla voce"@it ;
+    rdfs:comment "Warning on the apparatus entry. Value used: 'reading order to be checked against the edition', for entries whose note in the critical edition does not fix the order of the phases (for instance several independent interventions in the same note). The entries were checked against the PDF of Grasso's edition on 2026-12-05: the warning remains only where the order cannot be derived from the notation."@en,
+        "Avvertenza sulla voce d'apparato. Valore usato: «ordine delle lezioni da verificare sull'edizione», per le voci in cui la didascalia dell'edizione critica non fissa l'ordine delle fasi (per esempio più interventi indipendenti nella stessa didascalia). Le voci sono state controllate sul PDF dell'edizione Grasso il 5/12/2026: l'avvertenza resta solo dove l'ordine non si ricava dalla notazione."@it ;
+    rdfs:domain rtfo:ApparatusEntry ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rdf:langString ;
+    skos:definition "Warning on the apparatus entry. Value used: 'reading order to be checked against the edition', for entries whose note in the critical edition does not fix the order of the phases (for instance several independent interventions in the same note). The entries were checked against the PDF of Grasso's edition on 2026-12-05: the warning remains only where the order cannot be derived from the notation."@en,
+        "Avvertenza sulla voce d'apparato. Valore usato: «ordine delle lezioni da verificare sull'edizione», per le voci in cui la didascalia dell'edizione critica non fissa l'ordine delle fasi (per esempio più interventi indipendenti nella stessa didascalia). Le voci sono state controllate sul PDF dell'edizione Grasso il 5/12/2026: l'avvertenza resta solo dove l'ordine non si ricava dalla notazione."@it .
+
+rtfo:inferredExSilentio a owl:DatatypeProperty ;
+    rdfs:label "inferred ex silentio"@en,
+        "ricavata ex silentio"@it ;
+    rdfs:comment "True when Grasso does not cite the witness and the reading is derived from her editorial criteria (the witness has the reading of the text)."@en,
+        "Vero se Grasso non cita il testimone e la lezione è ricavata dai suoi criteri (il testimone ha la lezione del testo)."@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:boolean ;
+    skos:definition "True when Grasso does not cite the witness and the reading is derived from her editorial criteria (the witness has the reading of the text)."@en,
+        "Vero se Grasso non cita il testimone e la lezione è ricavata dai suoi criteri (il testimone ha la lezione del testo)."@it .
+
+rtfo:isOnPage a owl:ObjectProperty ;
+    rdfs:label "is on page"@en,
+        "sta sulla carta"@it ;
+    rdfs:comment "Leaf of manuscript A on which the place of the entry is found."@en,
+        "Carta del manoscritto A su cui si trova il luogo della voce."@it ;
+    rdfs:domain rtfo:ApparatusEntry ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:Page ;
+    skos:definition "Leaf of manuscript A on which the place of the entry is found."@en,
+        "Carta del manoscritto A su cui si trova il luogo della voce."@it .
+
+rtfo:phaseLabel a owl:DatatypeProperty ;
+    rdfs:label "phase label"@en,
+        "fase di Grasso"@it ;
+    rdfs:comment "Phase number given by Grasso in the apparatus (1, 2, 1a…)."@en,
+        "Numero di fase dato da Grasso nell'apparato (1, 2, 1a…)."@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "Phase number given by Grasso in the apparatus (1, 2, 1a…)."@en,
+        "Numero di fase dato da Grasso nell'apparato (1, 2, 1a…)."@it .
+
+<https://w3id.org/rtfo/ontology/cao> a owl:Ontology ;
+    rdfs:label "RTFO — modulo apparato critico (CAO)"@it ;
+    dcterms:bibliographicCitation "Giovannetti, F. (2019). The Critical Apparatus Ontology (CAO), version 0.9. https://w3id.org/cao/" ;
+    dcterms:creator "Giuseppe Arena" ;
+    dcterms:description "Critical Apparatus Ontology terms used by RTFO, with their IRIs and original axioms, without importing CAO: the apparatus entries of the critical edition become variation units with one reading per witness and phase."@en,
+        "Termini della Critical Apparatus Ontology usati da RTFO, con i loro IRI e i loro assiomi originali, senza importare CAO: le voci d'apparato dell'edizione critica diventano unità di variazione con una lezione per testimone e per fase."@it ;
+    dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:references <https://w3id.org/cao> ;
+    dcterms:source <https://fgiovannetti.github.io/cao/> ;
+    dcterms:title "RTFO — critical apparatus module (CAO)"@en ;
+    rdfs:seeAlso <https://fgiovannetti.github.io/cao/> ;
+    owl:imports <https://w3id.org/rtfo/ontology>,
+        <https://w3id.org/rtfo/vocab> ;
+    owl:versionIRI <https://w3id.org/rtfo/ontology/cao/1.1.0> ;
+    owl:versionInfo "1.1.0" .
+
+cao:BaseReading a owl:Class ;
+    rdfs:label "base reading"@en,
+        "lezione a testo"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subClassOf cao:Reading .
+
+cao:ReadingCause a owl:Class ;
+    rdfs:label "reading cause"@en,
+        "causa della lezione"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subClassOf crm:E55_Type .
+
+cao:follows a owl:ObjectProperty ;
+    rdfs:label "follows"@en,
+        "segue"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> .
+
+cao:hasReading a owl:ObjectProperty ;
+    rdfs:label "has reading"@en,
+        "ha lezione"@it ;
+    rdfs:domain cao:VariationUnit ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range cao:Reading .
+
+cao:isFollowedBy a owl:ObjectProperty ;
+    rdfs:label "is followed by"@en,
+        "è seguita da"@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range cao:Reading ;
+    owl:inverseOf cao:follows .
+
+cao:VariationUnit a owl:Class ;
+    rdfs:label "variation unit"@en,
+        "unità di variazione"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subClassOf crm:E89_Propositional_Object .
+
+rtfo:ApparatusEntry rdfs:subClassOf cao:VariationUnit .
+
+cao:ReadingType a owl:Class ;
+    rdfs:label "reading type"@en,
+        "tipo di lezione"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subClassOf crm:E55_Type .
+
+cao:Reading a owl:Class ;
+    rdfs:label "reading"@en,
+        "lezione"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subClassOf crm:E89_Propositional_Object .
+

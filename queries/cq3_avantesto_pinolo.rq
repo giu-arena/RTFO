@@ -1,0 +1,11 @@
+# CQ3 (Query A3). Quali testimonianze di Pinolo Scaglione sono attribuite all'avantesto biografico del romanzo, da chi,
+# e su quali stesure o eventi della genesi hanno influito?
+PREFIX rtfo: <https://w3id.org/rtfo/ontology#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX d:    <https://w3id.org/rtfo/data/>
+PREFIX role: <https://w3id.org/rtfo/vocab/genetic-role/>
+SELECT ?documento ?ruolo ?attribuitoDa ?influisceSu WHERE {
+  ?documento rtfo:isStatedBy d:PinoloScaglione .
+  ?ra a rtfo:GeneticRoleAssignment ; rtfo:hasSubject ?documento ; rtfo:hasGeneticRole ?ruolo ; crm:P14_carried_out_by ?attribuitoDa .
+  OPTIONAL { { ?influisceSu rtfo:isInfluencedBy ?documento } UNION { ?influisceSu rtfo:hasSource ?documento . ?influisceSu a crm:E7_Activity } }
+} ORDER BY ?documento

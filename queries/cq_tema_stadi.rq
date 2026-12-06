@@ -1,0 +1,19 @@
+# Un tema o un simbolo attraverso gli stadi: per ogni occorrenza il materiale, lo stadio, la data, chi la sostiene e con quale criterio.
+PREFIX rtfo: <https://w3id.org/rtfo/ontology#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX hico: <http://purl.org/emmedi/hico/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX op:   <https://w3id.org/rtfo/vocab/operation/>
+PREFIX d:    <https://w3id.org/rtfo/data/>
+PREFIX g:    <https://w3id.org/rtfo/graph/>
+SELECT DISTINCT ?tema ?materiale ?tipoMateriale ?stadio ?data ?chi ?criterio ?nota
+WHERE {
+  ?r a ?cls ; rtfo:hasSubject ?materiale ; rtfo:hasObject ?tema ; crm:P14_carried_out_by ?chi ; hico:hasInterpretationCriterion ?criterio .
+  FILTER(?cls IN (rtfo:ThematicRelation, rtfo:SymbolicRelation))
+  OPTIONAL { ?materiale (rtfo:isPassageOf|rtfo:isWithin)?/rtfo:inStage ?stadio }
+  OPTIONAL { ?materiale a ?tipoMateriale . FILTER(?tipoMateriale IN (rtfo:TextualUnit, rtfo:ChapterPlan, rtfo:TextChunk, rtfo:Letter, rtfo:LiteraryReference, rtfo:Chapter)) }
+  OPTIONAL { ?materiale rtfo:isPassageOf?/rtfo:hasWritingDate/crm:P82a_begin_of_the_begin ?data }
+  OPTIONAL { ?r rtfo:hasNote ?nota }
+}
+ORDER BY ?tema ?data ?stadio

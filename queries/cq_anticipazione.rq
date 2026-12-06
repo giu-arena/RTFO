@@ -1,0 +1,28 @@
+# Appunti anticipatori e a posteriori. Per ogni derivazione appunto → capitolo (o passo), confronta la data
+# dell'appunto (diretta o dedotta) con la data di stesura del capitolo in A e riporta il segno che marca l'appunto.
+PREFIX rtfo: <https://w3id.org/rtfo/ontology#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX hico: <http://purl.org/emmedi/hico/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX op:   <https://w3id.org/rtfo/vocab/operation/>
+PREFIX d:    <https://w3id.org/rtfo/data/>
+PREFIX g:    <https://w3id.org/rtfo/graph/>
+SELECT DISTINCT ?appunto ?testo ?dataAppIni ?dataAppFin ?capitolo ?dataCapIni ?dataCapFin ?segno ?strumento ?chi ?criterio
+WHERE {
+  ?a a rtfo:DerivationAssignment ; rtfo:hasSubject ?t ; rtfo:hasObject ?appunto ;
+     crm:P14_carried_out_by ?chi ; hico:hasInterpretationCriterion ?criterio .
+  ?t rtfo:isPassageOf? ?ch . ?ch a rtfo:Chapter ; rtfo:hasChapterTitle ?capitolo .
+  ?man a rtfo:Chapter ; rtfo:hasChapterTitle ?capitolo ; rtfo:inStage d:E_Manuscript_API10 ; rtfo:hasWritingDate ?tsC .
+  ?tsC crm:P82a_begin_of_the_begin ?dataCapIni ;
+       crm:P82b_end_of_the_end ?dataCapFin .
+  OPTIONAL {
+    { ?appunto rtfo:isPassageOf? ?ap . ?ap rtfo:hasWritingDate ?tsA }
+    UNION { ?da a rtfo:DatingAssignment ; rtfo:hasSubject ?appunto ; rtfo:hasObject ?tsA }
+    ?tsA crm:P82a_begin_of_the_begin ?dataAppIni ;
+         crm:P82b_end_of_the_end ?dataAppFin . }
+  OPTIONAL { ?appunto rtfo:hasTextContent ?testo }
+  OPTIONAL { ?m a crm:E37_Mark ; rtfo:refersTo ?appunto ; crm:P2_has_type ?segno , ?strumento .
+             FILTER(STRSTARTS(STR(?segno), STR(d:mark_)) && STRSTARTS(STR(?strumento), STR(d:medium_))) }
+}
+ORDER BY ?dataAppIni ?appunto

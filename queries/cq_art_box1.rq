@@ -1,0 +1,13 @@
+# Articolo, riquadro 1: le voci d'apparato in cui Canelli compare nella nota ma non nel lemma (toponimo tolto).
+PREFIX rtfo: <https://w3id.org/rtfo/ontology#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX hico: <http://purl.org/emmedi/hico/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX op:   <https://w3id.org/rtfo/vocab/operation/>
+PREFIX d:    <https://w3id.org/rtfo/data/>
+PREFIX g:    <https://w3id.org/rtfo/graph/>
+SELECT ?voce ?stadio ?lemma WHERE {
+  ?voce a rtfo:ApparatusEntry ; rtfo:lemma ?lemma ; crm:P3_has_note ?nota ; rtfo:inStage ?stadio .
+  FILTER (REGEX(?nota, "Canelli") && !REGEX(?lemma, "Canelli"))
+} ORDER BY ?voce

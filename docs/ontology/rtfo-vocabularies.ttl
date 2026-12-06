@@ -1,0 +1,267 @@
+@prefix cao: <https://w3id.org/cao/> .
+@prefix crit: <https://w3id.org/rtfo/vocab/criterion/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hico: <http://purl.org/emmedi/hico/> .
+@prefix op: <https://w3id.org/rtfo/vocab/operation/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdg: <https://w3id.org/rtfo/vocab/reading/> .
+@prefix role: <https://w3id.org/rtfo/vocab/genetic-role/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+role:biographical a crm:E55_Type,
+        skos:Concept ;
+    skos:broader role:exogenetic ;
+    skos:definition "Written or oral testimonies, also by others than the author, on people and facts of the author's life that criticism links to the genesis of the work."@en,
+        "Testimonianze scritte o orali, anche non d'autore, su persone e fatti della vita dell'autore che la critica collega alla genesi dell'opera."@it ;
+    skos:inScheme role: ;
+    skos:prefLabel "biographical avant-text"@en,
+        "avantesto biografico"@it .
+
+role:historical a crm:E55_Type,
+        skos:Concept ;
+    skos:broader role:exogenetic ;
+    skos:definition "Historical document (chronicle, record, newspaper) about the events the work draws on."@en,
+        "Documento storico (cronaca, atto, giornale) sui fatti a cui l'opera attinge."@it ;
+    skos:inScheme role: ;
+    skos:prefLabel "historical avant-text"@en,
+        "avantesto storico"@it .
+
+rdg:alternative a skos:Concept,
+        cao:ReadingType ;
+    skos:definition "Co-present alternative reading: the author writes two readings without cancelling either."@en,
+        "Lezione alternativa compresente: l'autore scrive due lezioni senza cassarne nessuna."@it ;
+    skos:inScheme rdg: ;
+    skos:prefLabel "alternative"@en,
+        "alternativa"@it ;
+    skos:topConceptOf rdg: .
+
+rdg:systematicCorrection a skos:Concept,
+        cao:ReadingCause ;
+    skos:definition "Correction repeated throughout the witness (Gisella > Silvia, Crevalcore > Crevalcuore), not recorded by Grasso; entry added by G. Arena."@en,
+        "Correzione ripetuta in tutto il testimone (Gisella > Silvia, Crevalcore > Crevalcuore), non registrata da Grasso; voce aggiunta da G. Arena."@it ;
+    skos:inScheme rdg: ;
+    skos:prefLabel "systematic correction"@en,
+        "correzione sistematica"@it ;
+    skos:topConceptOf rdg: .
+
+cao:addition skos:inScheme op:textual .
+
+cao:correction skos:inScheme op:textual .
+
+cao:deletion skos:inScheme op:textual .
+
+cao:transposition skos:inScheme op:textual .
+
+crit:contemporaryDocument a hico:InterpretationCriterion,
+        skos:Concept ;
+    skos:definition "The attribution rests on a document from the time of writing (1949–1950) that documents it without stating it verbatim."@en,
+        "L'attribuzione si fonda su un documento del tempo della stesura (1949–1950) che non la dichiara alla lettera ma la documenta."@it ;
+    skos:inScheme crit: ;
+    skos:prefLabel "contemporary document"@en,
+        "documento coevo"@it ;
+    skos:topConceptOf crit: .
+
+crit:criticalInterpretation a hico:InterpretationCriterion,
+        skos:Concept ;
+    skos:definition "The attribution is the scholar's inference or conjecture from comparing the sources."@en,
+        "L'attribuzione è un'inferenza o una congettura dello studioso dal confronto delle fonti."@it ;
+    skos:inScheme crit: ;
+    skos:prefLabel "critical interpretation"@en,
+        "interpretazione critica"@it ;
+    skos:topConceptOf crit: .
+
+crit:laterTestimony a hico:InterpretationCriterion,
+        skos:Concept ;
+    skos:definition "The attribution rests on a testimony given after 1950 (memoirs, interviews, biographies)."@en,
+        "L'attribuzione si fonda su una testimonianza resa dopo il 1950 (ricordi, interviste, biografie)."@it ;
+    skos:inScheme crit: ;
+    skos:prefLabel "later testimony"@en,
+        "testimonianza posteriore"@it ;
+    skos:topConceptOf crit: .
+
+crit:statedInSource a hico:InterpretationCriterion,
+        skos:Concept ;
+    skos:definition "The source explicitly says what the attribution states (the text of the novel, a note, a letter)."@en,
+        "La fonte dice esplicitamente ciò che l'attribuzione afferma (il testo del romanzo, un appunto, una lettera)."@it ;
+    skos:inScheme crit: ;
+    skos:prefLabel "stated in the source"@en,
+        "dichiarato nella fonte"@it ;
+    skos:topConceptOf crit: .
+
+role:endogenetic a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Authorial material directly linked to the writing of the work (notes, chapter plans, drafts)."@en,
+        "Materiale d'autore direttamente legato alla scrittura dell'opera (appunti, scalette, stesure)."@it ;
+    skos:inScheme role: ;
+    skos:prefLabel "endogenetic"@en,
+        "endogenetico"@it ;
+    skos:topConceptOf role: .
+
+role:epigenetic a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Material later than the publication that concerns the work, including later testimonies on its genesis."@en,
+        "Materiale successivo alla pubblicazione che riguarda l'opera, incluse le testimonianze a posteriori sulla genesi."@it ;
+    skos:inScheme role: ;
+    skos:prefLabel "epigenetic"@en,
+        "epigenetico"@it ;
+    skos:topConceptOf role: .
+
+op:dislocation a crm:E55_Type,
+        skos:Concept ;
+    skos:broader op:alteration ;
+    skos:definition "The place of an event changes (spatial transposition)."@en,
+        "Cambia il luogo di un evento (trasposizione spaziale)."@it ;
+    skos:inScheme op:narratological ;
+    skos:prefLabel "dislocation"@en,
+        "dislocazione"@it ;
+    skos:topConceptOf op:narratological .
+
+op:invention a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "The attribution has no earlier attribution and no documented real model."@en,
+        "L'attribuzione non ha un'attribuzione precedente né un modello reale documentato."@it ;
+    skos:inScheme op:fictional ;
+    skos:prefLabel "invention"@en,
+        "invenzione"@it ;
+    skos:topConceptOf op:fictional .
+
+op:pragmaticTransposition a crm:E55_Type,
+        skos:Concept ;
+    skos:broader op:transfer ;
+    skos:definition "The course of an action changes, for example its agent (Genette, pragmatic transposition)."@en,
+        "Cambia lo svolgimento di un'azione, per esempio chi la compie (Genette, trasposizione pragmatica)."@it ;
+    skos:inScheme op:narratological ;
+    skos:prefLabel "pragmatic transposition"@en,
+        "trasposizione pragmatica"@it ;
+    skos:topConceptOf op:narratological .
+
+op:retention a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "The later stage keeps the same attribution: same subject and same object. Chapters of A and of the print with the same number count as the same chapter."@en,
+        "Lo stadio successivo conserva la stessa attribuzione: stesso soggetto e stesso oggetto. I capitoli di A e della stampa con lo stesso numero valgono come lo stesso capitolo."@it ;
+    skos:example "Nuto plays the clarinet in the notes and in the novel."@en,
+        "Nuto suona il clarino negli appunti e nel romanzo."@it ;
+    skos:inScheme op:fictional ;
+    skos:prefLabel "retention"@en,
+        "mantenimento"@it ;
+    skos:topConceptOf op:fictional .
+
+op:reversion a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "A value abandoned in an intermediate stage reappears: A → B → A."@en,
+        "Riappare un valore abbandonato in uno stadio intermedio: A → B → A."@it ;
+    skos:example "Nuto the waiter who goes back to being a vat-maker."@en,
+        "Nuto cameriere che torna costruttore di bigonce."@it ;
+    skos:inScheme op:fictional ;
+    skos:prefLabel "reversion"@en,
+        "ritorno"@it ;
+    skos:topConceptOf op:fictional .
+
+op:transmotivation a crm:E55_Type,
+        skos:Concept ;
+    skos:broader op:alteration ;
+    skos:definition "The motive of an action changes while the action stays (Genette, transmotivation)."@en,
+        "Cambia il motivo di un'azione, mentre l'azione resta (Genette, transmotivazione)."@it ;
+    skos:inScheme op:narratological ;
+    skos:prefLabel "transmotivation"@en,
+        "transmotivazione"@it ;
+    skos:topConceptOf op:narratological .
+
+<https://w3id.org/rtfo/vocab> a owl:Ontology ;
+    dcterms:creator "Giuseppe Arena" ;
+    dcterms:description "SKOS concept schemes used by RTFO: operations on fictional entities and on the text, interpretation criteria, genetic roles of documents, reading causes."@en,
+        "Schemi di concetti SKOS usati da RTFO: operazioni sulle entità finzionali e sul testo, criteri dell'interpretazione, ruoli genetici dei documenti, cause delle lezioni."@it ;
+    dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:title "RTFO controlled vocabularies"@en,
+        "RTFO — vocabolari controllati"@it ;
+    owl:versionIRI <https://w3id.org/rtfo/vocab/1.1.0> ;
+    owl:versionInfo "1.1.0" .
+
+op:transfer a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "The same value, or the same role in a scene (a character as participant in an event), passes from one subject to another."@en,
+        "Lo stesso valore, o lo stesso ruolo in una scena (il personaggio come partecipante di un evento), passa da un soggetto a un altro."@it ;
+    skos:example "Angiolina's body in the note becomes Santa's in the novel."@en,
+        "Il corpo di Angiolina nell'appunto diventa quello di Santa nel romanzo."@it ;
+    skos:inScheme op:fictional ;
+    skos:prefLabel "transfer"@en,
+        "trasferimento"@it ;
+    skos:topConceptOf op:fictional .
+
+role:exogenetic a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "External material that takes part in the genesis (sources, readings, context)."@en,
+        "Materiale esterno che interviene nella genesi (fonti, letture, contesto)."@it ;
+    skos:inScheme role: ;
+    skos:prefLabel "exogenetic"@en,
+        "esogenetico"@it ;
+    skos:topConceptOf role: .
+
+op:alteration a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Same bearer, different value: the subject stays, the object changes (a trait, a state, a kinship, the chapter in which an event is told)."@en,
+        "Stesso portatore, valore diverso: il soggetto resta, l'oggetto cambia (un tratto, uno stato, una parentela, il capitolo in cui un fatto è raccontato)."@it ;
+    skos:example "Nuto a waiter in the plan, a carpenter in the novel."@en,
+        "Nuto cameriere nella scaletta, falegname nel romanzo."@it ;
+    skos:inScheme op:fictional ;
+    skos:prefLabel "alteration"@en,
+        "alterazione"@it ;
+    skos:topConceptOf op:fictional .
+
+op:textual a skos:ConceptScheme ;
+    dcterms:description "Operations on the text are the four reading types of the Critical Apparatus Ontology, used with their IRIs: addition, deletion, correction (substitution), transposition."@en,
+        "Le operazioni sul testo sono i quattro tipi di lezione della Critical Apparatus Ontology, usati con i loro IRI: aggiunta, cassatura, correzione (sostituzione), trasposizione (spostamento)."@it ;
+    skos:hasTopConcept cao:addition,
+        cao:correction,
+        cao:deletion,
+        cao:transposition ;
+    skos:prefLabel "Operations on the text"@en,
+        "Operazioni sul testo"@it .
+
+rdg: a skos:ConceptScheme ;
+    dcterms:isPartOf <https://w3id.org/rtfo/vocab> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    skos:prefLabel "Tipi e cause delle lezioni (RTFO)"@it .
+
+op:narratological a skos:ConceptScheme ;
+    dcterms:description "Narratological categories used by scholars to classify an operation (G. Genette, Palimpsestes, 1982; M. Grasso, 2020). They are recorded as the scholar's attribution (crm:E13_Attribute_Assignment) on the operation, and each one is narrower than a structural operation."@en,
+        "Categorie narratologiche con cui gli studiosi classificano un'operazione (G. Genette, Palimpsestes, 1982; M. Grasso, 2020). Si registrano come attribuzione dello studioso (crm:E13_Attribute_Assignment) sull'operazione; ognuna è più specifica di un'operazione strutturale."@it ;
+    skos:hasTopConcept op:dislocation,
+        op:pragmaticTransposition,
+        op:transmotivation ;
+    skos:prefLabel "Narratological categories"@en,
+        "Categorie narratologiche"@it .
+
+crit: a skos:ConceptScheme ;
+    dcterms:description "What an attribution rests on, to be used with hico:hasInterpretationCriterion. It replaces degrees of certainty."@en,
+        "Su che cosa si regge un'attribuzione, da usare con hico:hasInterpretationCriterion. Sostituisce i gradi di certezza."@it ;
+    skos:hasTopConcept crit:contemporaryDocument,
+        crit:criticalInterpretation,
+        crit:laterTestimony,
+        crit:statedInSource ;
+    skos:prefLabel "Interpretation criteria"@en,
+        "Criteri dell'interpretazione"@it .
+
+role: a skos:ConceptScheme ;
+    dcterms:isPartOf <https://w3id.org/rtfo/vocab> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    skos:hasTopConcept role:endogenetic,
+        role:epigenetic,
+        role:exogenetic ;
+    skos:prefLabel "Ruoli genetici dei documenti"@it .
+
+op:fictional a skos:ConceptScheme ;
+    dcterms:description "Five operations defined structurally, as a comparison between two attributions (rtfo:overridesAttribution = starting attribution, rtfo:modifiesAttribution = resulting attribution) in the earlier and the later stage, or between the real model and the fiction. Narratological readings (Greimas, Genette) remain the scholar's interpretations."@en,
+        "Cinque operazioni definite in modo strutturale, come confronto fra due attribuzioni (rtfo:overridesAttribution = attribuzione di partenza, rtfo:modifiesAttribution = attribuzione d'arrivo) nello stadio precedente e in quello successivo, o fra il modello reale e la finzione. Le letture narratologiche (Greimas, Genette) restano interpretazioni dello studioso."@it ;
+    skos:hasTopConcept op:alteration,
+        op:invention,
+        op:retention,
+        op:reversion,
+        op:transfer ;
+    skos:prefLabel "Operations on fictional entities"@en,
+        "Operazioni sulle entità finzionali"@it .
+

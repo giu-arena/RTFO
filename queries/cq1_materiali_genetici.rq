@@ -1,0 +1,17 @@
+# CQ1. Quali materiali preparatori sono legati alla genesi del romanzo, su quale carta stanno
+# e in quali passi a stampa confluiscono (anche attraverso abbozzi intermedi)?
+# Il passo è legato al capitolo con rtfo:isPassageOf; evolvesTo è dedotto dalla regola R1.
+PREFIX rtfo: <https://w3id.org/rtfo/ontology#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX hico: <http://purl.org/emmedi/hico/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX op:   <https://w3id.org/rtfo/vocab/operation/>
+PREFIX d:    <https://w3id.org/rtfo/data/>
+PREFIX g:    <https://w3id.org/rtfo/graph/>
+SELECT ?materiale ?classe ?carta ?passo ?capitolo WHERE {
+  ?materiale a ?classe ; rtfo:inStage d:E_Appunti_API10 .
+  FILTER(?classe IN (rtfo:TextualUnit, rtfo:ChapterPlan, rtfo:ListOfCharacters))
+  OPTIONAL { ?materiale rtfo:isAnnotatedIn ?carta }
+  OPTIONAL { ?materiale rtfo:evolvesTo+ ?passo . ?passo a rtfo:TextChunk ; rtfo:isPassageOf/rtfo:hasChapterTitle ?capitolo }
+} ORDER BY ?materiale

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+  <uri name="http://www.cidoc-crm.org/cidoc-crm/" uri="imports/cidoc-7.1.3.rdf"/>
+  <uri name="http://iflastandards.info/ns/lrm/lrmoo/" uri="imports/lrmoo-1.1.1.rdf"/>
+  <uri name="https://www.ica.org/standards/RiC/ontology" uri="imports/ric-o-1.1.rdf"/>
+  <uri name="https://w3id.org/rtfo/ontology" uri="rtfo.ttl"/>
+  <uri name="https://w3id.org/rtfo/vocab" uri="rtfo-vocabularies.ttl"/>
+  <uri name="https://w3id.org/rtfo/ontology/cao" uri="rtfo-cao.ttl"/>
+  <uri name="https://w3id.org/rtfo/ontology/owl-declarations" uri="imports/rtfo-owl-declarations.ttl"/>
+</catalog>

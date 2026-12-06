@@ -1,0 +1,3372 @@
+@prefix cao: <https://w3id.org/cao/> .
+@prefix crit: <https://w3id.org/rtfo/vocab/criterion/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix geno: <https://w3id.org/geno#> .
+@prefix hico: <http://purl.org/emmedi/hico/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix op: <https://w3id.org/rtfo/vocab/operation/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdg: <https://w3id.org/rtfo/vocab/reading/> .
+@prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+@prefix role: <https://w3id.org/rtfo/vocab/genetic-role/> .
+@prefix rtfo: <https://w3id.org/rtfo/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://iflastandards.info/ns/fr/frbr/frbroo/F2_Expression> skos:closeMatch lrmoo:F2_Expression .
+
+lrmoo:F12_Nomen a owl:Class .
+
+lrmoo:F18_Serial_Work a owl:Class .
+
+lrmoo:F30_Manifestation_Creation a owl:Class .
+
+lrmoo:F31_Performance a owl:Class .
+
+lrmoo:F32_Item_Production_Event a owl:Class .
+
+lrmoo:F33_Reproduction_Event a owl:Class .
+
+lrmoo:F36_Script_Conversion a owl:Class .
+
+lrmoo:F39_Family a owl:Class .
+
+lrmoo:F55_Collective_Agent a owl:Class .
+
+lrmoo:R10_is_member_of a owl:ObjectProperty .
+
+lrmoo:R10i_has_member a owl:ObjectProperty .
+
+lrmoo:R11_has_issuing_rule a owl:ObjectProperty .
+
+lrmoo:R11i_is_issuing_rule_of a owl:ObjectProperty .
+
+lrmoo:R15_has_fragment a owl:ObjectProperty .
+
+lrmoo:R15i_is_fragment_of a owl:ObjectProperty .
+
+lrmoo:R16_created a owl:ObjectProperty .
+
+lrmoo:R16i_was_created_by a owl:ObjectProperty .
+
+lrmoo:R17_created a owl:ObjectProperty .
+
+lrmoo:R17i_was_created_by a owl:ObjectProperty .
+
+lrmoo:R19_created_a_realisation_of a owl:ObjectProperty .
+
+lrmoo:R19i_was_realised_through a owl:ObjectProperty .
+
+lrmoo:R1_is_logical_successor_of a owl:ObjectProperty .
+
+lrmoo:R1i_has_successor a owl:ObjectProperty .
+
+lrmoo:R24_created a owl:ObjectProperty .
+
+lrmoo:R24i_was_created_through a owl:ObjectProperty .
+
+lrmoo:R27_materialized a owl:ObjectProperty .
+
+lrmoo:R27i_was_materialized_by a owl:ObjectProperty .
+
+lrmoo:R28_produced a owl:ObjectProperty .
+
+lrmoo:R28i_was_produced_by a owl:ObjectProperty .
+
+lrmoo:R29_reproduced_object a owl:ObjectProperty .
+
+lrmoo:R29i_was_object_reproduced_by a owl:ObjectProperty .
+
+lrmoo:R2_is_derivative_of a owl:ObjectProperty .
+
+lrmoo:R2i_has_derivative a owl:ObjectProperty .
+
+lrmoo:R30_reproduced_publication a owl:ObjectProperty .
+
+lrmoo:R30i_was_publication_reproduced_by a owl:ObjectProperty .
+
+lrmoo:R33_has_string a owl:DatatypeProperty .
+
+lrmoo:R35_is_specified_by a owl:ObjectProperty .
+
+lrmoo:R35i_specifies a owl:ObjectProperty .
+
+lrmoo:R36_uses_script_conversion a owl:ObjectProperty .
+
+lrmoo:R36i_is_script_conversion_used_in a owl:ObjectProperty .
+
+lrmoo:R3i_realises a owl:ObjectProperty .
+
+lrmoo:R4_embodies a owl:ObjectProperty .
+
+lrmoo:R4i_is_embodied_in a owl:ObjectProperty .
+
+lrmoo:R54_has_language a owl:ObjectProperty .
+
+lrmoo:R54i_is_language_of a owl:ObjectProperty .
+
+lrmoo:R56_has_related_form a owl:ObjectProperty .
+
+lrmoo:R56i_is_related_form_of a owl:ObjectProperty .
+
+lrmoo:R5_has_component a owl:ObjectProperty .
+
+lrmoo:R67_has_part a owl:ObjectProperty .
+
+lrmoo:R67i_forms_part_of a owl:ObjectProperty .
+
+lrmoo:R68_is_inspired_by a owl:ObjectProperty .
+
+lrmoo:R68i_is_inspiration_for a owl:ObjectProperty .
+
+lrmoo:R69_has_physical_form a owl:ObjectProperty .
+
+lrmoo:R69i_is_physical_form_of a owl:ObjectProperty .
+
+lrmoo:R70_has_dimension a owl:ObjectProperty .
+
+lrmoo:R70i_is_dimension_of a owl:ObjectProperty .
+
+lrmoo:R71_has_part a owl:ObjectProperty .
+
+lrmoo:R71i_is_part_of a owl:ObjectProperty .
+
+lrmoo:R73_takes_representative_attribute_from a owl:ObjectProperty .
+
+lrmoo:R73i_bears_representative_attribute_for a owl:ObjectProperty .
+
+lrmoo:R74_uses_expression_of a owl:ObjectProperty .
+
+lrmoo:R74i_has_expression_used_in a owl:ObjectProperty .
+
+lrmoo:R75_incorporates a owl:ObjectProperty .
+
+lrmoo:R75i_is_incorporated_in a owl:ObjectProperty .
+
+lrmoo:R77_accompanies_or_complements a owl:ObjectProperty .
+
+lrmoo:R77i_is_accompanied_or_complemented_by a owl:ObjectProperty .
+
+lrmoo:R78_has_alternate a owl:ObjectProperty .
+
+lrmoo:R79_has_representative_expression_attribute a owl:ObjectProperty .
+
+lrmoo:R79i_is_representative_expression_attribute_of a owl:ObjectProperty .
+
+lrmoo:R7_exemplifies a owl:ObjectProperty .
+
+lrmoo:R7i_is_exemplified_by a owl:ObjectProperty .
+
+lrmoo:R80_performed a owl:ObjectProperty .
+
+lrmoo:R80i_is_performed_in a owl:ObjectProperty .
+
+lrmoo:R81_recorded a owl:ObjectProperty .
+
+lrmoo:R81i_is_recorded_in a owl:ObjectProperty .
+
+lrmoo:R8_combines a owl:ObjectProperty .
+
+lrmoo:R8i_is_combined_to_form a owl:ObjectProperty .
+
+crm:E10_Transfer_of_Custody a owl:Class .
+
+crm:E11_Modification a owl:Class .
+
+crm:E12_Production a owl:Class .
+
+crm:E14_Condition_Assessment a owl:Class .
+
+crm:E15_Identifier_Assignment a owl:Class .
+
+crm:E16_Measurement a owl:Class .
+
+crm:E17_Type_Assignment a owl:Class .
+
+crm:E19_Physical_Object a owl:Class .
+
+crm:E1_CRM_Entity a owl:Class .
+
+crm:E20_Biological_Object a owl:Class .
+
+crm:E26_Physical_Feature a owl:Class .
+
+crm:E27_Site a owl:Class .
+
+crm:E28_Conceptual_Object a owl:Class .
+
+crm:E29_Design_or_Procedure a owl:Class .
+
+crm:E2_Temporal_Entity a owl:Class .
+
+crm:E30_Right a owl:Class .
+
+crm:E31_Document a owl:Class .
+
+crm:E32_Authority_Document a owl:Class .
+
+crm:E33_E41_Linguistic_Appellation a owl:Class .
+
+crm:E33_Linguistic_Object a owl:Class .
+
+crm:E34_Inscription a owl:Class .
+
+crm:E35_Title a owl:Class .
+
+crm:E37_Mark a owl:Class .
+
+crm:E3_Condition_State a owl:Class .
+
+crm:E41_Appellation a owl:Class .
+
+crm:E42_Identifier a owl:Class .
+
+crm:E4_Period a owl:Class .
+
+crm:E54_Dimension a owl:Class .
+
+crm:E56_Language a owl:Class .
+
+crm:E57_Material a owl:Class .
+
+crm:E58_Measurement_Unit a owl:Class .
+
+crm:E63_Beginning_of_Existence a owl:Class .
+
+crm:E64_End_of_Existence a owl:Class .
+
+crm:E66_Formation a owl:Class .
+
+crm:E67_Birth a owl:Class .
+
+crm:E68_Dissolution a owl:Class .
+
+crm:E69_Death a owl:Class .
+
+crm:E6_Destruction a owl:Class .
+
+crm:E70_Thing a owl:Class .
+
+crm:E71_Human-Made_Thing a owl:Class .
+
+crm:E72_Legal_Object a owl:Class .
+
+crm:E74_Group a owl:Class .
+
+crm:E77_Persistent_Item a owl:Class .
+
+crm:E78_Curated_Holding a owl:Class ;
+    skos:closeMatch rico:RecordSet .
+
+crm:E79_Part_Addition a owl:Class .
+
+crm:E80_Part_Removal a owl:Class .
+
+crm:E81_Transformation a owl:Class .
+
+crm:E83_Type_Creation a owl:Class .
+
+crm:E85_Joining a owl:Class .
+
+crm:E86_Leaving a owl:Class .
+
+crm:E87_Curation_Activity a owl:Class .
+
+crm:E8_Acquisition a owl:Class .
+
+crm:E92_Spacetime_Volume a owl:Class .
+
+crm:E93_Presence a owl:Class .
+
+crm:E96_Purchase a owl:Class .
+
+crm:E97_Monetary_Amount a owl:Class .
+
+crm:E98_Currency a owl:Class .
+
+crm:E99_Product_Type a owl:Class .
+
+crm:E9_Move a owl:Class .
+
+crm:P100_was_death_of a owl:ObjectProperty .
+
+crm:P100i_died_in a owl:ObjectProperty .
+
+crm:P101_had_as_general_use a owl:ObjectProperty .
+
+crm:P101i_was_use_of a owl:ObjectProperty .
+
+crm:P102_has_title a owl:ObjectProperty .
+
+crm:P102i_is_title_of a owl:ObjectProperty .
+
+crm:P103_was_intended_for a owl:ObjectProperty .
+
+crm:P103i_was_intention_of a owl:ObjectProperty .
+
+crm:P104_is_subject_to a owl:ObjectProperty .
+
+crm:P104i_applies_to a owl:ObjectProperty .
+
+crm:P105_right_held_by a owl:ObjectProperty .
+
+crm:P105i_has_right_on a owl:ObjectProperty .
+
+crm:P106_is_composed_of a owl:ObjectProperty .
+
+crm:P106i_forms_part_of a owl:ObjectProperty .
+
+crm:P107_has_current_or_former_member a owl:ObjectProperty .
+
+crm:P107i_is_current_or_former_member_of a owl:ObjectProperty .
+
+crm:P108_has_produced a owl:ObjectProperty .
+
+crm:P108i_was_produced_by a owl:ObjectProperty .
+
+crm:P109_has_current_or_former_curator a owl:ObjectProperty .
+
+crm:P109i_is_current_or_former_curator_of a owl:ObjectProperty .
+
+crm:P10_falls_within a owl:ObjectProperty .
+
+crm:P10i_contains a owl:ObjectProperty .
+
+crm:P110_augmented a owl:ObjectProperty .
+
+crm:P110i_was_augmented_by a owl:ObjectProperty .
+
+crm:P111_added a owl:ObjectProperty .
+
+crm:P111i_was_added_by a owl:ObjectProperty .
+
+crm:P112_diminished a owl:ObjectProperty .
+
+crm:P112i_was_diminished_by a owl:ObjectProperty .
+
+crm:P113_removed a owl:ObjectProperty .
+
+crm:P113i_was_removed_by a owl:ObjectProperty .
+
+crm:P11_had_participant a owl:ObjectProperty .
+
+crm:P11i_participated_in a owl:ObjectProperty .
+
+crm:P121_overlaps_with a owl:ObjectProperty .
+
+crm:P122_borders_with a owl:ObjectProperty .
+
+crm:P123_resulted_in a owl:ObjectProperty .
+
+crm:P123i_resulted_from a owl:ObjectProperty .
+
+crm:P124_transformed a owl:ObjectProperty .
+
+crm:P124i_was_transformed_by a owl:ObjectProperty .
+
+crm:P125_used_object_of_type a owl:ObjectProperty .
+
+crm:P125i_was_type_of_object_used_in a owl:ObjectProperty .
+
+crm:P126_employed a owl:ObjectProperty .
+
+crm:P126i_was_employed_in a owl:ObjectProperty .
+
+crm:P127_has_broader_term a owl:ObjectProperty .
+
+crm:P127i_has_narrower_term a owl:ObjectProperty .
+
+crm:P128_carries a owl:ObjectProperty .
+
+crm:P129_is_about a owl:ObjectProperty .
+
+crm:P129i_is_subject_of a owl:ObjectProperty .
+
+crm:P12_occurred_in_the_presence_of a owl:ObjectProperty .
+
+crm:P12i_was_present_at a owl:ObjectProperty .
+
+crm:P130_shows_features_of a owl:ObjectProperty .
+
+crm:P130i_features_are_also_found_on a owl:ObjectProperty .
+
+crm:P132_spatiotemporally_overlaps_with a owl:ObjectProperty .
+
+crm:P133_is_spatiotemporally_separated_from a owl:ObjectProperty .
+
+crm:P134_continued a owl:ObjectProperty .
+
+crm:P134i_was_continued_by a owl:ObjectProperty .
+
+crm:P135_created_type a owl:ObjectProperty .
+
+crm:P135i_was_created_by a owl:ObjectProperty .
+
+crm:P136_was_based_on a owl:ObjectProperty .
+
+crm:P136i_supported_type_creation a owl:ObjectProperty .
+
+crm:P137_exemplifies a owl:ObjectProperty .
+
+crm:P137i_is_exemplified_by a owl:ObjectProperty .
+
+crm:P138_represents a owl:ObjectProperty .
+
+crm:P138i_has_representation a owl:ObjectProperty .
+
+crm:P139_has_alternative_form a owl:ObjectProperty .
+
+crm:P139i_is_alternative_form_of a owl:ObjectProperty .
+
+crm:P13_destroyed a owl:ObjectProperty .
+
+crm:P13i_was_destroyed_by a owl:ObjectProperty .
+
+crm:P140i_was_attributed_by a owl:ObjectProperty .
+
+crm:P141i_was_assigned_by a owl:ObjectProperty .
+
+crm:P142_used_constituent a owl:ObjectProperty .
+
+crm:P142i_was_used_in a owl:ObjectProperty .
+
+crm:P143_joined a owl:ObjectProperty .
+
+crm:P143i_was_joined_by a owl:ObjectProperty .
+
+crm:P144_joined_with a owl:ObjectProperty .
+
+crm:P144i_gained_member_by a owl:ObjectProperty .
+
+crm:P145_separated a owl:ObjectProperty .
+
+crm:P145i_left_by a owl:ObjectProperty .
+
+crm:P146_separated_from a owl:ObjectProperty .
+
+crm:P146i_lost_member_by a owl:ObjectProperty .
+
+crm:P147_curated a owl:ObjectProperty .
+
+crm:P147i_was_curated_by a owl:ObjectProperty .
+
+crm:P148_has_component a owl:ObjectProperty .
+
+crm:P14i_performed a owl:ObjectProperty .
+
+crm:P150_defines_typical_parts_of a owl:ObjectProperty .
+
+crm:P150i_defines_typical_wholes_for a owl:ObjectProperty .
+
+crm:P151_was_formed_from a owl:ObjectProperty .
+
+crm:P151i_participated_in a owl:ObjectProperty .
+
+crm:P152_has_parent a owl:ObjectProperty .
+
+crm:P152i_is_parent_of a owl:ObjectProperty .
+
+crm:P156_occupies a owl:ObjectProperty .
+
+crm:P156i_is_occupied_by a owl:ObjectProperty .
+
+crm:P157_is_at_rest_relative_to a owl:ObjectProperty .
+
+crm:P157i_provides_reference_space_for a owl:ObjectProperty .
+
+crm:P15_was_influenced_by a owl:ObjectProperty .
+
+crm:P15i_influenced a owl:ObjectProperty .
+
+crm:P160_has_temporal_projection a owl:ObjectProperty .
+
+crm:P160i_is_temporal_projection_of a owl:ObjectProperty .
+
+crm:P161_has_spatial_projection a owl:ObjectProperty .
+
+crm:P161i_is_spatial_projection_of a owl:ObjectProperty .
+
+crm:P164_is_temporally_specified_by a owl:ObjectProperty .
+
+crm:P164i_temporally_specifies a owl:ObjectProperty .
+
+crm:P165_incorporates a owl:ObjectProperty .
+
+crm:P165i_is_incorporated_in a owl:ObjectProperty .
+
+crm:P166_was_a_presence_of a owl:ObjectProperty .
+
+crm:P166i_had_presence a owl:ObjectProperty .
+
+crm:P167_was_within a owl:ObjectProperty .
+
+crm:P167i_includes a owl:ObjectProperty .
+
+crm:P168_place_is_defined_by a owl:DatatypeProperty .
+
+crm:P169i_spacetime_volume_is_defined_by a owl:DatatypeProperty .
+
+crm:P16_used_specific_object a owl:ObjectProperty .
+
+crm:P16i_was_used_for a owl:ObjectProperty .
+
+crm:P170i_time_is_defined_by a owl:DatatypeProperty .
+
+crm:P171_at_some_place_within a owl:DatatypeProperty .
+
+crm:P172_contains a owl:DatatypeProperty .
+
+crm:P173_starts_before_or_with_the_end_of a owl:ObjectProperty .
+
+crm:P173i_ends_after_or_with_the_start_of a owl:ObjectProperty .
+
+crm:P174_starts_before_the_end_of a owl:ObjectProperty .
+
+crm:P174i_ends_after_the_start_of a owl:ObjectProperty .
+
+crm:P175_starts_before_or_with_the_start_of a owl:ObjectProperty .
+
+crm:P175i_starts_after_or_with_the_start_of a owl:ObjectProperty .
+
+crm:P176_starts_before_the_start_of a owl:ObjectProperty .
+
+crm:P176i_starts_after_the_start_of a owl:ObjectProperty .
+
+crm:P177i_is_type_of_property_assigned a owl:ObjectProperty .
+
+crm:P179_had_sales_price a owl:ObjectProperty .
+
+crm:P179i_was_sales_price_of a owl:ObjectProperty .
+
+crm:P17i_motivated a owl:ObjectProperty .
+
+crm:P180_has_currency a owl:ObjectProperty .
+
+crm:P180i_was_currency_of a owl:ObjectProperty .
+
+crm:P182_ends_before_or_with_the_start_of a owl:ObjectProperty .
+
+crm:P182i_starts_after_or_with_the_end_of a owl:ObjectProperty .
+
+crm:P184_ends_before_or_with_the_end_of a owl:ObjectProperty .
+
+crm:P184i_ends_with_or_after_the_end_of a owl:ObjectProperty .
+
+crm:P185_ends_before_the_end_of a owl:ObjectProperty .
+
+crm:P185i_ends_after_the_end_of a owl:ObjectProperty .
+
+crm:P186_produced_thing_of_product_type a owl:ObjectProperty .
+
+crm:P186i_is_produced_by a owl:ObjectProperty .
+
+crm:P187_has_production_plan a owl:ObjectProperty .
+
+crm:P187i_is_production_plan_for a owl:ObjectProperty .
+
+crm:P188_requires_production_tool a owl:ObjectProperty .
+
+crm:P188i_is_production_tool_for a owl:ObjectProperty .
+
+crm:P189_approximates a owl:ObjectProperty .
+
+crm:P189i_is_approximated_by a owl:ObjectProperty .
+
+crm:P190_has_symbolic_content a owl:DatatypeProperty .
+
+crm:P191_had_duration a owl:ObjectProperty .
+
+crm:P191i_was_duration_of a owl:ObjectProperty .
+
+crm:P195_was_a_presence_of a owl:ObjectProperty .
+
+crm:P195i_had_presence a owl:ObjectProperty .
+
+crm:P196_defines a owl:ObjectProperty .
+
+crm:P196i_is_defined_by a owl:ObjectProperty .
+
+crm:P197_covered_parts_of a owl:ObjectProperty .
+
+crm:P197i_was_partially_covered_by a owl:ObjectProperty .
+
+crm:P198_holds_or_supports a owl:ObjectProperty .
+
+crm:P198i_is_held_or_supported_by a owl:ObjectProperty .
+
+crm:P19_was_intended_use_of a owl:ObjectProperty .
+
+crm:P19i_was_made_for a owl:ObjectProperty .
+
+crm:P1_is_identified_by a owl:ObjectProperty .
+
+crm:P1i_identifies a owl:ObjectProperty .
+
+crm:P20_had_specific_purpose a owl:ObjectProperty .
+
+crm:P20i_was_purpose_of a owl:ObjectProperty .
+
+crm:P21_had_general_purpose a owl:ObjectProperty .
+
+crm:P21i_was_purpose_of a owl:ObjectProperty .
+
+crm:P22_transferred_title_to a owl:ObjectProperty .
+
+crm:P22i_acquired_title_through a owl:ObjectProperty .
+
+crm:P23_transferred_title_from a owl:ObjectProperty .
+
+crm:P23i_surrendered_title_through a owl:ObjectProperty .
+
+crm:P24_transferred_title_of a owl:ObjectProperty .
+
+crm:P24i_changed_ownership_through a owl:ObjectProperty .
+
+crm:P25_moved a owl:ObjectProperty .
+
+crm:P25i_moved_by a owl:ObjectProperty .
+
+crm:P26_moved_to a owl:ObjectProperty .
+
+crm:P26i_was_destination_of a owl:ObjectProperty .
+
+crm:P27_moved_from a owl:ObjectProperty .
+
+crm:P27i_was_origin_of a owl:ObjectProperty .
+
+crm:P28_custody_surrendered_by a owl:ObjectProperty .
+
+crm:P28i_surrendered_custody_through a owl:ObjectProperty .
+
+crm:P29_custody_received_by a owl:ObjectProperty .
+
+crm:P29i_received_custody_through a owl:ObjectProperty .
+
+crm:P2i_is_type_of a owl:ObjectProperty .
+
+crm:P30_transferred_custody_of a owl:ObjectProperty .
+
+crm:P30i_custody_transferred_through a owl:ObjectProperty .
+
+crm:P31_has_modified a owl:ObjectProperty .
+
+crm:P31i_was_modified_by a owl:ObjectProperty .
+
+crm:P32_used_general_technique a owl:ObjectProperty .
+
+crm:P32i_was_technique_of a owl:ObjectProperty .
+
+crm:P33_used_specific_technique a owl:ObjectProperty .
+
+crm:P33i_was_used_by a owl:ObjectProperty .
+
+crm:P34_concerned a owl:ObjectProperty .
+
+crm:P34i_was_assessed_by a owl:ObjectProperty .
+
+crm:P35_has_identified a owl:ObjectProperty .
+
+crm:P35i_was_identified_by a owl:ObjectProperty .
+
+crm:P37_assigned a owl:ObjectProperty .
+
+crm:P37i_was_assigned_by a owl:ObjectProperty .
+
+crm:P38_deassigned a owl:ObjectProperty .
+
+crm:P38i_was_deassigned_by a owl:ObjectProperty .
+
+crm:P39_measured a owl:ObjectProperty .
+
+crm:P39i_was_measured_by a owl:ObjectProperty .
+
+crm:P40_observed_dimension a owl:ObjectProperty .
+
+crm:P40i_was_observed_in a owl:ObjectProperty .
+
+crm:P41_classified a owl:ObjectProperty .
+
+crm:P41i_was_classified_by a owl:ObjectProperty .
+
+crm:P42_assigned a owl:ObjectProperty .
+
+crm:P42i_was_assigned_by a owl:ObjectProperty .
+
+crm:P43_has_dimension a owl:ObjectProperty .
+
+crm:P43i_is_dimension_of a owl:ObjectProperty .
+
+crm:P44_has_condition a owl:ObjectProperty .
+
+crm:P44i_is_condition_of a owl:ObjectProperty .
+
+crm:P45_consists_of a owl:ObjectProperty .
+
+crm:P45i_is_incorporated_in a owl:ObjectProperty .
+
+crm:P46_is_composed_of a owl:ObjectProperty .
+
+crm:P48_has_preferred_identifier a owl:ObjectProperty .
+
+crm:P48i_is_preferred_identifier_of a owl:ObjectProperty .
+
+crm:P49_has_former_or_current_keeper a owl:ObjectProperty .
+
+crm:P49i_is_former_or_current_keeper_of a owl:ObjectProperty .
+
+crm:P4_has_time-span a owl:ObjectProperty .
+
+crm:P4i_is_time-span_of a owl:ObjectProperty .
+
+crm:P50_has_current_keeper a owl:ObjectProperty .
+
+crm:P50i_is_current_keeper_of a owl:ObjectProperty .
+
+crm:P51_has_former_or_current_owner a owl:ObjectProperty .
+
+crm:P51i_is_former_or_current_owner_of a owl:ObjectProperty .
+
+crm:P52_has_current_owner a owl:ObjectProperty .
+
+crm:P52i_is_current_owner_of a owl:ObjectProperty .
+
+crm:P53_has_former_or_current_location a owl:ObjectProperty .
+
+crm:P53i_is_former_or_current_location_of a owl:ObjectProperty .
+
+crm:P54_has_current_permanent_location a owl:ObjectProperty .
+
+crm:P54i_is_current_permanent_location_of a owl:ObjectProperty .
+
+crm:P55_has_current_location a owl:ObjectProperty .
+
+crm:P55i_currently_holds a owl:ObjectProperty .
+
+crm:P56_bears_feature a owl:ObjectProperty .
+
+crm:P56i_is_found_on a owl:ObjectProperty .
+
+crm:P57_has_number_of_parts a owl:DatatypeProperty .
+
+crm:P59_has_section a owl:ObjectProperty .
+
+crm:P59i_is_located_on_or_within a owl:ObjectProperty .
+
+crm:P5_consists_of a owl:ObjectProperty .
+
+crm:P5i_forms_part_of a owl:ObjectProperty .
+
+crm:P62_depicts a owl:ObjectProperty .
+
+crm:P62i_is_depicted_by a owl:ObjectProperty .
+
+crm:P65_shows_visual_item a owl:ObjectProperty .
+
+crm:P65i_is_shown_by a owl:ObjectProperty .
+
+crm:P67i_is_referred_to_by a owl:ObjectProperty .
+
+crm:P68_foresees_use_of a owl:ObjectProperty .
+
+crm:P68i_use_foreseen_by a owl:ObjectProperty .
+
+crm:P69_has_association_with a owl:ObjectProperty .
+
+crm:P69i_is_associated_with a owl:ObjectProperty .
+
+crm:P70_documents a owl:ObjectProperty .
+
+crm:P70i_is_documented_in a owl:ObjectProperty .
+
+crm:P71_lists a owl:ObjectProperty .
+
+crm:P71i_is_listed_in a owl:ObjectProperty .
+
+crm:P72_has_language a owl:ObjectProperty .
+
+crm:P72i_is_language_of a owl:ObjectProperty .
+
+crm:P73_has_translation a owl:ObjectProperty .
+
+crm:P73i_is_translation_of a owl:ObjectProperty .
+
+crm:P74_has_current_or_former_residence a owl:ObjectProperty .
+
+crm:P74i_is_current_or_former_residence_of a owl:ObjectProperty .
+
+crm:P75_possesses a owl:ObjectProperty .
+
+crm:P75i_is_possessed_by a owl:ObjectProperty .
+
+crm:P76_has_contact_point a owl:ObjectProperty .
+
+crm:P76i_provides_access_to a owl:ObjectProperty .
+
+crm:P79_beginning_is_qualified_by a owl:DatatypeProperty .
+
+crm:P7_took_place_at a owl:ObjectProperty .
+
+crm:P7i_witnessed a owl:ObjectProperty .
+
+crm:P80_end_is_qualified_by a owl:DatatypeProperty .
+
+crm:P81_ongoing_throughout a owl:DatatypeProperty .
+
+crm:P81a_end_of_the_begin a owl:DatatypeProperty .
+
+crm:P81b_begin_of_the_end a owl:DatatypeProperty .
+
+crm:P82_at_some_time_within a owl:DatatypeProperty .
+
+crm:P82a_begin_of_the_begin a owl:DatatypeProperty .
+
+crm:P82b_end_of_the_end a owl:DatatypeProperty .
+
+crm:P86_falls_within a owl:ObjectProperty .
+
+crm:P86i_contains a owl:ObjectProperty .
+
+crm:P89_falls_within a owl:ObjectProperty .
+
+crm:P89i_contains a owl:ObjectProperty .
+
+crm:P8_took_place_on_or_within a owl:ObjectProperty .
+
+crm:P8i_witnessed a owl:ObjectProperty .
+
+crm:P90_has_value a owl:DatatypeProperty .
+
+crm:P90a_has_lower_value_limit a owl:DatatypeProperty .
+
+crm:P90b_has_upper_value_limit a owl:DatatypeProperty .
+
+crm:P91_has_unit a owl:ObjectProperty .
+
+crm:P91i_is_unit_of a owl:ObjectProperty .
+
+crm:P92_brought_into_existence a owl:ObjectProperty .
+
+crm:P92i_was_brought_into_existence_by a owl:ObjectProperty .
+
+crm:P93_took_out_of_existence a owl:ObjectProperty .
+
+crm:P93i_was_taken_out_of_existence_by a owl:ObjectProperty .
+
+crm:P94_has_created a owl:ObjectProperty .
+
+crm:P94i_was_created_by a owl:ObjectProperty .
+
+crm:P95_has_formed a owl:ObjectProperty .
+
+crm:P95i_was_formed_by a owl:ObjectProperty .
+
+crm:P96_by_mother a owl:ObjectProperty .
+
+crm:P96i_gave_birth a owl:ObjectProperty .
+
+crm:P97_from_father a owl:ObjectProperty .
+
+crm:P97i_was_father_for a owl:ObjectProperty .
+
+crm:P98_brought_into_life a owl:ObjectProperty .
+
+crm:P98i_was_born a owl:ObjectProperty .
+
+crm:P99_dissolved a owl:ObjectProperty .
+
+crm:P99i_was_dissolved_by a owl:ObjectProperty .
+
+crm:P9_consists_of a owl:ObjectProperty .
+
+crm:P9i_forms_part_of a owl:ObjectProperty .
+
+cao:conjecture a cao:ReadingType ;
+    rdfs:label "conjecture"@en,
+        "congettura"@it .
+
+cao:hasAttributedHand a owl:ObjectProperty ;
+    rdfs:label "has attributed hand"@en,
+        "ha mano attribuita"@it ;
+    rdfs:comment "This property relates a reading to a specific scribal hand."@en ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range prov:Agent ;
+    skos:scopeNote "In RTFO: chi ha scritto una lezione, ad esempio le correzioni a mano di Pavese sul dattiloscritto dA."@it .
+
+cao:hasBaseReading a owl:ObjectProperty ;
+    rdfs:label "has base reading"@en,
+        "ha lezione a testo"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range cao:BaseReading ;
+    rdfs:subPropertyOf cao:hasReading .
+
+cao:hasReadingCause a owl:ObjectProperty ;
+    rdfs:label "has reading cause"@en,
+        "ha causa"@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range cao:ReadingCause .
+
+cao:hasReadingType a owl:ObjectProperty ;
+    rdfs:label "has reading type"@en,
+        "ha tipo di lezione"@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range cao:ReadingType .
+
+cao:isWitnessedBy a owl:ObjectProperty ;
+    rdfs:label "is witnessed by"@en,
+        "è attestata da"@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range lrmoo:F2_Expression ;
+    skos:scopeNote "In RTFO il codominio è il testo (lrmoo:F2_Expression) del testimone: manoscritto A, dattiloscritto dA, edizione a stampa."@it .
+
+cao:omission a cao:ReadingType ;
+    rdfs:label "omission"@en,
+        "omissione"@it .
+
+cao:wasCorrectedTo a owl:ObjectProperty ;
+    rdfs:label "was corrected to"@en,
+        "fu corretta in"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subPropertyOf cao:isFollowedBy ;
+    skos:scopeNote "In RTFO lega due lezioni successive dello stesso testimone."@it .
+
+rtfo:Archive a owl:Class ;
+    rdfs:label "Archive"@en,
+        "Archivio"@it ;
+    rdfs:comment "Institution that holds archival fonds, e.g. the Centro Studi Gozzano-Pavese."@en,
+        "Istituzione che conserva fondi archivistici, ad esempio il Centro Studi Gozzano-Pavese."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:Organization,
+        rico:CorporateBody ;
+    skos:definition "Institution that holds archival fonds, e.g. the Centro Studi Gozzano-Pavese."@en,
+        "Istituzione che conserva fondi archivistici, ad esempio il Centro Studi Gozzano-Pavese."@it .
+
+rtfo:BiographicalEvent a owl:Class ;
+    rdfs:label "Biographical event"@en,
+        "Evento biografico"@it ;
+    rdfs:comment "Event in the author's life or in the genesis of the work."@en,
+        "Evento della vita dell'autore o della genesi dell'opera."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:RealEvent ;
+    skos:definition "Event in the author's life or in the genesis of the work."@en,
+        "Evento della vita dell'autore o della genesi dell'opera."@it .
+
+rtfo:ChapterPlan a owl:Class ;
+    rdfs:label "Chapter plan"@en,
+        "Scaletta"@it ;
+    rdfs:comment "Plan of chapters or of narrative sequences."@en,
+        "Piano di capitoli o di sequenze."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:LiteraryProjectMaterial ;
+    skos:definition "Plan of chapters or of narrative sequences."@en,
+        "Piano di capitoli o di sequenze."@it .
+
+rtfo:ChapterRelation a owl:Class ;
+    rdfs:label "Chapter attribution"@en,
+        "Attribuzione di capitolo"@it ;
+    rdfs:comment "Assigns a fictional event or a passage to a planned or actual chapter."@en,
+        "Assegna un evento finzionale a un capitolo previsto o effettivo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom rtfo:Chapter ;
+            owl:onProperty rtfo:hasObject ],
+        rtfo:TextualRelation ;
+    owl:disjointWith rtfo:EventRelation ;
+    skos:definition "Assigns a fictional event or a passage to a planned or actual chapter."@en,
+        "Assegna un evento finzionale a un capitolo previsto o effettivo."@it .
+
+rtfo:CriticalEdition a owl:Class ;
+    rdfs:label "Critical edition"@en,
+        "Edizione critica"@it ;
+    rdfs:comment "Work that critically establishes a text and documents its tradition, e.g. Grasso's 2020 edition."@en,
+        "Opera che stabilisce criticamente un testo e ne documenta la tradizione, ad esempio l'edizione Grasso 2020."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:CriticalSource ;
+    skos:definition "Work that critically establishes a text and documents its tradition, e.g. Grasso's 2020 edition."@en,
+        "Opera che stabilisce criticamente un testo e ne documenta la tradizione, ad esempio l'edizione Grasso 2020."@it .
+
+rtfo:Diary a owl:Class ;
+    rdfs:label "Diary"@en,
+        "Diario"@it ;
+    rdfs:comment "Work made of dated entries, e.g. Il mestiere di vivere."@en,
+        "Opera costituita da annotazioni datate, ad esempio Il mestiere di vivere."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:LiteraryWork ;
+    skos:definition "Work made of dated entries, e.g. Il mestiere di vivere."@en,
+        "Opera costituita da annotazioni datate, ad esempio Il mestiere di vivere."@it .
+
+rtfo:Draft a owl:Class ;
+    rdfs:label "Draft"@en,
+        "Abbozzo"@it ;
+    rdfs:comment "Prose draft, more developed than a note."@en,
+        "Stesura in prosa più sviluppata di un appunto."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:AuthorialPreparatoryMaterial ;
+    skos:definition "Prose draft, more developed than a note."@en,
+        "Stesura in prosa più sviluppata di un appunto."@it .
+
+rtfo:Drawing a owl:Class ;
+    rdfs:label "Drawing"@en,
+        "Disegno"@it ;
+    rdfs:comment "Drawing on a working leaf."@en,
+        "Disegno tracciato su una carta di lavoro."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E36_Visual_Item ;
+    skos:definition "Drawing on a working leaf."@en,
+        "Disegno tracciato su una carta di lavoro."@it .
+
+rtfo:Essay a owl:Class ;
+    rdfs:label "Essay"@en,
+        "Saggio"@it ;
+    rdfs:comment "Critical essay."@en,
+        "Saggio critico."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:CriticalSource ;
+    skos:definition "Critical essay."@en,
+        "Saggio critico."@it .
+
+rtfo:EventRelationType a owl:Class ;
+    rdfs:label "Event relation type"@en,
+        "Tipo di relazione d'evento"@it ;
+    rdfs:comment "Kind of event attribution: participant, place, agent, victim, manner, motive."@en,
+        "Partecipante o luogo di un evento."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:NarrativeModificationType ;
+    skos:definition "Kind of event attribution: participant, place, agent, victim, manner, motive."@en,
+        "Partecipante o luogo di un evento."@it .
+
+rtfo:FictionalBuilding a owl:Class ;
+    rdfs:label "Fictional building"@en,
+        "Edificio finzionale"@it ;
+    rdfs:comment "Building of the storyworld."@en,
+        "Edificio del mondo narrativo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:FictionalPlace ;
+    skos:definition "Building of the storyworld."@en,
+        "Edificio del mondo narrativo."@it .
+
+rtfo:FictionalCity a owl:Class ;
+    rdfs:label "Fictional town"@en,
+        "Centro abitato finzionale"@it ;
+    rdfs:comment "Town of the storyworld."@en,
+        "Centro abitato del mondo narrativo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:FictionalPlace ;
+    skos:definition "Town of the storyworld."@en,
+        "Centro abitato del mondo narrativo."@it .
+
+rtfo:FictionalLandscape a owl:Class ;
+    rdfs:label "Fictional landscape"@en,
+        "Luogo naturale finzionale"@it ;
+    rdfs:comment "Natural place of the storyworld."@en,
+        "Luogo naturale del mondo narrativo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:FictionalPlace ;
+    skos:definition "Natural place of the storyworld."@en,
+        "Luogo naturale del mondo narrativo."@it .
+
+rtfo:HistoricalDocument a owl:Class ;
+    rdfs:label "Historical document"@en,
+        "Documento storico"@it ;
+    rdfs:comment "Source about historical events."@en,
+        "Fonte su eventi storici."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:ContextualMaterial ;
+    skos:definition "Source about historical events."@en,
+        "Fonte su eventi storici."@it .
+
+rtfo:HistoricalEvent a owl:Class ;
+    rdfs:label "Historical event"@en,
+        "Evento storico"@it ;
+    rdfs:comment "Historical event."@en,
+        "Evento storico."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:RealEvent ;
+    skos:definition "Historical event."@en,
+        "Evento storico."@it .
+
+rtfo:HumanRelationType a owl:Class ;
+    rdfs:label "Human relation type"@en,
+        "Tipo di relazione umana"@it ;
+    rdfs:comment "Kind of human relation: family, friendship, love, social."@en,
+        "Familiare, d'amicizia, sociale."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:RelationType ;
+    skos:definition "Kind of human relation: family, friendship, love, social."@en,
+        "Familiare, d'amicizia, sociale."@it .
+
+rtfo:IntertextualityType a owl:Class ;
+    rdfs:label "Intertextuality type"@en,
+        "Tipo di intertestualità"@it ;
+    rdfs:comment "Kind of intertextual relation."@en,
+        "Tipo di relazione intertestuale."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E55_Type ;
+    skos:definition "Kind of intertextual relation."@en,
+        "Tipo di relazione intertestuale."@it .
+
+rtfo:JournalEntry a owl:Class ;
+    rdfs:label "Journal entry"@en,
+        "Voce di diario"@it ;
+    rdfs:comment "Dated entry of a diary."@en,
+        "Annotazione datata di un diario."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:ContextualMaterial ;
+    skos:definition "Dated entry of a diary."@en,
+        "Annotazione datata di un diario."@it .
+
+rtfo:Keyword a owl:Class ;
+    rdfs:label "Keyword"@en,
+        "Parola chiave"@it ;
+    rdfs:comment "Isolated word or phrase noted as a reminder."@en,
+        "Parola o sintagma isolato annotato come promemoria."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:LiteraryProjectMaterial ;
+    skos:definition "Isolated word or phrase noted as a reminder."@en,
+        "Parola o sintagma isolato annotato come promemoria."@it .
+
+rtfo:Letter a owl:Class ;
+    rdfs:label "Letter"@en,
+        "Lettera"@it ;
+    rdfs:comment "Letter."@en,
+        "Lettera."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:ContextualMaterial ;
+    skos:definition "Letter."@en,
+        "Lettera."@it .
+
+rtfo:LetterCollection a owl:Class ;
+    rdfs:label "Letter collection"@en,
+        "Epistolario"@it ;
+    rdfs:comment "Work that collects letters."@en,
+        "Opera che raccoglie lettere."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:LiteraryWork ;
+    skos:definition "Work that collects letters."@en,
+        "Opera che raccoglie lettere."@it .
+
+rtfo:ListOfCharacters a owl:Class ;
+    rdfs:label "List of characters"@en,
+        "Elenco di personaggi"@it ;
+    rdfs:comment "List or diagram of characters."@en,
+        "Elenco o schema di personaggi."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:LiteraryProjectMaterial ;
+    skos:definition "List or diagram of characters."@en,
+        "Elenco o schema di personaggi."@it .
+
+rtfo:LiteraryReference a owl:Class ;
+    rdfs:label "Literary reference"@en,
+        "Rimando letterario"@it ;
+    rdfs:comment "Reference to a work by the author or by others."@en,
+        "Rimando a un'opera propria o altrui."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:LiteraryProjectMaterial ;
+    skos:definition "Reference to a work by the author or by others."@en,
+        "Rimando a un'opera propria o altrui."@it .
+
+rtfo:Manuscript a owl:Class ;
+    rdfs:label "Manuscript"@en,
+        "Manoscritto"@it ;
+    rdfs:comment "Physical carrier handwritten by the author, e.g. the folder AP I 10."@en,
+        "Supporto fisico vergato a mano dall'autore, ad esempio il faldone AP I 10."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:PhysicalSupport ;
+    skos:definition "Physical carrier handwritten by the author, e.g. the folder AP I 10."@en,
+        "Supporto fisico vergato a mano dall'autore, ad esempio il faldone AP I 10."@it .
+
+rtfo:MarginalNote a owl:Class ;
+    rdfs:label "Marginal note"@en,
+        "Nota marginale"@it ;
+    rdfs:comment "Note in the margin of a leaf."@en,
+        "Annotazione a margine di una carta."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:ProcessualFragment ;
+    skos:definition "Note in the margin of a leaf."@en,
+        "Annotazione a margine di una carta."@it .
+
+rtfo:Novel a owl:Class ;
+    rdfs:label "Novel"@en,
+        "Romanzo"@it ;
+    rdfs:comment "Narrative literary work in prose."@en,
+        "Opera letteraria narrativa in prosa."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:LiteraryWork ;
+    skos:definition "Narrative literary work in prose."@en,
+        "Opera letteraria narrativa in prosa."@it .
+
+rtfo:PoetryCollection a owl:Class ;
+    rdfs:label "Poetry collection"@en,
+        "Raccolta poetica"@it ;
+    rdfs:comment "Work that collects poems."@en,
+        "Opera che raccoglie componimenti poetici."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:LiteraryWork ;
+    skos:definition "Work that collects poems."@en,
+        "Opera che raccoglie componimenti poetici."@it .
+
+rtfo:RealBuilding a owl:Class ;
+    rdfs:label "Building"@en,
+        "Edificio"@it ;
+    rdfs:comment "Real place consisting of a building."@en,
+        "Luogo reale costituito da un edificio."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:RealPlace ;
+    skos:definition "Real place consisting of a building."@en,
+        "Luogo reale costituito da un edificio."@it .
+
+rtfo:RealCity a owl:Class ;
+    rdfs:label "Town"@en,
+        "Centro abitato"@it ;
+    rdfs:comment "Inhabited real place."@en,
+        "Luogo reale abitato."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:RealPlace ;
+    skos:definition "Inhabited real place."@en,
+        "Luogo reale abitato."@it .
+
+rtfo:RealLandscape a owl:Class ;
+    rdfs:label "Landscape place"@en,
+        "Luogo naturale"@it ;
+    rdfs:comment "Uninhabited real place (hill, valley, river)."@en,
+        "Luogo reale non abitato (collina, valle, fiume)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:RealPlace ;
+    skos:definition "Uninhabited real place (hill, valley, river)."@en,
+        "Luogo reale non abitato (collina, valle, fiume)."@it .
+
+rtfo:RealPerson a owl:Class ;
+    rdfs:label "Real person"@en,
+        "Persona reale"@it ;
+    rdfs:comment "Person who actually lived and appears as model, witness or reference in the genesis of a work (e.g. Pinolo Scaglione, model of Nuto)."@en,
+        "Persona realmente esistita che compare come modello, testimone o riferimento della genesi di un'opera (ad esempio Pinolo Scaglione, modello di Nuto)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E21_Person ;
+    skos:definition "Person who actually lived and appears as model, witness or reference in the genesis of a work (e.g. Pinolo Scaglione, model of Nuto)."@en,
+        "Persona realmente esistita che compare come modello, testimone o riferimento della genesi di un'opera (ad esempio Pinolo Scaglione, modello di Nuto)."@it .
+
+rtfo:RealToFictionalTransformation a owl:Class ;
+    rdfs:label "Real-to-fictional transformation"@en,
+        "Trasposizione dal reale al finzionale"@it ;
+    rdfs:comment "Fictional transformation that starts from an attribution about a real entity."@en,
+        "Trasformazione finzionale che parte da un'attribuzione su un'entità reale."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:FictionalTransformation ;
+    owl:disjointWith rtfo:TextModificationEvent ;
+    skos:definition "Fictional transformation that starts from an attribution about a real entity."@en,
+        "Trasformazione finzionale che parte da un'attribuzione su un'entità reale."@it .
+
+rtfo:ShortStoryCollection a owl:Class ;
+    rdfs:label "Short story collection"@en,
+        "Raccolta di racconti"@it ;
+    rdfs:comment "Work that collects short stories."@en,
+        "Opera che raccoglie racconti."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:LiteraryWork ;
+    skos:definition "Work that collects short stories."@en,
+        "Opera che raccoglie racconti."@it .
+
+rtfo:SimilarityRelationType a owl:Class ;
+    rdfs:label "Similarity type"@en,
+        "Tipo di somiglianza"@it ;
+    rdfs:comment "Kind of similarity (biographical, topographic…)."@en,
+        "Tipo di somiglianza (biografica...)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:RelationType ;
+    skos:definition "Kind of similarity (biographical, topographic…)."@en,
+        "Tipo di somiglianza (biografica...)."@it .
+
+rtfo:Sketch a owl:Class ;
+    rdfs:label "Sketch"@en,
+        "Schizzo verbale"@it ;
+    rdfs:comment "Descriptive or thematic note not yet in the form of a draft."@en,
+        "Annotazione descrittiva o tematica non ancora in forma di stesura."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:LiteraryProjectMaterial ;
+    skos:definition "Descriptive or thematic note not yet in the form of a draft."@en,
+        "Annotazione descrittiva o tematica non ancora in forma di stesura."@it .
+
+rtfo:StateType a owl:Class ;
+    rdfs:label "State type"@en,
+        "Tipo di stato"@it ;
+    rdfs:comment "Kind of state attributed (occupation, residence…)."@en,
+        "Proprietà di stato attribuita (mestiere, residenza...)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E55_Type ;
+    skos:definition "Kind of state attributed (occupation, residence…)."@en,
+        "Proprietà di stato attribuita (mestiere, residenza...)."@it .
+
+rtfo:SymbolType a owl:Class ;
+    rdfs:label "Symbol type"@en,
+        "Tipo di attribuzione simbolica"@it ;
+    rdfs:comment "Kind of symbolic attribution."@en,
+        "Tipo di attribuzione simbolica."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E55_Type ;
+    skos:definition "Kind of symbolic attribution."@en,
+        "Tipo di attribuzione simbolica."@it .
+
+rtfo:Testimony a owl:Class ;
+    rdfs:label "Testimony"@en,
+        "Testimonianza"@it ;
+    rdfs:comment "Written or oral testimony of a person about the author or the work."@en,
+        "Testimonianza scritta o orale di una persona sull'autore o sull'opera."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:ContextualMaterial ;
+    skos:definition "Written or oral testimony of a person about the author or the work."@en,
+        "Testimonianza scritta o orale di una persona sull'autore o sull'opera."@it .
+
+rtfo:TextChunk a owl:Class ;
+    rdfs:label "Text passage"@en,
+        "Passo"@it ;
+    rdfs:comment "Portion of the text of a chapter."@en,
+        "Porzione di testo di un capitolo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty rtfo:isPassageOf ;
+            owl:someValuesFrom rtfo:Chapter ],
+        lrmoo:F2_Expression ;
+    skos:definition "Portion of the text of a chapter."@en,
+        "Porzione di testo di un capitolo."@it .
+
+rtfo:TextCreationEvent a owl:Class ;
+    rdfs:label "Work creation"@en,
+        "Creazione dell'opera"@it ;
+    rdfs:comment "Creation of a work."@en,
+        "Creazione di un'opera."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf lrmoo:F27_Work_Creation ;
+    skos:definition "Creation of a work."@en,
+        "Creazione di un'opera."@it .
+
+rtfo:TextualUnit a owl:Class ;
+    rdfs:label "Textual unit"@en,
+        "Unità testuale"@it ;
+    rdfs:comment "Short textual note."@en,
+        "Breve appunto testuale."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:ProcessualFragment ;
+    skos:definition "Short textual note."@en,
+        "Breve appunto testuale."@it .
+
+rtfo:ThemeType a owl:Class ;
+    rdfs:label "Theme type"@en,
+        "Tipo di attribuzione tematica"@it ;
+    rdfs:comment "Kind of thematic attribution."@en,
+        "Tipo di attribuzione tematica."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E55_Type ;
+    skos:definition "Kind of thematic attribution."@en,
+        "Tipo di attribuzione tematica."@it .
+
+rtfo:TraitType a owl:Class ;
+    rdfs:label "Trait type"@en,
+        "Tipo di tratto"@it ;
+    rdfs:comment "Kind of trait (physical, character)."@en,
+        "Tipo di tratto (fisico, caratteriale)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E55_Type ;
+    skos:definition "Kind of trait (physical, character)."@en,
+        "Tipo di tratto (fisico, caratteriale)."@it .
+
+rtfo:Typescript a owl:Class ;
+    rdfs:label "Typescript"@en,
+        "Dattiloscritto"@it ;
+    rdfs:comment "Typewritten physical carrier, with or without autograph corrections (e.g. FE 16)."@en,
+        "Supporto fisico dattiloscritto, con o senza correzioni autografe (ad esempio FE 16)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:PhysicalSupport ;
+    skos:definition "Typewritten physical carrier, with or without autograph corrections (e.g. FE 16)."@en,
+        "Supporto fisico dattiloscritto, con o senza correzioni autografe (ad esempio FE 16)."@it .
+
+rtfo:VolumeOfEssays a owl:Class ;
+    rdfs:label "Volume of essays"@en,
+        "Volume miscellaneo"@it ;
+    rdfs:comment "Collection of essays or testimonies, e.g. Fumatori di carta."@en,
+        "Raccolta di saggi o testimonianze, ad esempio Fumatori di carta."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:CriticalSource ;
+    skos:definition "Collection of essays or testimonies, e.g. Fumatori di carta."@en,
+        "Raccolta di saggi o testimonianze, ad esempio Fumatori di carta."@it .
+
+rtfo:apparatusWarning a owl:DatatypeProperty ;
+    rdfs:label "apparatus entry warning"@en,
+        "avvertenza sulla voce"@it ;
+    rdfs:comment "Warning on the apparatus entry. Value used: 'reading order to be checked against the edition', for entries whose note in the critical edition does not fix the order of the phases (for instance several independent interventions in the same note). The entries were checked against the PDF of Grasso's edition on 2026-12-05: the warning remains only where the order cannot be derived from the notation."@en,
+        "Avvertenza sulla voce d'apparato. Valore usato: «ordine delle lezioni da verificare sull'edizione», per le voci in cui la didascalia dell'edizione critica non fissa l'ordine delle fasi (per esempio più interventi indipendenti nella stessa didascalia). Le voci sono state controllate sul PDF dell'edizione Grasso il 5/12/2026: l'avvertenza resta solo dove l'ordine non si ricava dalla notazione."@it ;
+    rdfs:domain rtfo:ApparatusEntry ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rdf:langString ;
+    skos:definition "Warning on the apparatus entry. Value used: 'reading order to be checked against the edition', for entries whose note in the critical edition does not fix the order of the phases (for instance several independent interventions in the same note). The entries were checked against the PDF of Grasso's edition on 2026-12-05: the warning remains only where the order cannot be derived from the notation."@en,
+        "Avvertenza sulla voce d'apparato. Valore usato: «ordine delle lezioni da verificare sull'edizione», per le voci in cui la didascalia dell'edizione critica non fissa l'ordine delle fasi (per esempio più interventi indipendenti nella stessa didascalia). Le voci sono state controllate sul PDF dell'edizione Grasso il 5/12/2026: l'avvertenza resta solo dove l'ordine non si ricava dalla notazione."@it .
+
+rtfo:evolvesFrom a owl:ObjectProperty ;
+    rdfs:label "inverse of evolves into"@en,
+        "inversa di evolve in"@it ;
+    rdfs:comment "Inverse of rtfo:evolvesTo."@en,
+        "Inversa di rtfo:evolvesTo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subPropertyOf lrmoo:R76_is_derivative_of,
+        prov:wasDerivedFrom ;
+    owl:inverseOf rtfo:evolvesTo ;
+    skos:definition "Inverse of rtfo:evolvesTo."@en,
+        "Inversa di rtfo:evolvesTo."@it .
+
+rtfo:fictionallyTookPlaceIn a owl:ObjectProperty ;
+    rdfs:label "takes place in (fictional)"@en,
+        "avviene nel luogo finzionale"@it ;
+    rdfs:comment "Fictional place of a fictional event."@en,
+        "Luogo finzionale di un evento finzionale."@it ;
+    rdfs:domain rtfo:FictionalEvent ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:FictionalPlace ;
+    skos:definition "Fictional place of a fictional event."@en,
+        "Luogo finzionale di un evento finzionale."@it .
+
+rtfo:hasAnnotation a owl:ObjectProperty ;
+    rdfs:label "inverse of is written on"@en,
+        "inversa di è annotato in"@it ;
+    rdfs:comment "Inverse of rtfo:isAnnotatedIn."@en,
+        "Inversa di rtfo:isAnnotatedIn."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:isAnnotatedIn ;
+    skos:definition "Inverse of rtfo:isAnnotatedIn."@en,
+        "Inversa di rtfo:isAnnotatedIn."@it .
+
+rtfo:hasAvantText a owl:ObjectProperty ;
+    rdfs:label "inverse of is avant-text of"@en,
+        "inversa di è avantesto di"@it ;
+    rdfs:comment "Inverse of rtfo:isAvantTextOf."@en,
+        "Inversa di rtfo:isAvantTextOf."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:isAvantTextOf ;
+    skos:definition "Inverse of rtfo:isAvantTextOf."@en,
+        "Inversa di rtfo:isAvantTextOf."@it .
+
+rtfo:hasChapterTitle a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "has chapter title"@en,
+        "ha titolo di capitolo"@it ;
+    rdfs:comment "Number or title of the chapter."@en,
+        "Numero o titolo del capitolo."@it ;
+    rdfs:domain rtfo:Chapter ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "Number or title of the chapter."@en,
+        "Numero o titolo del capitolo."@it .
+
+rtfo:hasFictionalParticipant a owl:ObjectProperty ;
+    rdfs:label "has fictional participant"@en,
+        "ha partecipante finzionale"@it ;
+    rdfs:comment "Character taking part in a fictional event."@en,
+        "Personaggio che partecipa a un evento finzionale."@it ;
+    rdfs:domain rtfo:FictionalEvent ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:FictionalCharacter ;
+    skos:definition "Character taking part in a fictional event."@en,
+        "Personaggio che partecipa a un evento finzionale."@it .
+
+rtfo:hasGeneticFragment a owl:ObjectProperty ;
+    rdfs:label "inverse of is genetic part of"@en,
+        "inversa di è parte genetica di"@it ;
+    rdfs:comment "Inverse of rtfo:isGeneticPartOf."@en,
+        "Inversa di rtfo:isGeneticPartOf."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:isGeneticPartOf ;
+    skos:definition "Inverse of rtfo:isGeneticPartOf."@en,
+        "Inversa di rtfo:isGeneticPartOf."@it .
+
+rtfo:hasGeneticWork a owl:ObjectProperty ;
+    rdfs:label "inverse of is realised in genetic expression"@en,
+        "inversa di è realizzata nell'espressione genetica"@it ;
+    rdfs:comment "Inverse of rtfo:isGeneticWorkOf."@en,
+        "Inversa di rtfo:isGeneticWorkOf."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:isGeneticWorkOf ;
+    skos:definition "Inverse of rtfo:isGeneticWorkOf."@en,
+        "Inversa di rtfo:isGeneticWorkOf."@it .
+
+rtfo:hasInfluenced a owl:ObjectProperty ;
+    rdfs:label "inverse of is influenced by"@en,
+        "inversa di è influenzato da"@it ;
+    rdfs:comment "Inverse of rtfo:isInfluencedBy."@en,
+        "Inversa di rtfo:isInfluencedBy."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:isInfluencedBy ;
+    skos:definition "Inverse of rtfo:isInfluencedBy."@en,
+        "Inversa di rtfo:isInfluencedBy."@it .
+
+rtfo:hasInspired a owl:ObjectProperty ;
+    rdfs:label "inverse of is inspired by"@en,
+        "inversa di è ispirato a"@it ;
+    rdfs:comment "Inverse of rtfo:isInspiredBy."@en,
+        "Inversa di rtfo:isInspiredBy."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:isInspiredBy ;
+    skos:definition "Inverse of rtfo:isInspiredBy."@en,
+        "Inversa di rtfo:isInspiredBy."@it .
+
+rtfo:hasName a owl:DatatypeProperty ;
+    rdfs:label "has name"@en,
+        "ha nome"@it ;
+    rdfs:comment "Proper name."@en,
+        "Nome proprio."@it ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( crm:E21_Person rtfo:FictionalCharacter ) ] ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "Proper name."@en,
+        "Nome proprio."@it .
+
+rtfo:hasNickname a owl:DatatypeProperty ;
+    rdfs:label "has nickname"@en,
+        "ha soprannome"@it ;
+    rdfs:comment "Nickname."@en,
+        "Soprannome."@it ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( crm:E21_Person rtfo:FictionalCharacter ) ] ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "Nickname."@en,
+        "Soprannome."@it .
+
+rtfo:hasNote a owl:DatatypeProperty ;
+    rdfs:label "has note"@en,
+        "ha nota"@it ;
+    rdfs:comment "Editorial note."@en,
+        "Nota editoriale."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf crm:P3_has_note ;
+    skos:definition "Editorial note."@en,
+        "Nota editoriale."@it .
+
+rtfo:hasPageNumber a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "has leaf number"@en,
+        "ha numero di carta"@it ;
+    rdfs:comment "Number of the leaf."@en,
+        "Numerazione della carta."@it ;
+    rdfs:domain rtfo:Page ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "Number of the leaf."@en,
+        "Numerazione della carta."@it .
+
+rtfo:hasPageSide a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "has side"@en,
+        "ha lato"@it ;
+    rdfs:comment "recto or verso."@en,
+        "recto o verso."@it ;
+    rdfs:domain rtfo:Page ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "recto or verso."@en,
+        "recto o verso."@it .
+
+rtfo:hasPhysicalPart a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "inverse of is physical part of"@en,
+        "inversa di è parte fisica di"@it ;
+    rdfs:comment "Inverse of rtfo:isPhysicalPartOf."@en,
+        "Inversa di rtfo:isPhysicalPartOf."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:isPhysicalPartOf ;
+    skos:definition "Inverse of rtfo:isPhysicalPartOf."@en,
+        "Inversa di rtfo:isPhysicalPartOf."@it .
+
+rtfo:hasPublicationDate a owl:ObjectProperty ;
+    rdfs:label "has publication date"@en,
+        "ha data di pubblicazione"@it ;
+    rdfs:comment "Shortcut for R24i_was_created_through / P4_has_time-span."@en,
+        "Scorciatoia per R24i_was_created_through / P4_has_time-span."@it ;
+    rdfs:domain lrmoo:F3_Manifestation ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E52_Time-Span ;
+    skos:definition "Shortcut for R24i_was_created_through / P4_has_time-span."@en,
+        "Scorciatoia per R24i_was_created_through / P4_has_time-span."@it .
+
+rtfo:hasSignature a owl:DatatypeProperty ;
+    rdfs:label "has shelfmark"@en,
+        "ha segnatura"@it ;
+    rdfs:comment "Archival shelfmark."@en,
+        "Segnatura archivistica."@it ;
+    rdfs:domain crm:E24_Physical_Human-Made_Thing ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf rico:identifier ;
+    skos:definition "Archival shelfmark."@en,
+        "Segnatura archivistica."@it .
+
+rtfo:hasState a owl:ObjectProperty ;
+    rdfs:label "has state"@en,
+        "ha stato"@it ;
+    rdfs:comment "Shortcut, generated from the attributions signed by Giuseppe Arena: state attributed by a StateRelation."@en,
+        "Scorciatoia, generata dalle attribuzioni firmate da Giuseppe Arena: stato attribuito da una StateRelation."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:State ;
+    skos:definition "Shortcut, generated from the attributions signed by Giuseppe Arena: state attributed by a StateRelation."@en,
+        "Scorciatoia, generata dalle attribuzioni firmate da Giuseppe Arena: stato attribuito da una StateRelation."@it .
+
+rtfo:hasStated a owl:ObjectProperty ;
+    rdfs:label "inverse of is stated by"@en,
+        "inversa di è dichiarato da"@it ;
+    rdfs:comment "Inverse of rtfo:isStatedBy."@en,
+        "Inversa di rtfo:isStatedBy."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:isStatedBy ;
+    skos:definition "Inverse of rtfo:isStatedBy."@en,
+        "Inversa di rtfo:isStatedBy."@it .
+
+rtfo:hasStatement a owl:ObjectProperty ;
+    rdfs:label "inverse of is published in"@en,
+        "inversa di è pubblicato in"@it ;
+    rdfs:comment "Inverse of rtfo:isStatedIn."@en,
+        "Inversa di rtfo:isStatedIn."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:isStatedIn ;
+    skos:definition "Inverse of rtfo:isStatedIn."@en,
+        "Inversa di rtfo:isStatedIn."@it .
+
+rtfo:hasStoryTime a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has story time"@en,
+        "ha tempo della storia"@it ;
+    rdfs:comment "Position of the event in the internal chronology of the story."@en,
+        "Collocazione dell'evento nella cronologia interna del racconto."@it ;
+    rdfs:domain rtfo:FictionalEvent ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E52_Time-Span ;
+    skos:definition "Position of the event in the internal chronology of the story."@en,
+        "Collocazione dell'evento nella cronologia interna del racconto."@it .
+
+rtfo:hasSurname a owl:DatatypeProperty ;
+    rdfs:label "has surname"@en,
+        "ha cognome"@it ;
+    rdfs:comment "Surname."@en,
+        "Cognome."@it ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( crm:E21_Person rtfo:FictionalCharacter ) ] ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "Surname."@en,
+        "Cognome."@it .
+
+rtfo:hasTextContent a owl:DatatypeProperty ;
+    rdfs:label "has text content"@en,
+        "ha testo"@it ;
+    rdfs:comment "Text (or excerpt) of the expression; for the novel, the text of the critical edition."@en,
+        "Testo (o estratto) dell'espressione; per il romanzo, il testo dell'edizione critica."@it ;
+    rdfs:domain crm:E73_Information_Object ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "Text (or excerpt) of the expression; for the novel, the text of the critical edition."@en,
+        "Testo (o estratto) dell'espressione; per il romanzo, il testo dell'edizione critica."@it .
+
+rtfo:hasTextualPart a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "inverse of is textual part of"@en,
+        "inversa di è parte testuale di"@it ;
+    rdfs:comment "Inverse of rtfo:isTextualPartOf."@en,
+        "Inversa di rtfo:isTextualPartOf."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:isTextualPartOf ;
+    skos:definition "Inverse of rtfo:isTextualPartOf."@en,
+        "Inversa di rtfo:isTextualPartOf."@it .
+
+rtfo:hasTitle a owl:DatatypeProperty ;
+    rdfs:label "has title"@en,
+        "ha titolo"@it ;
+    rdfs:comment "Title."@en,
+        "Titolo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "Title."@en,
+        "Titolo."@it .
+
+rtfo:hasTrait a owl:ObjectProperty ;
+    rdfs:label "has trait"@en,
+        "ha tratto"@it ;
+    rdfs:comment "Shortcut, generated from the attributions signed by Giuseppe Arena: trait attributed by a TraitRelation."@en,
+        "Scorciatoia, generata dalle attribuzioni firmate da Giuseppe Arena: tratto attribuito da una TraitRelation."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:Trait ;
+    skos:definition "Shortcut, generated from the attributions signed by Giuseppe Arena: trait attributed by a TraitRelation."@en,
+        "Scorciatoia, generata dalle attribuzioni firmate da Giuseppe Arena: tratto attribuito da una TraitRelation."@it .
+
+rtfo:hasWritingDate a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has writing date"@en,
+        "ha data di stesura"@it ;
+    rdfs:comment "Shortcut for R17i_was_created_by / P4_has_time-span."@en,
+        "Scorciatoia per R17i_was_created_by / P4_has_time-span."@it ;
+    rdfs:domain lrmoo:F2_Expression ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E52_Time-Span ;
+    skos:definition "Shortcut for R17i_was_created_by / P4_has_time-span."@en,
+        "Scorciatoia per R17i_was_created_by / P4_has_time-span."@it .
+
+rtfo:holdsAfter a owl:ObjectProperty ;
+    rdfs:label "holds after"@en,
+        "vale dopo di"@it ;
+    rdfs:comment "Collocates in story time the state or trait assigned by the attribution: it begins after the end of the given story event. It concerns the assigned state, not the act of attribution. Cf. crm:P183i_starts_after_the_end_of."@en,
+        "Colloca nel tempo della storia lo stato o il tratto attribuito: comincia dopo la fine dell'evento indicato. Riguarda lo stato attribuito, non l'atto di attribuzione."@it ;
+    rdfs:domain crm:E13_Attribute_Assignment ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:FictionalEvent ;
+    rdfs:seeAlso crm:P183i_starts_after_the_end_of ;
+    skos:definition "Colloca nel tempo della storia lo stato o il tratto attribuito: comincia dopo la fine dell'evento indicato. Riguarda lo stato attribuito, non l'atto di attribuzione."@it ;
+    skos:scopeNote "Corrisponde a crm:P183i_starts_after_the_end_of applicata allo stato. Uno stato senza holdsBefore né holdsAfter vale senza collocazione nel tempo della storia."@it .
+
+rtfo:holdsBefore a owl:ObjectProperty ;
+    rdfs:label "holds before"@en,
+        "vale prima di"@it ;
+    rdfs:comment "Collocates in story time the state or trait assigned by the attribution: it ends before the start of the given story event (e.g. Anguilla lives in America – holds before the return to the village). It concerns the assigned state, not the act of attribution. Cf. crm:P183_ends_before_the_start_of."@en,
+        "Colloca nel tempo della storia lo stato o il tratto attribuito: finisce prima dell'inizio dell'evento indicato (es. Anguilla abita in America – vale prima del ritorno al paese). Riguarda lo stato attribuito, non l'atto di attribuzione."@it ;
+    rdfs:domain crm:E13_Attribute_Assignment ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:FictionalEvent ;
+    rdfs:seeAlso crm:P183_ends_before_the_start_of ;
+    skos:definition "Colloca nel tempo della storia lo stato o il tratto attribuito: finisce prima dell'inizio dell'evento indicato (es. Anguilla abita in America – vale prima del ritorno al paese). Riguarda lo stato attribuito, non l'atto di attribuzione."@it ;
+    skos:scopeNote "Non è sottoproprietà di crm:P183_ends_before_the_start_of perché il soggetto è l'attribuzione (E13), non lo stato; la corrispondenza è con P183 applicata allo stato. Il tempo della storia degli eventi resta rtfo:hasStoryTime."@it .
+
+rtfo:inStage a owl:ObjectProperty ;
+    rdfs:label "belongs to text stage"@en,
+        "appartiene allo stadio testuale"@it ;
+    rdfs:comment "Text (lrmoo:F2_Expression) standing for the genetic stage to which an expression, an apparatus entry or an attribution belongs: the notes, manuscript A, typescript dA, the editions. The order of the stages is given by rtfo:evolvesFrom between these texts."@en,
+        "Testo (lrmoo:F2_Expression) che rappresenta lo stadio genetico a cui appartiene un'espressione, una voce d'apparato o un'attribuzione: gli appunti, il manoscritto A, il dattiloscritto dA, le edizioni. L'ordine degli stadi è dato da rtfo:evolvesFrom fra questi testi."@it ;
+    rdfs:domain crm:E73_Information_Object ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range lrmoo:F2_Expression ;
+    skos:definition "Text (lrmoo:F2_Expression) standing for the genetic stage to which an expression, an apparatus entry or an attribution belongs: the notes, manuscript A, typescript dA, the editions. The order of the stages is given by rtfo:evolvesFrom between these texts."@en,
+        "Testo (lrmoo:F2_Expression) che rappresenta lo stadio genetico a cui appartiene un'espressione, una voce d'apparato o un'attribuzione: gli appunti, il manoscritto A, il dattiloscritto dA, le edizioni. L'ordine degli stadi è dato da rtfo:evolvesFrom fra questi testi."@it .
+
+rtfo:inferredExSilentio a owl:DatatypeProperty ;
+    rdfs:label "inferred ex silentio"@en,
+        "ricavata ex silentio"@it ;
+    rdfs:comment "True when Grasso does not cite the witness and the reading is derived from her editorial criteria (the witness has the reading of the text)."@en,
+        "Vero se Grasso non cita il testimone e la lezione è ricavata dai suoi criteri (il testimone ha la lezione del testo)."@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:boolean ;
+    skos:definition "True when Grasso does not cite the witness and the reading is derived from her editorial criteria (the witness has the reading of the text)."@en,
+        "Vero se Grasso non cita il testimone e la lezione è ricavata dai suoi criteri (il testimone ha la lezione del testo)."@it .
+
+rtfo:isAuthorOf a owl:ObjectProperty ;
+    rdfs:label "inverse of has author"@en,
+        "inversa di ha autore"@it ;
+    rdfs:comment "Inverse of rtfo:hasAuthor."@en,
+        "Inversa di rtfo:hasAuthor."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:hasAuthor ;
+    skos:definition "Inverse of rtfo:hasAuthor."@en,
+        "Inversa di rtfo:hasAuthor."@it .
+
+rtfo:isModifiedAttributionBy a owl:ObjectProperty ;
+    rdfs:label "inverse of introduces attribution"@en,
+        "inversa di introduce l'attribuzione"@it ;
+    rdfs:comment "Inverse of rtfo:modifiesAttribution."@en,
+        "Inversa di rtfo:modifiesAttribution."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:modifiesAttribution ;
+    skos:definition "Inverse of rtfo:modifiesAttribution."@en,
+        "Inversa di rtfo:modifiesAttribution."@it .
+
+rtfo:isObjectOf a owl:ObjectProperty ;
+    rdfs:label "inverse of has object"@en,
+        "inversa di ha oggetto"@it ;
+    rdfs:comment "Inverse of rtfo:hasObject."@en,
+        "Inversa di rtfo:hasObject."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:hasObject ;
+    skos:definition "Inverse of rtfo:hasObject."@en,
+        "Inversa di rtfo:hasObject."@it .
+
+rtfo:isOnPage a owl:ObjectProperty ;
+    rdfs:label "is on page"@en,
+        "sta sulla carta"@it ;
+    rdfs:comment "Leaf of manuscript A on which the place of the entry is found."@en,
+        "Carta del manoscritto A su cui si trova il luogo della voce."@it ;
+    rdfs:domain rtfo:ApparatusEntry ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:Page ;
+    skos:definition "Leaf of manuscript A on which the place of the entry is found."@en,
+        "Carta del manoscritto A su cui si trova il luogo della voce."@it .
+
+rtfo:isOverriddenAttributionBy a owl:ObjectProperty ;
+    rdfs:label "inverse of overrides attribution"@en,
+        "inversa di sostituisce l'attribuzione"@it ;
+    rdfs:comment "Inverse of rtfo:overridesAttribution."@en,
+        "Inversa di rtfo:overridesAttribution."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:overridesAttribution ;
+    skos:definition "Inverse of rtfo:overridesAttribution."@en,
+        "Inversa di rtfo:overridesAttribution."@it .
+
+rtfo:isPublicationPlaceOf a owl:ObjectProperty ;
+    rdfs:label "inverse of has publication place"@en,
+        "inversa di ha luogo di pubblicazione"@it ;
+    rdfs:comment "Inverse of rtfo:hasPublicationPlace."@en,
+        "Inversa di rtfo:hasPublicationPlace."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:hasPublicationPlace ;
+    skos:definition "Inverse of rtfo:hasPublicationPlace."@en,
+        "Inversa di rtfo:hasPublicationPlace."@it .
+
+rtfo:isPublisherOf a owl:ObjectProperty ;
+    rdfs:label "inverse of has publisher"@en,
+        "inversa di ha editore"@it ;
+    rdfs:comment "Inverse of rtfo:hasPublisher."@en,
+        "Inversa di rtfo:hasPublisher."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:hasPublisher ;
+    skos:definition "Inverse of rtfo:hasPublisher."@en,
+        "Inversa di rtfo:hasPublisher."@it .
+
+rtfo:isRealAnalogOf a owl:ObjectProperty ;
+    rdfs:label "inverse of is fictional analog of"@en,
+        "inversa di è l'analogo finzionale di"@it ;
+    rdfs:comment "Inverse of rtfo:isFictionalAnalogOf."@en,
+        "Inversa di rtfo:isFictionalAnalogOf."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:isFictionalAnalogOf ;
+    skos:definition "Inverse of rtfo:isFictionalAnalogOf."@en,
+        "Inversa di rtfo:isFictionalAnalogOf."@it .
+
+rtfo:isReferredToBy a owl:ObjectProperty ;
+    rdfs:label "inverse of refers to"@en,
+        "inversa di si riferisce a"@it ;
+    rdfs:comment "Inverse of rtfo:refersTo."@en,
+        "Inversa di rtfo:refersTo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:refersTo ;
+    skos:definition "Inverse of rtfo:refersTo."@en,
+        "Inversa di rtfo:refersTo."@it .
+
+rtfo:isSourceOf a owl:ObjectProperty ;
+    rdfs:label "inverse of has source"@en,
+        "inversa di ha fonte"@it ;
+    rdfs:comment "Inverse of rtfo:hasSource."@en,
+        "Inversa di rtfo:hasSource."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:hasSource ;
+    skos:definition "Inverse of rtfo:hasSource."@en,
+        "Inversa di rtfo:hasSource."@it .
+
+rtfo:isSubjectOf a owl:ObjectProperty ;
+    rdfs:label "inverse of has subject"@en,
+        "inversa di ha soggetto"@it ;
+    rdfs:comment "Inverse of rtfo:hasSubject."@en,
+        "Inversa di rtfo:hasSubject."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:hasSubject ;
+    skos:definition "Inverse of rtfo:hasSubject."@en,
+        "Inversa di rtfo:hasSubject."@it .
+
+rtfo:isTransformationIncludedIn a owl:ObjectProperty ;
+    rdfs:label "inverse of includes transformation"@en,
+        "inversa di include la trasformazione"@it ;
+    rdfs:comment "Inverse of rtfo:includesTransformation."@en,
+        "Inversa di rtfo:includesTransformation."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:includesTransformation ;
+    skos:definition "Inverse of rtfo:includesTransformation."@en,
+        "Inversa di rtfo:includesTransformation."@it .
+
+rtfo:isTypeOfRelationPropertyAssigned a owl:ObjectProperty ;
+    rdfs:label "inverse of assigns property of type"@en,
+        "inversa di assegna proprietà di tipo"@it ;
+    rdfs:comment "Inverse of rtfo:assignsRelationPropertyOfType."@en,
+        "Inversa di rtfo:assignsRelationPropertyOfType."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:assignsRelationPropertyOfType ;
+    skos:definition "Inverse of rtfo:assignsRelationPropertyOfType."@en,
+        "Inversa di rtfo:assignsRelationPropertyOfType."@it .
+
+rtfo:isWithin a owl:ObjectProperty ;
+    rdfs:label "is within"@en,
+        "è contenuta in"@it ;
+    rdfs:comment "Apparatus entry located in a passage (computed from the position of the entry in the text)."@en,
+        "Voce d'apparato collocata in un passo (calcolata dalla posizione della voce nel testo)."@it ;
+    rdfs:domain rtfo:ApparatusEntry ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range lrmoo:F2_Expression ;
+    skos:definition "Apparatus entry located in a passage (computed from the position of the entry in the text)."@en,
+        "Voce d'apparato collocata in un passo (calcolata dalla posizione della voce nel testo)."@it .
+
+rtfo:lemma a owl:DatatypeProperty ;
+    rdfs:label "lemma"@en,
+        "lemma"@it ;
+    rdfs:comment "Lemma of the apparatus entry."@en,
+        "Lemma della voce d'apparato."@it ;
+    rdfs:domain rtfo:ApparatusEntry ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "Lemma of the apparatus entry."@en,
+        "Lemma della voce d'apparato."@it .
+
+rtfo:performed a owl:ObjectProperty ;
+    rdfs:label "inverse of carried out by"@en,
+        "inversa di eseguito da"@it ;
+    rdfs:comment "Inverse of rtfo:carriedOutBy."@en,
+        "Inversa di rtfo:carriedOutBy."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    owl:inverseOf rtfo:carriedOutBy ;
+    skos:definition "Inverse of rtfo:carriedOutBy."@en,
+        "Inversa di rtfo:carriedOutBy."@it .
+
+rtfo:phaseLabel a owl:DatatypeProperty ;
+    rdfs:label "phase label"@en,
+        "fase di Grasso"@it ;
+    rdfs:comment "Phase number given by Grasso in the apparatus (1, 2, 1a…)."@en,
+        "Numero di fase dato da Grasso nell'apparato (1, 2, 1a…)."@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "Phase number given by Grasso in the apparatus (1, 2, 1a…)."@en,
+        "Numero di fase dato da Grasso nell'apparato (1, 2, 1a…)."@it .
+
+rtfo:sourceLocus a owl:DatatypeProperty ;
+    rdfs:label "source locus"@en,
+        "luogo della fonte"@it ;
+    rdfs:comment "Page or exact place in the source that grounds the attribution."@en,
+        "Pagina o luogo preciso della fonte che motiva l'attribuzione."@it ;
+    rdfs:domain crm:E13_Attribute_Assignment ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:string ;
+    skos:definition "Page or exact place in the source that grounds the attribution."@en,
+        "Pagina o luogo preciso della fonte che motiva l'attribuzione."@it .
+
+rtfo:transformsEntity a owl:ObjectProperty ;
+    rdfs:label "transforms entity"@en,
+        "trasforma l'entità"@it ;
+    rdfs:comment "Real or fictional entity at the start of the operation (split, merge, renaming)."@en,
+        "Entità reale o finzionale di partenza (scissione, fusione, rinominazione)."@it ;
+    rdfs:domain rtfo:FictionalTransformation ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    skos:definition "Real or fictional entity at the start of the operation (split, merge, renaming)."@en,
+        "Entità reale o finzionale di partenza (scissione, fusione, rinominazione)."@it .
+
+rtfo:yieldsEntity a owl:ObjectProperty ;
+    rdfs:label "yields entity"@en,
+        "produce l'entità"@it ;
+    rdfs:comment "Resulting fictional entity."@en,
+        "Entità finzionale risultante."@it ;
+    rdfs:domain rtfo:FictionalTransformation ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:FictionalEntity ;
+    skos:definition "Resulting fictional entity."@en,
+        "Entità finzionale risultante."@it .
+
+role:biographical a crm:E55_Type,
+        skos:Concept ;
+    skos:broader role:exogenetic ;
+    skos:definition "Written or oral testimonies, also by others than the author, on people and facts of the author's life that criticism links to the genesis of the work."@en,
+        "Testimonianze scritte o orali, anche non d'autore, su persone e fatti della vita dell'autore che la critica collega alla genesi dell'opera."@it ;
+    skos:inScheme role: ;
+    skos:prefLabel "biographical avant-text"@en,
+        "avantesto biografico"@it .
+
+role:historical a crm:E55_Type,
+        skos:Concept ;
+    skos:broader role:exogenetic ;
+    skos:definition "Historical document (chronicle, record, newspaper) about the events the work draws on."@en,
+        "Documento storico (cronaca, atto, giornale) sui fatti a cui l'opera attinge."@it ;
+    skos:inScheme role: ;
+    skos:prefLabel "historical avant-text"@en,
+        "avantesto storico"@it .
+
+rdg:alternative a skos:Concept,
+        cao:ReadingType ;
+    skos:definition "Co-present alternative reading: the author writes two readings without cancelling either."@en,
+        "Lezione alternativa compresente: l'autore scrive due lezioni senza cassarne nessuna."@it ;
+    skos:inScheme rdg: ;
+    skos:prefLabel "alternative"@en,
+        "alternativa"@it ;
+    skos:topConceptOf rdg: .
+
+rdg:systematicCorrection a skos:Concept,
+        cao:ReadingCause ;
+    skos:definition "Correction repeated throughout the witness (Gisella > Silvia, Crevalcore > Crevalcuore), not recorded by Grasso; entry added by G. Arena."@en,
+        "Correzione ripetuta in tutto il testimone (Gisella > Silvia, Crevalcore > Crevalcuore), non registrata da Grasso; voce aggiunta da G. Arena."@it ;
+    skos:inScheme rdg: ;
+    skos:prefLabel "systematic correction"@en,
+        "correzione sistematica"@it ;
+    skos:topConceptOf rdg: .
+
+rico:Record a owl:Class .
+
+rico:hasAddressee a owl:ObjectProperty .
+
+rico:hasOrHadHolder a owl:ObjectProperty .
+
+rico:isOrWasIncludedIn a owl:ObjectProperty .
+
+rico:isOrWasInstantiationOf a owl:ObjectProperty .
+
+lrmoo:F11_Corporate_Body a owl:Class .
+
+lrmoo:F27_Work_Creation a owl:Class .
+
+lrmoo:F28_Expression_Creation a owl:Class .
+
+lrmoo:R3_is_realised_in a owl:ObjectProperty .
+
+lrmoo:R5i_is_component_of a owl:ObjectProperty .
+
+lrmoo:R76_is_derivative_of a owl:ObjectProperty .
+
+lrmoo:R76i_has_derivative a owl:ObjectProperty .
+
+crm:E22_Human-Made_Object a owl:Class .
+
+crm:E24_Physical_Human-Made_Thing a owl:Class .
+
+crm:E25_Human-Made_Feature a owl:Class .
+
+crm:E36_Visual_Item a owl:Class .
+
+crm:E65_Creation a owl:Class .
+
+crm:E90_Symbolic_Object a owl:Class .
+
+crm:P128i_is_carried_by a owl:ObjectProperty .
+
+crm:P140_assigned_attribute_to a owl:ObjectProperty .
+
+crm:P141_assigned a owl:ObjectProperty .
+
+crm:P148i_is_component_of a owl:ObjectProperty .
+
+crm:P177_assigned_property_of_type a owl:ObjectProperty .
+
+crm:P17_was_motivated_by a owl:ObjectProperty .
+
+crm:P183_ends_before_the_start_of a owl:ObjectProperty .
+
+crm:P183i_starts_after_the_end_of a owl:ObjectProperty .
+
+crm:P3_has_note a owl:DatatypeProperty ;
+    skos:scopeNote "Sulle voci d'apparato: la nota dell'editrice, come stampata nell'edizione critica (come in CAO)."@it .
+
+crm:P46i_forms_part_of a owl:ObjectProperty .
+
+crm:P67_refers_to a owl:ObjectProperty .
+
+<https://orcid.org/0009-0004-7190-0134> rdfs:label "Giuseppe Arena" .
+
+cao:BaseReading a owl:Class ;
+    rdfs:label "base reading"@en,
+        "lezione a testo"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subClassOf cao:Reading .
+
+cao:addition a cao:ReadingType ;
+    rdfs:label "addition"@en,
+        "aggiunta"@it ;
+    skos:inScheme op:textual .
+
+cao:correction a cao:ReadingType ;
+    rdfs:label "correction"@en,
+        "correzione"@it ;
+    skos:inScheme op:textual .
+
+cao:deletion a cao:ReadingType ;
+    rdfs:label "deletion"@en,
+        "cassatura"@it ;
+    skos:inScheme op:textual .
+
+cao:follows a owl:ObjectProperty ;
+    rdfs:label "follows"@en,
+        "segue"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> .
+
+cao:hasReading a owl:ObjectProperty ;
+    rdfs:label "has reading"@en,
+        "ha lezione"@it ;
+    rdfs:domain cao:VariationUnit ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range cao:Reading .
+
+cao:isFollowedBy a owl:ObjectProperty ;
+    rdfs:label "is followed by"@en,
+        "è seguita da"@it ;
+    rdfs:domain cao:Reading ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:range cao:Reading ;
+    owl:inverseOf cao:follows .
+
+cao:transposition a cao:ReadingType ;
+    rdfs:label "transposition"@en,
+        "trasposizione"@it ;
+    skos:inScheme op:textual .
+
+rtfo:CompleteExpression a owl:Class ;
+    rdfs:label "Complete expression"@en,
+        "Espressione compiuta"@it ;
+    rdfs:comment "Expression realising the whole work (manuscript, typescript, printed edition): complete, not necessarily final. Whether it is a manuscript, a typescript or a print follows from the manifestation that embodies it (lrmoo:R4_embodies). In v1.0: DefinitiveExpression, with subclasses ManuscriptVersion, TypescriptVersion and PrintedVersion."@en,
+        "Espressione che realizza l'opera per intero (manoscritto, dattiloscritto, edizione a stampa), compiuta ma non necessariamente definitiva. Se si tratta di un manoscritto, di un dattiloscritto o di una stampa si ricava dalla manifestazione che la incorpora (lrmoo:R4_embodies). Nella v1.0: DefinitiveExpression, con le sottoclassi ManuscriptVersion, TypescriptVersion e PrintedVersion."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf lrmoo:F2_Expression ;
+    skos:definition "Expression realising the whole work (manuscript, typescript, printed edition): complete, not necessarily final. Whether it is a manuscript, a typescript or a print follows from the manifestation that embodies it (lrmoo:R4_embodies). In v1.0: DefinitiveExpression, with subclasses ManuscriptVersion, TypescriptVersion and PrintedVersion."@en,
+        "Espressione che realizza l'opera per intero (manoscritto, dattiloscritto, edizione a stampa), compiuta ma non necessariamente definitiva. Se si tratta di un manoscritto, di un dattiloscritto o di una stampa si ricava dalla manifestazione che la incorpora (lrmoo:R4_embodies). Nella v1.0: DefinitiveExpression, con le sottoclassi ManuscriptVersion, TypescriptVersion e PrintedVersion."@it .
+
+rtfo:DatingAssignment a owl:Class ;
+    rdfs:label "Dating assignment"@en,
+        "Attribuzione di datazione"@it ;
+    rdfs:comment "Assigns a writing time-span to an expression, possibly inferred from a genetic link."@en,
+        "Assegna un intervallo di stesura a un'espressione, anche per deduzione da un legame genetico."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty crm:P14_carried_out_by ;
+            owl:someValuesFrom crm:E39_Actor ],
+        [ a owl:Restriction ;
+            owl:onProperty rtfo:hasSubject ;
+            owl:someValuesFrom owl:Thing ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom crm:E52_Time-Span ;
+            owl:onProperty rtfo:hasObject ],
+        [ a owl:Restriction ;
+            owl:onProperty hico:hasInterpretationCriterion ;
+            owl:someValuesFrom hico:InterpretationCriterion ],
+        [ a owl:Restriction ;
+            owl:onProperty rtfo:hasObject ;
+            owl:someValuesFrom owl:Thing ],
+        crm:E13_Attribute_Assignment,
+        prov:Activity ;
+    skos:definition "Assigns a writing time-span to an expression, possibly inferred from a genetic link."@en,
+        "Assegna un intervallo di stesura a un'espressione, anche per deduzione da un legame genetico."@it .
+
+rtfo:DerivationAssignment a owl:Class ;
+    rdfs:label "Derivation assignment"@en,
+        "Attribuzione di derivazione"@it ;
+    rdfs:comment "States that one expression derives from another: rtfo:hasSubject = target expression, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = lrmoo:R76_is_derivative_of (subproperties of P140, P141, P177). Rule R1 generates rtfo:evolvesTo from the derivations signed by Giuseppe Arena."@en,
+        "Afferma che un'espressione deriva da un'altra: rtfo:hasSubject = espressione d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = lrmoo:R76_is_derivative_of (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty rtfo:hasSubject ;
+            owl:someValuesFrom owl:Thing ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom lrmoo:F2_Expression ;
+            owl:onProperty rtfo:hasObject ],
+        [ a owl:Restriction ;
+            owl:onProperty rtfo:hasObject ;
+            owl:someValuesFrom owl:Thing ],
+        [ a owl:Restriction ;
+            owl:onProperty crm:P14_carried_out_by ;
+            owl:someValuesFrom crm:E39_Actor ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom lrmoo:F2_Expression ;
+            owl:onProperty rtfo:hasSubject ],
+        [ a owl:Restriction ;
+            owl:onProperty hico:hasInterpretationCriterion ;
+            owl:someValuesFrom hico:InterpretationCriterion ],
+        crm:E13_Attribute_Assignment,
+        prov:Activity ;
+    skos:definition "States that one expression derives from another: rtfo:hasSubject = target expression, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = lrmoo:R76_is_derivative_of (subproperties of P140, P141, P177). Rule R1 generates rtfo:evolvesTo from the derivations signed by Giuseppe Arena."@en,
+        "Afferma che un'espressione deriva da un'altra: rtfo:hasSubject = espressione d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = lrmoo:R76_is_derivative_of (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo."@it .
+
+rtfo:EventRelation a owl:Class ;
+    rdfs:label "Event attribution"@en,
+        "Attribuzione di evento"@it ;
+    rdfs:comment "Assigns participants, place, agent, victim or motive to an event."@en,
+        "Assegna partecipanti o luogo a un evento."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( rtfo:FictionalEvent rtfo:RealEvent ) ] ;
+            owl:onProperty rtfo:hasSubject ],
+        rtfo:TextualRelation ;
+    skos:definition "Assigns participants, place, agent, victim or motive to an event."@en,
+        "Assegna partecipanti o luogo a un evento."@it .
+
+rtfo:FictionalEntityCreation a owl:Class ;
+    rdfs:label "Fictional entity creation"@en,
+        "Creazione di entità finzionale"@it ;
+    rdfs:comment "Creation of a fictional character, place or event."@en,
+        "Creazione di un personaggio, luogo o evento finzionale."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E65_Creation ;
+    skos:definition "Creation of a fictional character, place or event."@en,
+        "Creazione di un personaggio, luogo o evento finzionale."@it .
+
+rtfo:HumanRelation a owl:Class ;
+    rdfs:label "Human relation attribution"@en,
+        "Attribuzione di relazione umana"@it ;
+    rdfs:comment "Attributes a relation (family, friendship, love, social) between two persons or characters."@en,
+        "Attribuisce una relazione (familiare, d'amicizia, sociale) tra due persone o personaggi."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( crm:E21_Person rtfo:FictionalCharacter ) ] ;
+            owl:onProperty rtfo:hasObject ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( crm:E21_Person rtfo:FictionalCharacter ) ] ;
+            owl:onProperty rtfo:hasSubject ],
+        rtfo:BiographicalRelation ;
+    skos:definition "Attributes a relation (family, friendship, love, social) between two persons or characters."@en,
+        "Attribuisce una relazione (familiare, d'amicizia, sociale) tra due persone o personaggi."@it .
+
+rtfo:IntertextualRelation a owl:Class ;
+    rdfs:label "Intertextual attribution"@en,
+        "Attribuzione intertestuale"@it ;
+    rdfs:comment "Links a work or a passage to another work."@en,
+        "Collega un'opera o un passo a un'altra opera."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:InterpretativeRelation ;
+    skos:definition "Links a work or a passage to another work."@en,
+        "Collega un'opera o un passo a un'altra opera."@it .
+
+rtfo:NarrativeModificationType a owl:Class ;
+    rdfs:label "Narrative modification type"@en,
+        "Tipo di modifica narrativa"@it ;
+    rdfs:comment "Narrative property that is modified (order, participants, place)."@en,
+        "Proprietà narrativa modificata (ordine, partecipanti, luogo)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E55_Type ;
+    skos:definition "Narrative property that is modified (order, participants, place)."@en,
+        "Proprietà narrativa modificata (ordine, partecipanti, luogo)."@it .
+
+rtfo:PageZone a owl:Class ;
+    rdfs:label "Page zone"@en,
+        "Zona di pagina"@it ;
+    rdfs:comment "Area of a page (or of another zone) with writing, a drawing or a mark, as delimited in the diplomatic transcription. It is part of the page (rtfo:isPhysicalPartOf), carries the textual units written in it (crm:P128_carries) and records the diplomatic text in crm:P3_has_note ([[deleted]], ⟨added⟩, […] gap)."@en,
+        "Area di una carta (o di un'altra zona) con scrittura, disegno o segno, delimitata nella trascrizione diplomatica. È parte della carta (rtfo:isPhysicalPartOf), porta le unità testuali scritte in essa (crm:P128_carries) e registra il testo diplomatico in crm:P3_has_note ([[cassato]], ⟨aggiunto⟩, […] lacuna)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty rtfo:isPhysicalPartOf ;
+            owl:someValuesFrom [ a owl:Class ;
+                    owl:unionOf ( rtfo:Page rtfo:PageZone ) ] ],
+        crm:E25_Human-Made_Feature ;
+    skos:definition "Area di una carta (o di un'altra zona) con scrittura, disegno o segno, delimitata nella trascrizione diplomatica. È parte della carta (rtfo:isPhysicalPartOf), porta le unità testuali scritte in essa (crm:P128_carries) e registra il testo diplomatico in crm:P3_has_note ([[cassato]], ⟨aggiunto⟩, […] lacuna)."@it ;
+    skos:scopeNote "Il testo della zona è quello fisico della carta, con cassature e aggiunte; il testo delle unità (rtfo:hasTextContent) è la lezione scelta dallo studioso."@it .
+
+rtfo:PublishingHouse a owl:Class ;
+    rdfs:label "Publishing house"@en,
+        "Casa editrice"@it ;
+    rdfs:comment "Organisation that publishes editions."@en,
+        "Organizzazione che pubblica edizioni."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:Organization ;
+    skos:definition "Organisation that publishes editions."@en,
+        "Organizzazione che pubblica edizioni."@it .
+
+rtfo:SimilarityRelation a owl:Class ;
+    rdfs:label "Similarity attribution"@en,
+        "Attribuzione di somiglianza"@it ;
+    rdfs:comment "States that a fictional entity is modelled on a real entity."@en,
+        "Afferma che un'entità finzionale ha per modello un'entità reale."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( crm:E21_Person crm:E53_Place crm:E5_Event ) ] ;
+            owl:onProperty rtfo:hasObject ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom rtfo:FictionalEntity ;
+            owl:onProperty rtfo:hasSubject ],
+        rtfo:InterpretativeRelation ;
+    skos:definition "States that a fictional entity is modelled on a real entity."@en,
+        "Afferma che un'entità finzionale ha per modello un'entità reale."@it .
+
+rtfo:StateRelation a owl:Class ;
+    rdfs:label "State attribution"@en,
+        "Attribuzione di stato"@it ;
+    rdfs:comment "Attributes a state (occupation, residence, age) to a person or a character."@en,
+        "Attribuisce uno stato (mestiere, residenza, età) a una persona o a un personaggio."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom rtfo:State ;
+            owl:onProperty rtfo:hasObject ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( crm:E21_Person rtfo:FictionalCharacter ) ] ;
+            owl:onProperty rtfo:hasSubject ],
+        rtfo:BiographicalRelation ;
+    owl:disjointWith rtfo:TraitRelation ;
+    skos:definition "Attributes a state (occupation, residence, age) to a person or a character."@en,
+        "Attribuisce uno stato (mestiere, residenza, età) a una persona o a un personaggio."@it .
+
+rtfo:Symbol a owl:Class ;
+    rdfs:label "Symbol"@en,
+        "Simbolo"@it ;
+    rdfs:comment "Symbol."@en,
+        "Simbolo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E55_Type ;
+    skos:definition "Symbol."@en,
+        "Simbolo."@it .
+
+rtfo:SymbolicRelation a owl:Class ;
+    rdfs:label "Symbolic attribution"@en,
+        "Attribuzione simbolica"@it ;
+    rdfs:comment "Links an entity to a symbolic meaning."@en,
+        "Collega un'entità a un significato simbolico."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom rtfo:Symbol ;
+            owl:onProperty rtfo:hasObject ],
+        rtfo:InterpretativeRelation ;
+    skos:definition "Links an entity to a symbolic meaning."@en,
+        "Collega un'entità a un significato simbolico."@it .
+
+rtfo:TextModificationEvent a owl:Class ;
+    rdfs:label "Inter-stage modification"@en,
+        "Modifica tra stadi"@it ;
+    rdfs:comment "Fictional transformation between two stages of the text: an attribution of one stage replaces another."@en,
+        "Trasformazione finzionale tra due stadi del testo: un'attribuzione di uno stadio ne sostituisce un'altra."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:FictionalTransformation ;
+    skos:definition "Fictional transformation between two stages of the text: an attribution of one stage replaces another."@en,
+        "Trasformazione finzionale tra due stadi del testo: un'attribuzione di uno stadio ne sostituisce un'altra."@it .
+
+rtfo:TextualOperation a owl:Class ;
+    rdfs:label "Textual operation"@en,
+        "Operazione testuale"@it ;
+    rdfs:comment "Genetic operation that produces an expression (R17) from another (P16): reuse, expansion, condensation…"@en,
+        "Operazione genetica che produce un'espressione (R17) a partire da un'altra (P16): ripresa, espansione, condensazione..."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf lrmoo:F28_Expression_Creation,
+        rtfo:GeneticOperation ;
+    skos:definition "Genetic operation that produces an expression (R17) from another (P16): reuse, expansion, condensation…"@en,
+        "Operazione genetica che produce un'espressione (R17) a partire da un'altra (P16): ripresa, espansione, condensazione..."@it .
+
+rtfo:ThematicRelation a owl:Class ;
+    rdfs:label "Thematic attribution"@en,
+        "Attribuzione tematica"@it ;
+    rdfs:comment "Links a passage or an entity to a theme."@en,
+        "Collega un passo o un'entità a un tema."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom rtfo:Theme ;
+            owl:onProperty rtfo:hasObject ],
+        rtfo:InterpretativeRelation ;
+    skos:definition "Links a passage or an entity to a theme."@en,
+        "Collega un passo o un'entità a un tema."@it .
+
+rtfo:Theme a owl:Class ;
+    rdfs:label "Theme"@en,
+        "Tema"@it ;
+    rdfs:comment "Theme."@en,
+        "Tema."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E55_Type ;
+    skos:definition "Theme."@en,
+        "Tema."@it .
+
+rtfo:assignsRelationPropertyOfType a owl:ObjectProperty ;
+    rdfs:label "assigns property of type"@en,
+        "assegna proprietà di tipo"@it ;
+    rdfs:comment "Type of the property assigned by the attribution."@en,
+        "Tipo della proprietà assegnata."@it ;
+    rdfs:domain crm:E13_Attribute_Assignment ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E55_Type ;
+    rdfs:subPropertyOf crm:P177_assigned_property_of_type ;
+    skos:definition "Type of the property assigned by the attribution."@en,
+        "Tipo della proprietà assegnata."@it .
+
+rtfo:evolvesTo a owl:AsymmetricProperty,
+        owl:ObjectProperty ;
+    rdfs:label "evolves into"@en,
+        "evolve in"@it ;
+    rdfs:comment "Shortcut: the target expression derives from this one. Generated only from the DerivationAssignments signed by Giuseppe Arena. Not transitive: chains are queried with evolvesTo+ in SPARQL."@en,
+        "Scorciatoia: l'espressione d'arrivo deriva da questa. Generata solo dalle DerivationAssignment firmate da Giuseppe Arena. Non transitiva: le catene si interrogano con evolvesTo+ in SPARQL."@it ;
+    rdfs:domain lrmoo:F2_Expression ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range lrmoo:F2_Expression ;
+    rdfs:subPropertyOf lrmoo:R76i_has_derivative ;
+    skos:definition "Shortcut: the target expression derives from this one. Generated only from the DerivationAssignments signed by Giuseppe Arena. Not transitive: chains are queried with evolvesTo+ in SPARQL."@en,
+        "Scorciatoia: l'espressione d'arrivo deriva da questa. Generata solo dalle DerivationAssignment firmate da Giuseppe Arena. Non transitiva: le catene si interrogano con evolvesTo+ in SPARQL."@it .
+
+rtfo:hasAuthor a owl:ObjectProperty ;
+    rdfs:label "has author"@en,
+        "ha autore"@it ;
+    rdfs:comment "Shortcut for the author of a work or an edition."@en,
+        "Scorciatoia per l'autore di un'opera o edizione."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E21_Person ;
+    skos:definition "Shortcut for the author of a work or an edition."@en,
+        "Scorciatoia per l'autore di un'opera o edizione."@it .
+
+rtfo:hasGeneticRole a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has genetic role"@en,
+        "ha ruolo genetico"@it ;
+    rdfs:comment "Genetic role attributed (rtfo genetic-role vocabulary)."@en,
+        "Ruolo genetico attribuito (vocabolario rtfo-role)."@it ;
+    rdfs:domain rtfo:GeneticRoleAssignment ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E55_Type ;
+    rdfs:subPropertyOf crm:P2_has_type ;
+    skos:definition "Genetic role attributed (rtfo genetic-role vocabulary)."@en,
+        "Ruolo genetico attribuito (vocabolario rtfo-role)."@it .
+
+rtfo:hasOperationType a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has operation type"@en,
+        "ha tipo di operazione"@it ;
+    rdfs:comment "Type of genetic operation (rtfo operation vocabulary)."@en,
+        "Tipo di operazione genetica (vocabolario rtfo-op)."@it ;
+    rdfs:domain rtfo:GeneticOperation ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E55_Type ;
+    rdfs:subPropertyOf crm:P2_has_type ;
+    skos:definition "Type of genetic operation (rtfo operation vocabulary)."@en,
+        "Tipo di operazione genetica (vocabolario rtfo-op)."@it .
+
+rtfo:hasPublicationPlace a owl:ObjectProperty ;
+    rdfs:label "has publication place"@en,
+        "ha luogo di pubblicazione"@it ;
+    rdfs:comment "Place of publication."@en,
+        "Luogo di pubblicazione."@it ;
+    rdfs:domain rtfo:Edition ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E53_Place ;
+    skos:definition "Place of publication."@en,
+        "Luogo di pubblicazione."@it .
+
+rtfo:hasPublisher a owl:ObjectProperty ;
+    rdfs:label "has publisher"@en,
+        "ha editore"@it ;
+    rdfs:comment "Publishing house."@en,
+        "Casa editrice."@it ;
+    rdfs:domain rtfo:Edition ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:PublishingHouse ;
+    skos:definition "Publishing house."@en,
+        "Casa editrice."@it .
+
+rtfo:hasSource a owl:ObjectProperty ;
+    rdfs:label "has source"@en,
+        "ha fonte"@it ;
+    rdfs:comment "Document on which the activity or the attribution is based."@en,
+        "Documento su cui l'attività o l'attribuzione si fonda."@it ;
+    rdfs:domain crm:E7_Activity ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subPropertyOf crm:P17_was_motivated_by,
+        prov:used ;
+    skos:definition "Document on which the activity or the attribution is based."@en,
+        "Documento su cui l'attività o l'attribuzione si fonda."@it .
+
+rtfo:includesTransformation a owl:ObjectProperty ;
+    rdfs:label "includes transformation"@en,
+        "include la trasformazione"@it ;
+    rdfs:comment "Transformation performed in creating a fictional entity."@en,
+        "Trasformazione compiuta nel creare un'entità finzionale."@it ;
+    rdfs:domain rtfo:FictionalEntityCreation ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:FictionalTransformation ;
+    skos:definition "Transformation performed in creating a fictional entity."@en,
+        "Trasformazione compiuta nel creare un'entità finzionale."@it .
+
+rtfo:isAnnotatedIn a owl:ObjectProperty ;
+    rdfs:label "is written on"@en,
+        "è annotato in"@it ;
+    rdfs:comment "Leaf on which the material is written."@en,
+        "Carta su cui il materiale è scritto."@it ;
+    rdfs:domain crm:E90_Symbolic_Object ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:Page ;
+    rdfs:subPropertyOf crm:P128i_is_carried_by ;
+    skos:definition "Leaf on which the material is written."@en,
+        "Carta su cui il materiale è scritto."@it .
+
+rtfo:isAvantTextOf a owl:ObjectProperty ;
+    rdfs:label "is avant-text of"@en,
+        "è avantesto di"@it ;
+    rdfs:comment "Shortcut generated from the GeneticRoleAssignments signed by Giuseppe Arena."@en,
+        "Scorciatoia generata dalle GeneticRoleAssignment firmate da Giuseppe Arena."@it ;
+    rdfs:domain lrmoo:F2_Expression ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range lrmoo:F1_Work ;
+    skos:definition "Shortcut generated from the GeneticRoleAssignments signed by Giuseppe Arena."@en,
+        "Scorciatoia generata dalle GeneticRoleAssignment firmate da Giuseppe Arena."@it .
+
+rtfo:isFictionalAnalogOf a owl:AsymmetricProperty,
+        owl:ObjectProperty ;
+    rdfs:label "is fictional analog of"@en,
+        "è l'analogo finzionale di"@it ;
+    rdfs:comment "Shortcut: the fictional entity is modelled on the real entity."@en,
+        "Scorciatoia: l'entità finzionale ha per modello l'entità reale."@it ;
+    rdfs:domain rtfo:FictionalEntity ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subPropertyOf rtfo:isInspiredBy ;
+    skos:definition "Shortcut: the fictional entity is modelled on the real entity."@en,
+        "Scorciatoia: l'entità finzionale ha per modello l'entità reale."@it .
+
+rtfo:isGeneticPartOf a owl:ObjectProperty ;
+    rdfs:label "is genetic part of"@en,
+        "è parte genetica di"@it ;
+    rdfs:comment "The genetic work contributes to the formation of the work."@en,
+        "L'opera genetica concorre alla formazione dell'opera."@it ;
+    rdfs:domain rtfo:GeneticWork ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range lrmoo:F1_Work ;
+    skos:definition "The genetic work contributes to the formation of the work."@en,
+        "L'opera genetica concorre alla formazione dell'opera."@it .
+
+rtfo:isGeneticWorkOf a owl:ObjectProperty ;
+    rdfs:label "is realised in genetic expression"@en,
+        "è realizzata nell'espressione genetica"@it ;
+    rdfs:comment "Genetic work realised in a genetic expression."@en,
+        "Opera genetica realizzata in un'espressione genetica."@it ;
+    rdfs:domain rtfo:GeneticWork ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range rtfo:GeneticExpression ;
+    rdfs:subPropertyOf lrmoo:R3_is_realised_in ;
+    skos:definition "Genetic work realised in a genetic expression."@en,
+        "Opera genetica realizzata in un'espressione genetica."@it .
+
+rtfo:isInfluencedBy a owl:ObjectProperty ;
+    rdfs:label "is influenced by"@en,
+        "è influenzato da"@it ;
+    rdfs:comment "Shortcut for R17i_was_created_by / P15_was_influenced_by: the writing of the expression was influenced by the document."@en,
+        "Scorciatoia per R17i_was_created_by / P15_was_influenced_by: la stesura dell'espressione è stata influenzata dal documento."@it ;
+    rdfs:domain lrmoo:F2_Expression ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range lrmoo:F2_Expression ;
+    skos:definition "Shortcut for R17i_was_created_by / P15_was_influenced_by: the writing of the expression was influenced by the document."@en,
+        "Scorciatoia per R17i_was_created_by / P15_was_influenced_by: la stesura dell'espressione è stata influenzata dal documento."@it .
+
+rtfo:isPassageOf a owl:ObjectProperty ;
+    rdfs:label "is passage of"@en,
+        "è un passo di"@it ;
+    rdfs:comment "Passage identified by the scholar inside a structural unit (sentence or group of sentences of a chapter, item of a plan). It is not a division of the work: passages may overlap and do not cover the whole. Hence it does not use lrmoo:R5, reserved for structural parts."@en,
+        "Passo individuato dallo studioso dentro un'unità strutturale (frase o gruppo di frasi di un capitolo, voce di una scaletta). Non è una divisione dell'opera: i passi possono sovrapporsi e non coprono l'intero. Per questo non usa lrmoo:R5, riservata alle parti strutturali."@it ;
+    rdfs:domain lrmoo:F2_Expression ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range lrmoo:F2_Expression ;
+    rdfs:subPropertyOf crm:P148i_is_component_of ;
+    skos:definition "Passage identified by the scholar inside a structural unit (sentence or group of sentences of a chapter, item of a plan). It is not a division of the work: passages may overlap and do not cover the whole. Hence it does not use lrmoo:R5, reserved for structural parts."@en,
+        "Passo individuato dallo studioso dentro un'unità strutturale (frase o gruppo di frasi di un capitolo, voce di una scaletta). Non è una divisione dell'opera: i passi possono sovrapporsi e non coprono l'intero. Per questo non usa lrmoo:R5, riservata alle parti strutturali."@it .
+
+rtfo:isStatedBy a owl:ObjectProperty ;
+    rdfs:label "is stated by"@en,
+        "è dichiarato da"@it ;
+    rdfs:comment "Person who produces a contextual document (shortcut for its creation)."@en,
+        "Persona che produce un documento di contesto (scorciatoia per la creazione)."@it ;
+    rdfs:domain rtfo:ContextualMaterial ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E39_Actor ;
+    skos:definition "Person who produces a contextual document (shortcut for its creation)."@en,
+        "Persona che produce un documento di contesto (scorciatoia per la creazione)."@it .
+
+rtfo:isStatedIn a owl:ObjectProperty ;
+    rdfs:label "is published in"@en,
+        "è pubblicato in"@it ;
+    rdfs:comment "Manifestation or item in which the document is published or kept."@en,
+        "Manifestazione o item in cui il documento è pubblicato o conservato."@it ;
+    rdfs:domain rtfo:ContextualMaterial ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    skos:definition "Manifestation or item in which the document is published or kept."@en,
+        "Manifestazione o item in cui il documento è pubblicato o conservato."@it .
+
+rtfo:modifiesAttribution a owl:ObjectProperty ;
+    rdfs:label "introduces attribution"@en,
+        "introduce l'attribuzione"@it ;
+    rdfs:comment "New attribution produced by the transformation."@en,
+        "Attribuzione nuova prodotta dalla trasformazione."@it ;
+    rdfs:domain rtfo:FictionalTransformation ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E13_Attribute_Assignment ;
+    skos:definition "New attribution produced by the transformation."@en,
+        "Attribuzione nuova prodotta dalla trasformazione."@it .
+
+rtfo:overridesAttribution a owl:ObjectProperty ;
+    rdfs:label "overrides attribution"@en,
+        "sostituisce l'attribuzione"@it ;
+    rdfs:comment "Previous attribution replaced by the transformation."@en,
+        "Attribuzione precedente che la trasformazione sostituisce."@it ;
+    rdfs:domain rtfo:FictionalTransformation ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E13_Attribute_Assignment ;
+    skos:definition "Previous attribution replaced by the transformation."@en,
+        "Attribuzione precedente che la trasformazione sostituisce."@it .
+
+rtfo:refersTo a owl:ObjectProperty ;
+    rdfs:label "refers to"@en,
+        "si riferisce a"@it ;
+    rdfs:comment "Entity a text is about."@en,
+        "Entità di cui un testo parla."@it ;
+    rdfs:domain crm:E89_Propositional_Object ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subPropertyOf crm:P67_refers_to ;
+    skos:definition "Entity a text is about."@en,
+        "Entità di cui un testo parla."@it .
+
+crit:contemporaryDocument a hico:InterpretationCriterion,
+        skos:Concept ;
+    skos:definition "The attribution rests on a document from the time of writing (1949–1950) that documents it without stating it verbatim."@en,
+        "L'attribuzione si fonda su un documento del tempo della stesura (1949–1950) che non la dichiara alla lettera ma la documenta."@it ;
+    skos:inScheme crit: ;
+    skos:prefLabel "contemporary document"@en,
+        "documento coevo"@it ;
+    skos:topConceptOf crit: .
+
+crit:criticalInterpretation a hico:InterpretationCriterion,
+        skos:Concept ;
+    skos:definition "The attribution is the scholar's inference or conjecture from comparing the sources."@en,
+        "L'attribuzione è un'inferenza o una congettura dello studioso dal confronto delle fonti."@it ;
+    skos:inScheme crit: ;
+    skos:prefLabel "critical interpretation"@en,
+        "interpretazione critica"@it ;
+    skos:topConceptOf crit: .
+
+crit:laterTestimony a hico:InterpretationCriterion,
+        skos:Concept ;
+    skos:definition "The attribution rests on a testimony given after 1950 (memoirs, interviews, biographies)."@en,
+        "L'attribuzione si fonda su una testimonianza resa dopo il 1950 (ricordi, interviste, biografie)."@it ;
+    skos:inScheme crit: ;
+    skos:prefLabel "later testimony"@en,
+        "testimonianza posteriore"@it ;
+    skos:topConceptOf crit: .
+
+crit:statedInSource a hico:InterpretationCriterion,
+        skos:Concept ;
+    skos:definition "The source explicitly says what the attribution states (the text of the novel, a note, a letter)."@en,
+        "La fonte dice esplicitamente ciò che l'attribuzione afferma (il testo del romanzo, un appunto, una lettera)."@it ;
+    skos:inScheme crit: ;
+    skos:prefLabel "stated in the source"@en,
+        "dichiarato nella fonte"@it ;
+    skos:topConceptOf crit: .
+
+role:endogenetic a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch geno:EndogenesisWitness ;
+    skos:definition "Authorial material directly linked to the writing of the work (notes, chapter plans, drafts)."@en,
+        "Materiale d'autore direttamente legato alla scrittura dell'opera (appunti, scalette, stesure)."@it ;
+    skos:inScheme role: ;
+    skos:prefLabel "endogenetic"@en,
+        "endogenetico"@it ;
+    skos:topConceptOf role: .
+
+role:epigenetic a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Material later than the publication that concerns the work, including later testimonies on its genesis."@en,
+        "Materiale successivo alla pubblicazione che riguarda l'opera, incluse le testimonianze a posteriori sulla genesi."@it ;
+    skos:inScheme role: ;
+    skos:prefLabel "epigenetic"@en,
+        "epigenetico"@it ;
+    skos:topConceptOf role: .
+
+op:dislocation a crm:E55_Type,
+        skos:Concept ;
+    skos:broader op:alteration ;
+    skos:definition "The place of an event changes (spatial transposition)."@en,
+        "Cambia il luogo di un evento (trasposizione spaziale)."@it ;
+    skos:inScheme op:narratological ;
+    skos:prefLabel "dislocation"@en,
+        "dislocazione"@it ;
+    skos:topConceptOf op:narratological .
+
+op:invention a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "The attribution has no earlier attribution and no documented real model."@en,
+        "L'attribuzione non ha un'attribuzione precedente né un modello reale documentato."@it ;
+    skos:inScheme op:fictional ;
+    skos:prefLabel "invention"@en,
+        "invenzione"@it ;
+    skos:topConceptOf op:fictional .
+
+op:pragmaticTransposition a crm:E55_Type,
+        skos:Concept ;
+    skos:broader op:transfer ;
+    skos:definition "The course of an action changes, for example its agent (Genette, pragmatic transposition)."@en,
+        "Cambia lo svolgimento di un'azione, per esempio chi la compie (Genette, trasposizione pragmatica)."@it ;
+    skos:inScheme op:narratological ;
+    skos:prefLabel "pragmatic transposition"@en,
+        "trasposizione pragmatica"@it ;
+    skos:topConceptOf op:narratological .
+
+op:retention a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "The later stage keeps the same attribution: same subject and same object. Chapters of A and of the print with the same number count as the same chapter."@en,
+        "Lo stadio successivo conserva la stessa attribuzione: stesso soggetto e stesso oggetto. I capitoli di A e della stampa con lo stesso numero valgono come lo stesso capitolo."@it ;
+    skos:example "Nuto plays the clarinet in the notes and in the novel."@en,
+        "Nuto suona il clarino negli appunti e nel romanzo."@it ;
+    skos:inScheme op:fictional ;
+    skos:prefLabel "retention"@en,
+        "mantenimento"@it ;
+    skos:topConceptOf op:fictional .
+
+op:reversion a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "A value abandoned in an intermediate stage reappears: A → B → A."@en,
+        "Riappare un valore abbandonato in uno stadio intermedio: A → B → A."@it ;
+    skos:example "Nuto the waiter who goes back to being a vat-maker."@en,
+        "Nuto cameriere che torna costruttore di bigonce."@it ;
+    skos:inScheme op:fictional ;
+    skos:prefLabel "reversion"@en,
+        "ritorno"@it ;
+    skos:topConceptOf op:fictional .
+
+op:transmotivation a crm:E55_Type,
+        skos:Concept ;
+    skos:broader op:alteration ;
+    skos:definition "The motive of an action changes while the action stays (Genette, transmotivation)."@en,
+        "Cambia il motivo di un'azione, mentre l'azione resta (Genette, transmotivazione)."@it ;
+    skos:inScheme op:narratological ;
+    skos:prefLabel "transmotivation"@en,
+        "transmotivazione"@it ;
+    skos:topConceptOf op:narratological .
+
+rico:CorporateBody a owl:Class .
+
+rico:RecordSet a owl:Class .
+
+lrmoo:F5_Item a owl:Class .
+
+crm:P2_has_type a owl:ObjectProperty .
+
+cao:ReadingCause a owl:Class ;
+    rdfs:label "reading cause"@en,
+        "causa della lezione"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subClassOf crm:E55_Type .
+
+cao:VariationUnit a owl:Class ;
+    rdfs:label "variation unit"@en,
+        "unità di variazione"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subClassOf crm:E89_Propositional_Object .
+
+rtfo:Edition a owl:Class ;
+    rdfs:label "Printed edition"@en,
+        "Edizione a stampa"@it ;
+    rdfs:comment "Published manifestation of one or more expressions."@en,
+        "Manifestazione pubblicata di una o più espressioni."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf lrmoo:F3_Manifestation ;
+    skos:definition "Published manifestation of one or more expressions."@en,
+        "Manifestazione pubblicata di una o più espressioni."@it .
+
+rtfo:GeneticExpression a owl:Class ;
+    rdfs:label "Genetic expression"@en,
+        "Espressione genetica"@it ;
+    rdfs:comment "Intermediate, provisional expression produced during the genesis (note, sketch, chapter plan). Subclass of F2, since LRMoo admits incomplete expressions; being avant-text is not a class but an attribution (rtfo:GeneticRoleAssignment)."@en,
+        "Espressione intermedia e provvisoria prodotta durante la genesi (appunto, abbozzo, scaletta). Sottoclasse di F2: LRMoo ammette espressioni incomplete; lo statuto di avantesto non è una classe ma un'attribuzione (rtfo:GeneticRoleAssignment)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf lrmoo:F2_Expression ;
+    skos:definition "Intermediate, provisional expression produced during the genesis (note, sketch, chapter plan). Subclass of F2, since LRMoo admits incomplete expressions; being avant-text is not a class but an attribution (rtfo:GeneticRoleAssignment)."@en,
+        "Espressione intermedia e provvisoria prodotta durante la genesi (appunto, abbozzo, scaletta). Sottoclasse di F2: LRMoo ammette espressioni incomplete; lo statuto di avantesto non è una classe ma un'attribuzione (rtfo:GeneticRoleAssignment)."@it .
+
+rtfo:GeneticRoleAssignment a owl:Class ;
+    rdfs:label "Genetic role assignment"@en,
+        "Attribuzione di ruolo genetico"@it ;
+    rdfs:comment "States that a document belongs to the avant-text of a work, with a role (endogenetic, exogenetic, biographical, historical, epigenetic). It makes the avant-text a signed critical reconstruction."@en,
+        "Afferma che un documento fa parte dell'avantesto di un'opera, con un ruolo (endogenetico, esogenetico, biografico). Rende l'avantesto una ricostruzione critica firmata."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty hico:hasInterpretationCriterion ;
+            owl:someValuesFrom hico:InterpretationCriterion ],
+        [ a owl:Restriction ;
+            owl:onProperty rtfo:hasGeneticRole ;
+            owl:someValuesFrom crm:E55_Type ],
+        [ a owl:Restriction ;
+            owl:onProperty crm:P14_carried_out_by ;
+            owl:someValuesFrom crm:E39_Actor ],
+        [ a owl:Restriction ;
+            owl:onProperty rtfo:hasSubject ;
+            owl:someValuesFrom owl:Thing ],
+        [ a owl:Restriction ;
+            owl:onProperty rtfo:hasObject ;
+            owl:someValuesFrom owl:Thing ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom lrmoo:F1_Work ;
+            owl:onProperty rtfo:hasObject ],
+        crm:E13_Attribute_Assignment,
+        prov:Activity ;
+    skos:definition "States that a document belongs to the avant-text of a work, with a role (endogenetic, exogenetic, biographical, historical, epigenetic). It makes the avant-text a signed critical reconstruction."@en,
+        "Afferma che un documento fa parte dell'avantesto di un'opera, con un ruolo (endogenetico, esogenetico, biografico). Rende l'avantesto una ricostruzione critica firmata."@it .
+
+rtfo:GeneticWork a owl:Class ;
+    rdfs:label "Genetic work"@en,
+        "Opera genetica"@it ;
+    rdfs:comment "Writing project in progress: the set of fragments that the scholar relates to a work, finished or not."@en,
+        "Progetto di scrittura in formazione: insieme dei frammenti che il critico riconduce a un'opera, compiuta o no."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf lrmoo:F1_Work ;
+    skos:definition "Writing project in progress: the set of fragments that the scholar relates to a work, finished or not."@en,
+        "Progetto di scrittura in formazione: insieme dei frammenti che il critico riconduce a un'opera, compiuta o no."@it .
+
+rtfo:Organization a owl:Class ;
+    rdfs:label "Organization"@en,
+        "Organizzazione"@it ;
+    rdfs:comment "Collective body."@en,
+        "Ente collettivo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf lrmoo:F11_Corporate_Body ;
+    skos:definition "Collective body."@en,
+        "Ente collettivo."@it .
+
+rtfo:PhysicalSupport a owl:Class ;
+    rdfs:label "Physical support"@en,
+        "Supporto fisico"@it ;
+    rdfs:comment "Material object that carries authorial text (manuscript, typescript, leaf). Unique copy: LRMoo item and RiC-O instantiation."@en,
+        "Oggetto materiale che porta testo d'autore (manoscritto, dattiloscritto, carta). Esemplare unico: item LRMoo e istanziazione RiC-O."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf lrmoo:F5_Item,
+        rico:Instantiation ;
+    skos:definition "Material object that carries authorial text (manuscript, typescript, leaf). Unique copy: LRMoo item and RiC-O instantiation."@en,
+        "Oggetto materiale che porta testo d'autore (manoscritto, dattiloscritto, carta). Esemplare unico: item LRMoo e istanziazione RiC-O."@it .
+
+rtfo:ProcessualFragment a owl:Class ;
+    rdfs:label "Processual fragment"@en,
+        "Frammento processuale"@it ;
+    rdfs:comment "Working note that can be reworked."@en,
+        "Appunto di lavoro rielaborabile."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:AuthorialPreparatoryMaterial ;
+    skos:definition "Working note that can be reworked."@en,
+        "Appunto di lavoro rielaborabile."@it .
+
+rtfo:RelationType a owl:Class ;
+    rdfs:label "Relation type"@en,
+        "Tipo di relazione"@it ;
+    rdfs:comment "Type of relation between entities."@en,
+        "Tipo di relazione tra entità."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E55_Type ;
+    skos:definition "Type of relation between entities."@en,
+        "Tipo di relazione tra entità."@it .
+
+rtfo:State a owl:Class ;
+    rdfs:label "State"@en,
+        "Stato"@it ;
+    rdfs:comment "State value (e.g. carpenter, waiter)."@en,
+        "Valore di stato (es. falegname, cameriere)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E55_Type ;
+    owl:disjointWith rtfo:Trait ;
+    skos:definition "State value (e.g. carpenter, waiter)."@en,
+        "Valore di stato (es. falegname, cameriere)."@it .
+
+rtfo:TraitRelation a owl:Class ;
+    rdfs:label "Trait attribution"@en,
+        "Attribuzione di tratto"@it ;
+    rdfs:comment "Attributes a stable physical or character trait."@en,
+        "Attribuisce un tratto fisico o caratteriale stabile."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom rtfo:Trait ;
+            owl:onProperty rtfo:hasObject ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( crm:E21_Person rtfo:FictionalCharacter ) ] ;
+            owl:onProperty rtfo:hasSubject ],
+        rtfo:BiographicalRelation ;
+    skos:definition "Attributes a stable physical or character trait."@en,
+        "Attribuisce un tratto fisico o caratteriale stabile."@it .
+
+rtfo:carriedOutBy a owl:ObjectProperty ;
+    rdfs:label "carried out by"@en,
+        "eseguito da"@it ;
+    rdfs:comment "Real agent (author, witness, scholar, software) who carries out the activity or signs the attribution."@en,
+        "Agente reale (autore, testimone, studioso, software) che compie l'attività o firma l'attribuzione."@it ;
+    rdfs:domain crm:E7_Activity ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E39_Actor ;
+    rdfs:subPropertyOf crm:P14_carried_out_by,
+        prov:wasAssociatedWith ;
+    skos:definition "Real agent (author, witness, scholar, software) who carries out the activity or signs the attribution."@en,
+        "Agente reale (autore, testimone, studioso, software) che compie l'attività o firma l'attribuzione."@it .
+
+rtfo:isInspiredBy a owl:ObjectProperty ;
+    rdfs:label "is inspired by"@en,
+        "è ispirato a"@it ;
+    rdfs:comment "Generic relation of inspiration."@en,
+        "Relazione generica d'ispirazione."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    skos:definition "Generic relation of inspiration."@en,
+        "Relazione generica d'ispirazione."@it .
+
+rtfo:isPhysicalPartOf a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "is physical part of"@en,
+        "è parte fisica di"@it ;
+    rdfs:comment "Leaf that is part of a manuscript or typescript."@en,
+        "Carta parte di un manoscritto o dattiloscritto."@it ;
+    rdfs:domain crm:E18_Physical_Thing ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E18_Physical_Thing ;
+    rdfs:subPropertyOf crm:P46i_forms_part_of ;
+    skos:definition "Leaf that is part of a manuscript or typescript."@en,
+        "Carta parte di un manoscritto o dattiloscritto."@it .
+
+rtfo:isTextualPartOf a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "is textual part of"@en,
+        "è parte testuale di"@it ;
+    rdfs:comment "Structural part intended by the author: chapter of a version. For a passage cut out by the scholar use rtfo:isPassageOf."@en,
+        "Parte strutturale voluta dall'autore: capitolo di una redazione. Per un passo ritagliato dallo studioso si usa rtfo:isPassageOf."@it ;
+    rdfs:domain lrmoo:F2_Expression ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range lrmoo:F2_Expression ;
+    rdfs:subPropertyOf lrmoo:R5i_is_component_of ;
+    skos:definition "Structural part intended by the author: chapter of a version. For a passage cut out by the scholar use rtfo:isPassageOf."@en,
+        "Parte strutturale voluta dall'autore: capitolo di una redazione. Per un passo ritagliato dallo studioso si usa rtfo:isPassageOf."@it .
+
+op:transfer a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "The same value, or the same role in a scene (a character as participant in an event), passes from one subject to another."@en,
+        "Lo stesso valore, o lo stesso ruolo in una scena (il personaggio come partecipante di un evento), passa da un soggetto a un altro."@it ;
+    skos:example "Angiolina's body in the note becomes Santa's in the novel."@en,
+        "Il corpo di Angiolina nell'appunto diventa quello di Santa nel romanzo."@it ;
+    skos:inScheme op:fictional ;
+    skos:prefLabel "transfer"@en,
+        "trasferimento"@it ;
+    skos:topConceptOf op:fictional .
+
+lrmoo:F3_Manifestation a owl:Class .
+
+crm:E18_Physical_Thing a owl:Class .
+
+crm:E5_Event a owl:Class .
+
+crm:E73_Information_Object a owl:Class .
+
+crm:E7_Activity a owl:Class .
+
+rtfo:AuthorialPreparatoryMaterial a owl:Class ;
+    rdfs:label "Authorial preparatory material"@en,
+        "Materiale preparatorio d'autore"@it ;
+    rdfs:comment "Material written by the author to prepare the work: notes, plans, drafts, marks on the leaf. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial."@en,
+        "Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il suo ruolo nell'avantesto di un'opera (endogenetico, esogenetico, biografico…) è un'attribuzione (rtfo:GeneticRoleAssignment). Nella v1.0: AvantTextualMaterial."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:GeneticExpression ;
+    skos:closeMatch geno:Avant-textualWitness ;
+    skos:definition "Material written by the author to prepare the work: notes, plans, drafts, marks on the leaf. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial."@en,
+        "Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il suo ruolo nell'avantesto di un'opera (endogenetico, esogenetico, biografico…) è un'attribuzione (rtfo:GeneticRoleAssignment). Nella v1.0: AvantTextualMaterial."@it .
+
+rtfo:Chapter a owl:Class ;
+    rdfs:label "Chapter"@en,
+        "Capitolo"@it ;
+    rdfs:comment "Structural part of a complete expression (lrmoo:R5)."@en,
+        "Parte di un'espressione compiuta (R5)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty rtfo:isTextualPartOf ;
+            owl:someValuesFrom rtfo:CompleteExpression ],
+        lrmoo:F2_Expression ;
+    skos:definition "Structural part of a complete expression (lrmoo:R5)."@en,
+        "Parte di un'espressione compiuta (R5)."@it .
+
+rtfo:CriticalSource a owl:Class ;
+    rdfs:label "Critical source"@en,
+        "Fonte critica"@it ;
+    rdfs:comment "Scholarly work about an author or a text."@en,
+        "Opera di studio su un autore o un testo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf lrmoo:F1_Work ;
+    skos:definition "Scholarly work about an author or a text."@en,
+        "Opera di studio su un autore o un testo."@it .
+
+rtfo:GeneticOperation a owl:Class ;
+    rdfs:label "Genetic operation"@en,
+        "Operazione genetica"@it ;
+    rdfs:comment "Act of writing or invention that turns one material into another; its type comes from the rtfo operation vocabulary."@en,
+        "Atto di scrittura o di invenzione che trasforma un materiale in un altro; il tipo viene dal vocabolario rtfo-op."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty rtfo:carriedOutBy ;
+            owl:someValuesFrom crm:E39_Actor ],
+        [ a owl:Restriction ;
+            owl:onProperty rtfo:hasOperationType ;
+            owl:someValuesFrom crm:E55_Type ],
+        crm:E7_Activity,
+        prov:Activity ;
+    owl:disjointWith crm:E13_Attribute_Assignment ;
+    skos:definition "Act of writing or invention that turns one material into another; its type comes from the rtfo operation vocabulary."@en,
+        "Atto di scrittura o di invenzione che trasforma un materiale in un altro; il tipo viene dal vocabolario rtfo-op."@it .
+
+rtfo:RealEvent a owl:Class ;
+    rdfs:label "Real event"@en,
+        "Evento reale"@it ;
+    rdfs:comment "Event that happened."@en,
+        "Evento accaduto."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E5_Event ;
+    skos:definition "Event that happened."@en,
+        "Evento accaduto."@it .
+
+rtfo:RealPlace a owl:Class ;
+    rdfs:label "Real place"@en,
+        "Luogo reale"@it ;
+    rdfs:comment "Place that actually exists, distinct from the fictional place that may have it as a model."@en,
+        "Luogo realmente esistente, distinto dal luogo della finzione che può averlo come modello."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E53_Place ;
+    skos:definition "Place that actually exists, distinct from the fictional place that may have it as a model."@en,
+        "Luogo realmente esistente, distinto dal luogo della finzione che può averlo come modello."@it .
+
+rtfo:TextualRelation a owl:Class ;
+    rdfs:label "Textual attribution"@en,
+        "Attribuzione testuale"@it ;
+    rdfs:comment "Attribution concerning the position in the text."@en,
+        "Attribuzione che riguarda la collocazione nel testo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:InterpretativeRelation ;
+    skos:definition "Attribution concerning the position in the text."@en,
+        "Attribuzione che riguarda la collocazione nel testo."@it .
+
+rtfo:Trait a owl:Class ;
+    rdfs:label "Trait"@en,
+        "Tratto"@it ;
+    rdfs:comment "Trait value."@en,
+        "Valore di tratto."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E55_Type ;
+    skos:definition "Trait value."@en,
+        "Valore di tratto."@it .
+
+role:exogenetic a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch geno:ExogenesisWitness ;
+    skos:definition "External material that takes part in the genesis (sources, readings, context)."@en,
+        "Materiale esterno che interviene nella genesi (fonti, letture, contesto)."@it ;
+    skos:inScheme role: ;
+    skos:prefLabel "exogenetic"@en,
+        "esogenetico"@it ;
+    skos:topConceptOf role: .
+
+op:alteration a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Same bearer, different value: the subject stays, the object changes (a trait, a state, a kinship, the chapter in which an event is told)."@en,
+        "Stesso portatore, valore diverso: il soggetto resta, l'oggetto cambia (un tratto, uno stato, una parentela, il capitolo in cui un fatto è raccontato)."@it ;
+    skos:example "Nuto a waiter in the plan, a carpenter in the novel."@en,
+        "Nuto cameriere nella scaletta, falegname nel romanzo."@it ;
+    skos:inScheme op:fictional ;
+    skos:prefLabel "alteration"@en,
+        "alterazione"@it ;
+    skos:topConceptOf op:fictional .
+
+crm:E52_Time-Span a owl:Class .
+
+crm:E53_Place a owl:Class .
+
+crm:E89_Propositional_Object a owl:Class .
+
+rtfo:ApparatusEntry a owl:Class ;
+    rdfs:label "Apparatus entry"@en,
+        "Voce d'apparato"@it ;
+    rdfs:comment "Entry of the genetic apparatus (lemma, readings, witness, phases), derived from the critical edition (Grasso 2020)."@en,
+        "Voce dell'apparato genetico (lemma, lezioni, testimone, fasi), ricavata dall'edizione critica (Grasso 2020)."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E73_Information_Object,
+        cao:VariationUnit ;
+    skos:definition "Entry of the genetic apparatus (lemma, readings, witness, phases), derived from the critical edition (Grasso 2020)."@en,
+        "Voce dell'apparato genetico (lemma, lezioni, testimone, fasi), ricavata dall'edizione critica (Grasso 2020)."@it .
+
+rtfo:BiographicalRelation a owl:Class ;
+    rdfs:label "Biographical attribution"@en,
+        "Attribuzione biografica"@it ;
+    rdfs:comment "Attribution of a state, a trait or a human relation to a person or a character."@en,
+        "Attribuzione di uno stato, un tratto o una relazione umana a una persona o a un personaggio."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty crm:P14_carried_out_by ;
+            owl:someValuesFrom crm:E39_Actor ],
+        [ a owl:Restriction ;
+            owl:onProperty hico:hasInterpretationCriterion ;
+            owl:someValuesFrom hico:InterpretationCriterion ],
+        [ a owl:Restriction ;
+            owl:onProperty rtfo:hasSubject ;
+            owl:someValuesFrom owl:Thing ],
+        [ a owl:Restriction ;
+            owl:onProperty rtfo:hasObject ;
+            owl:someValuesFrom owl:Thing ],
+        crm:E13_Attribute_Assignment ;
+    owl:disjointWith rtfo:InterpretativeRelation ;
+    skos:definition "Attribution of a state, a trait or a human relation to a person or a character."@en,
+        "Attribuzione di uno stato, un tratto o una relazione umana a una persona o a un personaggio."@it .
+
+rtfo:FictionalPlace a owl:Class ;
+    rdfs:label "Fictional place"@en,
+        "Luogo finzionale"@it ;
+    rdfs:comment "Place of the storyworld."@en,
+        "Luogo del mondo narrativo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:FictionalEntity ;
+    skos:definition "Place of the storyworld."@en,
+        "Luogo del mondo narrativo."@it .
+
+op:textual a skos:ConceptScheme ;
+    dcterms:description "Operations on the text are the four reading types of the Critical Apparatus Ontology, used with their IRIs: addition, deletion, correction (substitution), transposition."@en,
+        "Le operazioni sul testo sono i quattro tipi di lezione della Critical Apparatus Ontology, usati con i loro IRI: aggiunta, cassatura, correzione (sostituzione), trasposizione (spostamento)."@it ;
+    skos:hasTopConcept cao:addition,
+        cao:correction,
+        cao:deletion,
+        cao:transposition ;
+    skos:prefLabel "Operations on the text"@en,
+        "Operazioni sul testo"@it .
+
+rdg: a skos:ConceptScheme ;
+    dcterms:isPartOf <https://w3id.org/rtfo/vocab> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    skos:prefLabel "Tipi e cause delle lezioni (RTFO)"@it .
+
+hico:hasInterpretationCriterion a owl:ObjectProperty ;
+    rdfs:label "has interpretation criterion"@en,
+        "ha criterio dell'interpretazione"@it ;
+    rdfs:isDefinedBy <http://purl.org/emmedi/hico> ;
+    skos:scopeNote "HiCO term (Daquino and Tomasi) reused with its IRI, without importing HiCO. In RTFO it links an attribution (crm:E13_Attribute_Assignment) to the criterion it rests on, taken from the vocabulary https://w3id.org/rtfo/vocab/criterion/: stated in the source, contemporary document, later testimony, critical interpretation."@en,
+        "Termine di HiCO (Daquino e Tomasi) riusato con il suo IRI, senza importare HiCO. In RTFO lega un'attribuzione (crm:E13_Attribute_Assignment) al criterio su cui si regge, scelto nel vocabolario https://w3id.org/rtfo/vocab/criterion/: dichiarato nella fonte, documento coevo, testimonianza posteriore, interpretazione critica."@it .
+
+rtfo:LiteraryProjectMaterial a owl:Class ;
+    rdfs:label "Literary project material"@en,
+        "Materiale progettuale"@it ;
+    rdfs:comment "Note for the planning of the work."@en,
+        "Appunto di progettazione dell'opera."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:AuthorialPreparatoryMaterial ;
+    skos:definition "Note for the planning of the work."@en,
+        "Appunto di progettazione dell'opera."@it .
+
+rtfo:LiteraryWork a owl:Class ;
+    rdfs:label "Literary work"@en,
+        "Opera letteraria"@it ;
+    rdfs:comment "Work (F1) of any genre."@en,
+        "Opera (F1) di un autore, di qualunque genere."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf lrmoo:F1_Work ;
+    skos:definition "Work (F1) of any genre."@en,
+        "Opera (F1) di un autore, di qualunque genere."@it .
+
+rtfo:Page a owl:Class ;
+    rdfs:label "Leaf"@en,
+        "Carta"@it ;
+    rdfs:comment "Single leaf of a manuscript or typescript, physical part of its carrier (P46). The side is given with rtfo:hasPageSide."@en,
+        "Singola carta di un manoscritto o dattiloscritto, parte fisica del supporto (P46). Il lato è indicato con rtfo:hasPageSide."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E22_Human-Made_Object,
+        rico:Instantiation ;
+    skos:definition "Single leaf of a manuscript or typescript, physical part of its carrier (P46). The side is given with rtfo:hasPageSide."@en,
+        "Singola carta di un manoscritto o dattiloscritto, parte fisica del supporto (P46). Il lato è indicato con rtfo:hasPageSide."@it .
+
+crm:P14_carried_out_by a owl:ObjectProperty .
+
+rtfo:ContextualMaterial a owl:Class ;
+    rdfs:label "Contextual document"@en,
+        "Documento di contesto"@it ;
+    rdfs:comment "Document typed by what it is (journal entry, letter, testimony, historical document); its role in the genesis is attributed with rtfo:GeneticRoleAssignment."@en,
+        "Documento tipizzato per ciò che è (voce di diario, lettera, testimonianza, documento storico); il suo ruolo nella genesi è attribuito con rtfo:GeneticRoleAssignment."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf lrmoo:F2_Expression ;
+    skos:definition "Document typed by what it is (journal entry, letter, testimony, historical document); its role in the genesis is attributed with rtfo:GeneticRoleAssignment."@en,
+        "Documento tipizzato per ciò che è (voce di diario, lettera, testimonianza, documento storico); il suo ruolo nella genesi è attribuito con rtfo:GeneticRoleAssignment."@it .
+
+rtfo:FictionalEntity a owl:Class ;
+    rdfs:label "Fictional entity"@en,
+        "Entità finzionale"@it ;
+    rdfs:comment "Entity that exists in a storyworld. It is a propositional object: it cannot act, occupy real space or happen in real time."@en,
+        "Entità che esiste in un mondo narrativo. È un oggetto proposizionale: non può agire, occupare spazio reale o accadere nel tempo reale."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf crm:E89_Propositional_Object ;
+    owl:disjointWith crm:E18_Physical_Thing,
+        crm:E39_Actor,
+        crm:E53_Place,
+        crm:E5_Event ;
+    skos:definition "Entity that exists in a storyworld. It is a propositional object: it cannot act, occupy real space or happen in real time."@en,
+        "Entità che esiste in un mondo narrativo. È un oggetto proposizionale: non può agire, occupare spazio reale o accadere nel tempo reale."@it .
+
+rtfo:FictionalEvent a owl:Class ;
+    rdfs:label "Fictional event"@en,
+        "Evento finzionale"@it ;
+    rdfs:comment "Event of the storyworld."@en,
+        "Evento del mondo narrativo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:FictionalEntity ;
+    skos:definition "Event of the storyworld."@en,
+        "Evento del mondo narrativo."@it .
+
+op:narratological a skos:ConceptScheme ;
+    dcterms:description "Narratological categories used by scholars to classify an operation (G. Genette, Palimpsestes, 1982; M. Grasso, 2020). They are recorded as the scholar's attribution (crm:E13_Attribute_Assignment) on the operation, and each one is narrower than a structural operation."@en,
+        "Categorie narratologiche con cui gli studiosi classificano un'operazione (G. Genette, Palimpsestes, 1982; M. Grasso, 2020). Si registrano come attribuzione dello studioso (crm:E13_Attribute_Assignment) sull'operazione; ognuna è più specifica di un'operazione strutturale."@it ;
+    skos:hasTopConcept op:dislocation,
+        op:pragmaticTransposition,
+        op:transmotivation ;
+    skos:prefLabel "Narratological categories"@en,
+        "Categorie narratologiche"@it .
+
+lrmoo:F1_Work a owl:Class .
+
+rtfo:FictionalTransformation a owl:Class ;
+    rdfs:label "Fictional transformation"@en,
+        "Trasformazione finzionale"@it ;
+    rdfs:comment "Genetic operation on fictional entities or on their attributions: split, merge, trait transfer, displacement, return, renaming."@en,
+        "Operazione genetica su entità finzionali o sulle loro attribuzioni: scissione, fusione, trasferimento di tratto, dislocazione, ritorno, rinominazione."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:GeneticOperation ;
+    owl:disjointWith rtfo:TextualOperation ;
+    skos:definition "Genetic operation on fictional entities or on their attributions: split, merge, trait transfer, displacement, return, renaming."@en,
+        "Operazione genetica su entità finzionali o sulle loro attribuzioni: scissione, fusione, trasferimento di tratto, dislocazione, ritorno, rinominazione."@it .
+
+rtfo:InterpretativeRelation a owl:Class ;
+    rdfs:label "Interpretive attribution"@en,
+        "Attribuzione interpretativa"@it ;
+    rdfs:comment "Links real sources and fictional or textual elements according to an interpretation."@en,
+        "Collega fonti reali ed elementi finzionali o testuali secondo un'interpretazione."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty rtfo:hasObject ;
+            owl:someValuesFrom owl:Thing ],
+        [ a owl:Restriction ;
+            owl:onProperty rtfo:hasSubject ;
+            owl:someValuesFrom owl:Thing ],
+        [ a owl:Restriction ;
+            owl:onProperty hico:hasInterpretationCriterion ;
+            owl:someValuesFrom hico:InterpretationCriterion ],
+        [ a owl:Restriction ;
+            owl:onProperty crm:P14_carried_out_by ;
+            owl:someValuesFrom crm:E39_Actor ],
+        crm:E13_Attribute_Assignment ;
+    skos:definition "Links real sources and fictional or textual elements according to an interpretation."@en,
+        "Collega fonti reali ed elementi finzionali o testuali secondo un'interpretazione."@it .
+
+cao:ReadingType a owl:Class ;
+    rdfs:label "reading type"@en,
+        "tipo di lezione"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subClassOf crm:E55_Type .
+
+rtfo:FictionalCharacter a owl:Class ;
+    rdfs:label "Fictional character"@en,
+        "Personaggio"@it ;
+    rdfs:comment "Person of the storyworld."@en,
+        "Persona del mondo narrativo."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:FictionalEntity ;
+    skos:definition "Person of the storyworld."@en,
+        "Persona del mondo narrativo."@it .
+
+crit: a skos:ConceptScheme ;
+    dcterms:description "What an attribution rests on, to be used with hico:hasInterpretationCriterion. It replaces degrees of certainty."@en,
+        "Su che cosa si regge un'attribuzione, da usare con hico:hasInterpretationCriterion. Sostituisce i gradi di certezza."@it ;
+    skos:hasTopConcept crit:contemporaryDocument,
+        crit:criticalInterpretation,
+        crit:laterTestimony,
+        crit:statedInSource ;
+    skos:prefLabel "Interpretation criteria"@en,
+        "Criteri dell'interpretazione"@it .
+
+role: a skos:ConceptScheme ;
+    dcterms:isPartOf <https://w3id.org/rtfo/vocab> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    skos:hasTopConcept role:endogenetic,
+        role:epigenetic,
+        role:exogenetic ;
+    skos:prefLabel "Ruoli genetici dei documenti"@it .
+
+hico:InterpretationCriterion a owl:Class ;
+    rdfs:label "Interpretation criterion"@en,
+        "Criterio dell'interpretazione"@it ;
+    rdfs:isDefinedBy <http://purl.org/emmedi/hico> ;
+    rdfs:subClassOf crm:E55_Type .
+
+crm:E39_Actor a owl:Class .
+
+crm:E21_Person a owl:Class .
+
+cao:Reading a owl:Class ;
+    rdfs:label "reading"@en,
+        "lezione"@it ;
+    rdfs:isDefinedBy <https://w3id.org/cao> ;
+    rdfs:subClassOf crm:E89_Propositional_Object .
+
+op:fictional a skos:ConceptScheme ;
+    dcterms:description "Five operations defined structurally, as a comparison between two attributions (rtfo:overridesAttribution = starting attribution, rtfo:modifiesAttribution = resulting attribution) in the earlier and the later stage, or between the real model and the fiction. Narratological readings (Greimas, Genette) remain the scholar's interpretations."@en,
+        "Cinque operazioni definite in modo strutturale, come confronto fra due attribuzioni (rtfo:overridesAttribution = attribuzione di partenza, rtfo:modifiesAttribution = attribuzione d'arrivo) nello stadio precedente e in quello successivo, o fra il modello reale e la finzione. Le letture narratologiche (Greimas, Genette) restano interpretazioni dello studioso."@it ;
+    skos:hasTopConcept op:alteration,
+        op:invention,
+        op:retention,
+        op:reversion,
+        op:transfer ;
+    skos:prefLabel "Operations on fictional entities"@en,
+        "Operazioni sulle entità finzionali"@it .
+
+rtfo:hasSubject a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has subject"@en,
+        "ha soggetto"@it ;
+    rdfs:comment "Entity to which the attribution assigns something."@en,
+        "Entità a cui l'attribuzione assegna qualcosa."@it ;
+    rdfs:domain crm:E13_Attribute_Assignment ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subPropertyOf crm:P140_assigned_attribute_to ;
+    skos:definition "Entity to which the attribution assigns something."@en,
+        "Entità a cui l'attribuzione assegna qualcosa."@it .
+
+crm:E13_Attribute_Assignment a owl:Class .
+
+rtfo:hasObject a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has object"@en,
+        "ha oggetto"@it ;
+    rdfs:comment "Value or entity assigned by the attribution."@en,
+        "Valore o entità assegnati."@it ;
+    rdfs:domain crm:E13_Attribute_Assignment ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subPropertyOf crm:P141_assigned ;
+    skos:definition "Value or entity assigned by the attribution."@en,
+        "Valore o entità assegnati."@it .
+
+lrmoo:F2_Expression a owl:Class .
+
+crm:E55_Type a owl:Class .
+
+<https://w3id.org/rtfo/ontology> a owl:Ontology ;
+    dcterms:bibliographicCitation "Arena, G. (2025). Avant-Texts, Characters and Factoids: Interpreting the Genesis of La luna e i falò Through an Ontology. Humanities, 14(8), 162. https://doi.org/10.3390/h14080162" ;
+    dcterms:created "2024-06-01"^^xsd:date ;
+    dcterms:creator <https://orcid.org/0009-0004-7190-0134> ;
+    dcterms:description "Ontology for the genesis of literary works: textual and biographical avant-text, genetic operations, transposition from the real to the fictional, and signed attributions (factoids). It extends CIDOC CRM 7.1.3 and LRMoo 1.1.1, uses the Critical Apparatus Ontology (Giovannetti 2019) for the genetic apparatus, and is aligned in separate modules to RiC-O 1.1, PROV-O, GENO and GOLEM. Case study: Cesare Pavese, La luna e i falò (1950)."@en,
+        "Ontologia per la genesi delle opere letterarie: avantesto testuale e biografico, operazioni genetiche, trasposizione dal reale al finzionale, attribuzioni firmate (factoid). Estende CIDOC CRM 7.1.3 e LRMoo 1.1.1, usa la Critical Apparatus Ontology (Giovannetti 2019) per l'apparato genetico ed è allineata, in moduli separati, a RiC-O 1.1, PROV-O, GENO e GOLEM. Caso di studio: Cesare Pavese, La luna e i falò (1950)."@it ;
+    dcterms:hasPart <https://w3id.org/rtfo/align/cao>,
+        <https://w3id.org/rtfo/align/geno>,
+        <https://w3id.org/rtfo/align/prov>,
+        <https://w3id.org/rtfo/align/rico>,
+        <https://w3id.org/rtfo/ontology/cao>,
+        <https://w3id.org/rtfo/shapes>,
+        <https://w3id.org/rtfo/vocab> ;
+    dcterms:isReferencedBy <https://doi.org/10.3390/h14080162> ;
+    dcterms:language "en",
+        "it" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-05"^^xsd:date ;
+    dcterms:rights "© 2024–2026 Giuseppe Arena. CC BY 4.0." ;
+    dcterms:source <https://github.com/giu-arena/RTFO> ;
+    dcterms:title "Real-To-Fictional Ontology (RTFO)"@en,
+        "Ontologia Real-To-Fictional (RTFO)"@it ;
+    vann:preferredNamespacePrefix "rtfo" ;
+    vann:preferredNamespaceUri "https://w3id.org/rtfo/ontology#" ;
+    rdfs:comment "Gli identificativi dei termini (https://w3id.org/rtfo/ontology#…) restano stabili fra le versioni; ogni versione ha un proprio versionIRI (https://w3id.org/rtfo/ontology/<versione>)."@it ;
+    rdfs:seeAlso <https://github.com/giu-arena/RTFO> ;
+    owl:imports lrmoo:,
+        crm: ;
+    owl:priorVersion <http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology> ;
+    owl:versionIRI <https://w3id.org/rtfo/ontology/1.1.0> ;
+    owl:versionInfo "1.1.0" ;
+    skos:editorialNote "The OWL axioms (restrictions, disjointness, functional and transitive properties) describe the model and let a reasoner find inconsistencies; data completeness is checked with the SHACL shapes (rtfo-shapes.ttl), because in OWL missing data is not an error (open-world assumption). The disjointness of LRMoo F1, F2, F3 and F5 is an RTFO axiom: LRMoo 1.1.1 states it in its definitions but does not declare it in OWL."@en,
+        "Gli assiomi OWL (restrizioni, disgiunzioni, proprietà funzionali e transitive) descrivono il modello e permettono al reasoner di trovare incoerenze; la completezza dei dati si controlla con le forme SHACL (rtfo-shapes.ttl), perché in OWL un dato mancante non è un errore (ipotesi del mondo aperto). La disgiunzione fra F1, F2, F3 ed F5 di LRMoo è un assioma di RTFO: LRMoo 1.1.1 la dà nelle definizioni ma non la dichiara in OWL."@it .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( lrmoo:F1_Work lrmoo:F2_Expression lrmoo:F3_Manifestation lrmoo:F5_Item ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( rtfo:TextualRelation rtfo:IntertextualRelation rtfo:SimilarityRelation rtfo:SymbolicRelation rtfo:ThematicRelation ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( rtfo:HumanRelation rtfo:StateRelation rtfo:TraitRelation ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( rtfo:DatingAssignment rtfo:DerivationAssignment rtfo:GeneticRoleAssignment rtfo:BiographicalRelation rtfo:InterpretativeRelation ) .
+

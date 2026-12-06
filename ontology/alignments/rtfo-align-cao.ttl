@@ -1,0 +1,16 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://iflastandards.info/ns/fr/frbr/frbroo/F2_Expression> skos:closeMatch lrmoo:F2_Expression .
+
+<https://w3id.org/rtfo/align/cao> a owl:Ontology ;
+    dcterms:description "CAO 0.9 uses FRBRoo F2_Expression as the range of cao:isWitnessedBy; RTFO uses its successor, LRMoo F2_Expression. RTFO uses the CAO reading types directly for operations on the text."@en ;
+    dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:title "RTFO — CAO correspondences"@en ;
+    owl:versionInfo "1.1.0" .
+

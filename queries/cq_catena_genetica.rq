@@ -1,0 +1,9 @@
+# CQ-N2. Da un appunto, tutta la catena di derivazione fino al testo a stampa, con chi afferma ogni anello.
+PREFIX rtfo: <https://w3id.org/rtfo/ontology#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX d:    <https://w3id.org/rtfo/data/>
+SELECT ?da ?a ?chi WHERE {
+  d:TextualUnit_2 rtfo:evolvesTo* ?da .
+  ?da rtfo:evolvesTo ?a .
+  ?att a rtfo:DerivationAssignment ; rtfo:hasObject ?da ; rtfo:hasSubject ?a ; crm:P14_carried_out_by ?chi .
+}

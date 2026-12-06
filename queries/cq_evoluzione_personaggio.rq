@@ -1,0 +1,16 @@
+# CQ-N1. Che cosa sa il lettore di un personaggio in ogni stadio della genesi (grafi di stadio, regola R4),
+# e che cosa dicono le testimonianze del suo modello reale (g:mondo-reale)?
+PREFIX rtfo: <https://w3id.org/rtfo/ontology#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX hico: <http://purl.org/emmedi/hico/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX op:   <https://w3id.org/rtfo/vocab/operation/>
+PREFIX d:    <https://w3id.org/rtfo/data/>
+PREFIX g:    <https://w3id.org/rtfo/graph/>
+SELECT ?ordine ?stadio ?chi ?tipo ?valore WHERE {
+  VALUES (?stadio ?ordine) { (d:E_Appunti_API10 1) (d:E_Manuscript_API10 2) (d:E_Typescript_FE16RomanziIV 3) (d:E_Edition1950a 4) (d:E_Edition1950b 5) (g:mondo-reale 0) }
+  { SELECT DISTINCT ?modello WHERE { GRAPH ?gd { d:Nuto_fictional rtfo:isFictionalAnalogOf ?modello } FILTER(STRSTARTS(STR(?gd), STR(g:derivato))) } }
+  GRAPH ?stadio { ?a rtfo:hasSubject ?chi ; rtfo:hasObject ?valore ; rtfo:assignsRelationPropertyOfType ?tipo }
+  FILTER(?chi = d:Nuto_fictional || ?chi = ?modello)
+} ORDER BY ?ordine ?tipo ?valore

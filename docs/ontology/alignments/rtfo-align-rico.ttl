@@ -1,0 +1,30 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+@prefix rtfo: <https://w3id.org/rtfo/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+crm:E78_Curated_Holding skos:closeMatch rico:RecordSet .
+
+<https://w3id.org/rtfo/align/rico> a owl:Ontology ;
+    dcterms:description "Archival alignment of RTFO to Records in Contexts (RiC-O 1.1). Loaded only when needed; the RTFO core imports CIDOC CRM and LRMoo only."@en ;
+    dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-10-18"^^xsd:date ;
+    dcterms:title "RTFO — RiC-O alignment"@en,
+        "RTFO — allineamento a RiC-O"@it ;
+    owl:imports <https://w3id.org/rtfo/ontology>,
+        <https://www.ica.org/standards/RiC/ontology> ;
+    owl:versionInfo "1.1.0" .
+
+rtfo:Archive rdfs:subClassOf rico:CorporateBody .
+
+rtfo:Page rdfs:subClassOf rico:Instantiation .
+
+rtfo:PhysicalSupport rdfs:subClassOf rico:Instantiation .
+
+rtfo:hasSignature rdfs:subPropertyOf rico:identifier .
+

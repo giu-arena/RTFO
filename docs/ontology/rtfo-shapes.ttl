@@ -1,0 +1,300 @@
+@prefix cao: <https://w3id.org/cao/> .
+@prefix crit: <https://w3id.org/rtfo/vocab/criterion/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hico: <http://purl.org/emmedi/hico/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix role: <https://w3id.org/rtfo/vocab/genetic-role/> .
+@prefix rs: <https://w3id.org/rtfo/shapes#> .
+@prefix rtfo: <https://w3id.org/rtfo/ontology#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+rtfo:StoryTimeShape a sh:NodeShape ;
+    sh:property [ sh:class rtfo:FictionalEvent ;
+            sh:message "holdsBefore deve puntare a un evento della storia (FictionalEvent)."@it ;
+            sh:path rtfo:holdsBefore ],
+        [ sh:class rtfo:FictionalEvent ;
+            sh:message "holdsAfter deve puntare a un evento della storia (FictionalEvent)."@it ;
+            sh:path rtfo:holdsAfter ] ;
+    sh:targetSubjectsOf rtfo:holdsAfter,
+        rtfo:holdsBefore .
+
+<https://w3id.org/rtfo/shapes> a owl:Ontology ;
+    dcterms:description "Controlli sui dati: Violation = dato errato o incompleto; Warning = informazione mancante; Info = caso filologico da studiare."@it ;
+    dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:title "RTFO SHACL shapes"@en,
+        "RTFO — forme SHACL"@it ;
+    owl:versionInfo "1.1.0" .
+
+rs:AttributionShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "L'attribuzione deve avere esattamente un oggetto (rtfo:hasObject)."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:hasObject ;
+            sh:severity sh:Violation ],
+        [ sh:message "Manca chi asserisce l'attribuzione (P14): senza agente non è un factoid."@it ;
+            sh:minCount 1 ;
+            sh:path crm:P14_carried_out_by ;
+            sh:severity sh:Violation ],
+        [ sh:message "Manca la fonte che motiva l'attribuzione."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:hasSource ;
+            sh:severity sh:Warning ],
+        [ sh:in ( crit:statedInSource crit:contemporaryDocument crit:laterTestimony crit:criticalInterpretation ) ;
+            sh:maxCount 1 ;
+            sh:message "Manca il criterio su cui si regge l'attribuzione, o non è uno dei quattro previsti (dichiarato nella fonte, documento coevo, testimonianza posteriore, interpretazione critica)."@it ;
+            sh:minCount 1 ;
+            sh:path hico:hasInterpretationCriterion ;
+            sh:severity sh:Violation ],
+        [ sh:maxCount 1 ;
+            sh:message "L'attribuzione deve avere esattamente un soggetto (rtfo:hasSubject)."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:hasSubject ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass crm:E13_Attribute_Assignment .
+
+rs:AvantTextShape a sh:NodeShape ;
+    sh:message "Un materiale avantestuale deve essere collocato su una carta, direttamente o tramite la scaletta di cui fa parte."@it ;
+    sh:or ( [ sh:class rtfo:Page ;
+                sh:minCount 1 ;
+                sh:path rtfo:isAnnotatedIn ] [ sh:class rtfo:Page ;
+                sh:minCount 1 ;
+                sh:path ( rtfo:isTextualPartOf rtfo:isAnnotatedIn ) ] [ sh:class rtfo:Page ;
+                sh:minCount 1 ;
+                sh:path ( rtfo:isPassageOf rtfo:isAnnotatedIn ) ] ) ;
+    sh:property [ sh:message "Manca l'espressione (lo stadio della genesi) a cui il materiale appartiene (rtfo:inStage)."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:inStage ;
+            sh:severity sh:Warning ],
+        [ sh:message "Materiale non datato: candidato a una datazione dedotta."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:hasWritingDate ;
+            sh:severity sh:Info ] ;
+    sh:severity sh:Violation ;
+    sh:targetClass rtfo:AuthorialPreparatoryMaterial .
+
+rs:ChapterWholeShape a sh:NodeShape ;
+    sh:property [ sh:message "Capitolo non collegato al testo intero (rtfo:isTextualPartOf)."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:isTextualPartOf ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass rtfo:Chapter .
+
+rs:DerivationShape a sh:NodeShape ;
+    sh:property [ sh:class lrmoo:F2_Expression ;
+            sh:message "Il punto d'arrivo di una derivazione è un'espressione."@it ;
+            sh:path rtfo:hasSubject ;
+            sh:severity sh:Violation ],
+        [ sh:class lrmoo:F2_Expression ;
+            sh:message "La fonte di una derivazione è un'espressione."@it ;
+            sh:path rtfo:hasObject ;
+            sh:severity sh:Violation ],
+        [ sh:maxCount 0 ;
+            sh:message "La proprietà assegnata (lrmoo:R76_is_derivative_of) è implicita nella classe DerivationAssignment."@it ;
+            sh:path rtfo:assignsRelationPropertyOfType ;
+            sh:severity sh:Warning ] ;
+    sh:targetClass rtfo:DerivationAssignment .
+
+rs:FictionalNameShape a sh:NodeShape ;
+    sh:class rtfo:FictionalEntity ;
+    sh:message "Un individuo con suffisso _fictional non è tipizzato come entità finzionale."@it ;
+    sh:severity sh:Violation ;
+    sh:target [ a sh:SPARQLTarget ;
+            sh:prefixes rs:prefixes ;
+            sh:select "SELECT ?this WHERE { ?this a ?c . FILTER(CONTAINS(STR(?this), '_fictional')) }" ] .
+
+rs:Functional_hasChapterTitle a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "rtfo:hasChapterTitle è funzionale: al massimo un valore."@it ;
+            sh:path rtfo:hasChapterTitle ;
+            sh:severity sh:Violation ] ;
+    sh:targetSubjectsOf rtfo:hasChapterTitle .
+
+rs:Functional_hasGeneticRole a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "rtfo:hasGeneticRole è funzionale: al massimo un valore."@it ;
+            sh:path rtfo:hasGeneticRole ;
+            sh:severity sh:Violation ] ;
+    sh:targetSubjectsOf rtfo:hasGeneticRole .
+
+rs:Functional_hasOperationType a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "rtfo:hasOperationType è funzionale: al massimo un valore."@it ;
+            sh:path rtfo:hasOperationType ;
+            sh:severity sh:Violation ] ;
+    sh:targetSubjectsOf rtfo:hasOperationType .
+
+rs:Functional_hasPageNumber a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "rtfo:hasPageNumber è funzionale: al massimo un valore."@it ;
+            sh:path rtfo:hasPageNumber ;
+            sh:severity sh:Violation ] ;
+    sh:targetSubjectsOf rtfo:hasPageNumber .
+
+rs:Functional_hasPageSide a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "rtfo:hasPageSide è funzionale: al massimo un valore."@it ;
+            sh:path rtfo:hasPageSide ;
+            sh:severity sh:Violation ] ;
+    sh:targetSubjectsOf rtfo:hasPageSide .
+
+rs:Functional_hasStoryTime a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "rtfo:hasStoryTime è funzionale: al massimo un valore."@it ;
+            sh:path rtfo:hasStoryTime ;
+            sh:severity sh:Violation ] ;
+    sh:targetSubjectsOf rtfo:hasStoryTime .
+
+rs:Functional_hasWritingDate a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "rtfo:hasWritingDate è funzionale: al massimo un valore."@it ;
+            sh:path rtfo:hasWritingDate ;
+            sh:severity sh:Violation ] ;
+    sh:targetSubjectsOf rtfo:hasWritingDate .
+
+rs:GeneticRoleShape a sh:NodeShape ;
+    sh:property [ sh:in ( role:endogenetic role:exogenetic role:biographical role:historical role:epigenetic ) ;
+            sh:message "Ruolo genetico assente o non previsto dal vocabolario."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:hasGeneticRole ;
+            sh:severity sh:Violation ],
+        [ sh:class lrmoo:F1_Work ;
+            sh:message "Un documento è avantesto di un'opera (F1)."@it ;
+            sh:path rtfo:hasObject ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass rtfo:GeneticRoleAssignment .
+
+rs:LateTestimonyShape a sh:NodeShape ;
+    sh:severity sh:Info ;
+    sh:sparql [ sh:message "Modello reale attestato solo da testimonianze: verificare la distanza tra fonte e fatti."@it ;
+            sh:prefixes rs:prefixes ;
+            sh:select """SELECT $this WHERE {
+            FILTER NOT EXISTS { $this rtfo:hasSource ?s . ?s a ?c . FILTER(?c IN (rtfo:AuthorialPreparatoryMaterial, rtfo:Draft, rtfo:TextualUnit, rtfo:TextChunk, rtfo:JournalEntry, rtfo:Letter)) } }""" ;
+            sh:severity sh:Info ] ;
+    sh:targetClass rtfo:SimilarityRelation .
+
+rs:NoFictionalActorShape a sh:NodeShape ;
+    sh:sparql [ sh:message "Un'entità finzionale è indicata come esecutore (P14) di un'attività reale."@it ;
+            sh:prefixes rs:prefixes ;
+            sh:select "SELECT $this WHERE { ?act crm:P14_carried_out_by|rtfo:carriedOutBy $this . }" ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass rtfo:FictionalEntity .
+
+rs:PageShape a sh:NodeShape ;
+    sh:property [ sh:message "La carta deve appartenere a un supporto."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:isPhysicalPartOf ;
+            sh:severity sh:Violation ],
+        [ sh:maxCount 1 ;
+            sh:message "Segnatura assente o non normalizzata (atteso: API10,<n>)."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:hasSignature ;
+            sh:pattern "^API10,\\s?\\d+$" ;
+            sh:severity sh:Warning ],
+        [ sh:in ( "recto" "verso" ) ;
+            sh:message "Lato della carta: recto o verso."@it ;
+            sh:path rtfo:hasPageSide ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass rtfo:Page .
+
+rs:PageZoneShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "Una zona sta su una carta o dentro un'altra zona."@it ;
+            sh:minCount 1 ;
+            sh:or ( [ sh:class rtfo:Page ] [ sh:class rtfo:PageZone ] ) ;
+            sh:path rtfo:isPhysicalPartOf ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass rtfo:PageZone .
+
+rs:ReadingShape a sh:NodeShape ;
+    sh:property [ sh:message "Ogni lezione ha almeno un testimone."@it ;
+            sh:minCount 1 ;
+            sh:path cao:isWitnessedBy ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:value ] ;
+    sh:targetClass cao:Reading .
+
+rs:RetrospectiveNoteShape a sh:NodeShape ;
+    sh:severity sh:Info ;
+    sh:sparql [ sh:message "Appunto a posteriori: la fonte è datata dopo la stesura dell'espressione d'arrivo."@it ;
+            sh:prefixes rs:prefixes ;
+            sh:select """SELECT $this ?value WHERE {
+            $this rtfo:hasObject ?src ; rtfo:hasSubject ?tgt .
+            ?src rtfo:hasWritingDate/(crm:P82_at_some_time_within|crm:P82a_begin_of_the_begin) ?ds .
+            { ?tgt rtfo:hasWritingDate/(crm:P82_at_some_time_within|crm:P82b_end_of_the_end) ?dt }
+            UNION { ?tgt rtfo:isTextualPartOf|rtfo:isPassageOf ?ch . ?ch rtfo:hasWritingDate/(crm:P82_at_some_time_within|crm:P82b_end_of_the_end) ?dt }
+            FILTER(STR(?ds) > STR(?dt)) BIND(CONCAT(STR(?ds), ' > ', STR(?dt)) AS ?value) }""" ;
+            sh:severity sh:Info ] ;
+    sh:targetClass rtfo:DerivationAssignment .
+
+rs:SimilarityRelationShape a sh:NodeShape ;
+    sh:property [ sh:class rtfo:FictionalEntity ;
+            sh:message "Il soggetto di una somiglianza è un'entità finzionale."@it ;
+            sh:path rtfo:hasSubject ;
+            sh:severity sh:Violation ],
+        [ sh:message "L'oggetto di una somiglianza è una persona, un luogo o un evento reale."@it ;
+            sh:or ( [ sh:class crm:E21_Person ] [ sh:class crm:E53_Place ] [ sh:class crm:E5_Event ] ) ;
+            sh:path rtfo:hasObject ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass rtfo:SimilarityRelation .
+
+rs:StateRelationShape a sh:NodeShape ;
+    sh:property [ sh:class rtfo:State ;
+            sh:message "L'oggetto di una StateRelation deve essere uno stato (rtfo:State)."@it ;
+            sh:path rtfo:hasObject ;
+            sh:severity sh:Violation ],
+        [ sh:class rtfo:StateType ;
+            sh:message "Manca il tipo di stato (occupation, residence...)."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:assignsRelationPropertyOfType ;
+            sh:severity sh:Violation ],
+        [ sh:message "Il soggetto deve essere un personaggio o una persona reale."@it ;
+            sh:or ( [ sh:class rtfo:FictionalCharacter ] [ sh:class crm:E21_Person ] ) ;
+            sh:path rtfo:hasSubject ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass rtfo:StateRelation .
+
+rs:TestimonySpeakerShape a sh:NodeShape ;
+    sh:property [ sh:message "Testimonianza senza chi la rende (rtfo:isStatedBy)."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:isStatedBy ;
+            sh:severity sh:Warning ] ;
+    sh:targetClass rtfo:Testimony .
+
+rs:TraitRelationShape a sh:NodeShape ;
+    sh:property [ sh:class rtfo:Trait ;
+            sh:message "L'oggetto di una TraitRelation deve essere un tratto."@it ;
+            sh:path rtfo:hasObject ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass rtfo:TraitRelation .
+
+rs:VariationUnitShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "Un'unità di variazione ha una e una sola lezione a testo."@it ;
+            sh:minCount 1 ;
+            sh:path cao:hasBaseReading ],
+        [ sh:message "Un'unità di variazione ha almeno due lezioni."@it ;
+            sh:minCount 2 ;
+            sh:path cao:hasReading ],
+        [ sh:datatype rdf:langString ;
+            sh:maxCount 1 ;
+            sh:message "Al massimo un'avvertenza per voce, come stringa con lingua."@it ;
+            sh:path rtfo:apparatusWarning ] ;
+    sh:targetSubjectsOf cao:hasReading .
+
+rs:prefixes sh:declare [ sh:namespace "https://w3id.org/rtfo/ontology#"^^xsd:anyURI ;
+            sh:prefix "rtfo" ],
+        [ sh:namespace "http://www.cidoc-crm.org/cidoc-crm/"^^xsd:anyURI ;
+            sh:prefix "crm" ],
+        [ sh:namespace "http://iflastandards.info/ns/lrm/lrmoo/"^^xsd:anyURI ;
+            sh:prefix "lrmoo" ],
+        [ sh:namespace "http://www.w3.org/1999/02/22-rdf-syntax-ns#"^^xsd:anyURI ;
+            sh:prefix "rdf" ] .
+

@@ -1,0 +1,6 @@
+# CQ-N3. Quali entità finzionali hanno un modello reale, secondo quali regole e con quali fonti?
+PREFIX rtfo: <https://w3id.org/rtfo/ontology#>
+PREFIX g: <https://w3id.org/rtfo/graph/>
+SELECT ?finzionale ?reale (GROUP_CONCAT(DISTINCT STRAFTER(STR(?g), "/derivato/"); separator=", ") AS ?regole)
+WHERE { GRAPH ?g { ?finzionale rtfo:isFictionalAnalogOf ?reale } FILTER(STRSTARTS(STR(?g), STR(g:derivato))) }
+GROUP BY ?finzionale ?reale ORDER BY ?finzionale

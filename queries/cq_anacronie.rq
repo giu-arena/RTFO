@@ -1,0 +1,9 @@
+# Ordine del racconto e tempo della storia: per ogni episodio, il capitolo della stampa e l'intervallo nella storia.
+PREFIX rtfo: <https://w3id.org/rtfo/ontology#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?capitolo ?episodio ?inizioStoria ?fineStoria WHERE {
+  ?cr a rtfo:ChapterRelation ; rtfo:hasSubject ?ev ; rtfo:hasObject ?ch .
+  ?ch rtfo:inStage <https://w3id.org/rtfo/data/E_Edition1950b> ; rtfo:hasChapterTitle ?capitolo .
+  ?ev rtfo:hasStoryTime ?t . OPTIONAL { ?ev rdfs:label ?l } BIND(COALESCE(STR(?l), REPLACE(STR(?ev),".*/","")) AS ?episodio) ?t crm:P82a_begin_of_the_begin ?inizioStoria ; crm:P82b_end_of_the_end ?fineStoria .
+}
