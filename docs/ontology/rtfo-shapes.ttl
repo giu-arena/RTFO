@@ -23,16 +23,22 @@ rtfo:StoryTimeShape a sh:NodeShape ;
         rtfo:holdsBefore .
 
 <https://w3id.org/rtfo/shapes> a owl:Ontology ;
-    dcterms:description "Controlli sui dati: Violation = dato errato o incompleto; Warning = informazione mancante; Info = caso filologico da studiare."@it ;
+    dcterms:description "Data checks: Violation = wrong or incomplete data; Warning = missing information; Info = philological case to study."@en,
+        "Controlli sui dati: Violation = dato errato o incompleto; Warning = informazione mancante; Info = caso filologico da studiare."@it ;
     dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:title "RTFO SHACL shapes"@en,
         "RTFO — forme SHACL"@it ;
-    owl:versionInfo "1.1.0" .
+    owl:versionInfo "1.1.1" .
 
 rs:AttributionShape a sh:NodeShape ;
     sh:property [ sh:maxCount 1 ;
+            sh:message "L'attribuzione deve avere esattamente un soggetto (rtfo:hasSubject)."@it ;
+            sh:minCount 1 ;
+            sh:path rtfo:hasSubject ;
+            sh:severity sh:Violation ],
+        [ sh:maxCount 1 ;
             sh:message "L'attribuzione deve avere esattamente un oggetto (rtfo:hasObject)."@it ;
             sh:minCount 1 ;
             sh:path rtfo:hasObject ;
@@ -50,11 +56,6 @@ rs:AttributionShape a sh:NodeShape ;
             sh:message "Manca il criterio su cui si regge l'attribuzione, o non è uno dei quattro previsti (dichiarato nella fonte, documento coevo, testimonianza posteriore, interpretazione critica)."@it ;
             sh:minCount 1 ;
             sh:path hico:hasInterpretationCriterion ;
-            sh:severity sh:Violation ],
-        [ sh:maxCount 1 ;
-            sh:message "L'attribuzione deve avere esattamente un soggetto (rtfo:hasSubject)."@it ;
-            sh:minCount 1 ;
-            sh:path rtfo:hasSubject ;
             sh:severity sh:Violation ] ;
     sh:targetClass crm:E13_Attribute_Assignment .
 
@@ -191,10 +192,10 @@ rs:PageShape a sh:NodeShape ;
             sh:path rtfo:isPhysicalPartOf ;
             sh:severity sh:Violation ],
         [ sh:maxCount 1 ;
-            sh:message "Segnatura assente o non normalizzata (atteso: API10,<n>)."@it ;
+            sh:message "Segnatura assente o non normalizzata (atteso: API10,<n> oppure API10, s.n.)."@it ;
             sh:minCount 1 ;
             sh:path rtfo:hasSignature ;
-            sh:pattern "^API10,\\s?\\d+$" ;
+            sh:pattern "^API10,\\s?(\\d+|s\\.n\\.)$" ;
             sh:severity sh:Warning ],
         [ sh:in ( "recto" "verso" ) ;
             sh:message "Lato della carta: recto o verso."@it ;
@@ -212,7 +213,11 @@ rs:PageZoneShape a sh:NodeShape ;
     sh:targetClass rtfo:PageZone .
 
 rs:ReadingShape a sh:NodeShape ;
-    sh:property [ sh:message "Ogni lezione ha almeno un testimone."@it ;
+    sh:property [ sh:class lrmoo:F2_Expression ;
+            sh:message "Il testimone di una lezione è un'espressione (lrmoo:F2_Expression)."@it ;
+            sh:path cao:isWitnessedBy ;
+            sh:severity sh:Violation ],
+        [ sh:message "Ogni lezione ha almeno un testimone."@it ;
             sh:minCount 1 ;
             sh:path cao:isWitnessedBy ],
         [ sh:datatype xsd:string ;
@@ -227,9 +232,9 @@ rs:RetrospectiveNoteShape a sh:NodeShape ;
             sh:prefixes rs:prefixes ;
             sh:select """SELECT $this ?value WHERE {
             $this rtfo:hasObject ?src ; rtfo:hasSubject ?tgt .
-            ?src rtfo:hasWritingDate/(crm:P82_at_some_time_within|crm:P82a_begin_of_the_begin) ?ds .
-            { ?tgt rtfo:hasWritingDate/(crm:P82_at_some_time_within|crm:P82b_end_of_the_end) ?dt }
-            UNION { ?tgt rtfo:isTextualPartOf|rtfo:isPassageOf ?ch . ?ch rtfo:hasWritingDate/(crm:P82_at_some_time_within|crm:P82b_end_of_the_end) ?dt }
+            ?src rtfo:hasWritingDate/crm:P82a_begin_of_the_begin ?ds .
+            { ?tgt rtfo:hasWritingDate/crm:P82b_end_of_the_end ?dt }
+            UNION { ?tgt rtfo:isTextualPartOf|rtfo:isPassageOf ?ch . ?ch rtfo:hasWritingDate/crm:P82b_end_of_the_end ?dt }
             FILTER(STR(?ds) > STR(?dt)) BIND(CONCAT(STR(?ds), ' > ', STR(?dt)) AS ?value) }""" ;
             sh:severity sh:Info ] ;
     sh:targetClass rtfo:DerivationAssignment .
@@ -288,6 +293,24 @@ rs:VariationUnitShape a sh:NodeShape ;
             sh:message "Al massimo un'avvertenza per voce, come stringa con lingua."@it ;
             sh:path rtfo:apparatusWarning ] ;
     sh:targetSubjectsOf cao:hasReading .
+
+rs:WEMI_F1 a sh:NodeShape ;
+    sh:message "Un nodo è insieme opera (F1) ed espressione, manifestazione o item: i livelli di LRMoo non si sovrappongono."@it ;
+    sh:not [ sh:or ( [ sh:class lrmoo:F2_Expression ] [ sh:class lrmoo:F3_Manifestation ] [ sh:class lrmoo:F5_Item ] ) ] ;
+    sh:severity sh:Violation ;
+    sh:targetClass lrmoo:F1_Work .
+
+rs:WEMI_F2 a sh:NodeShape ;
+    sh:message "Un nodo è insieme espressione (F2) e manifestazione o item: i livelli di LRMoo non si sovrappongono."@it ;
+    sh:not [ sh:or ( [ sh:class lrmoo:F3_Manifestation ] [ sh:class lrmoo:F5_Item ] ) ] ;
+    sh:severity sh:Violation ;
+    sh:targetClass lrmoo:F2_Expression .
+
+rs:WEMI_F3 a sh:NodeShape ;
+    sh:message "Un nodo è insieme manifestazione (F3) e item (F5): i livelli di LRMoo non si sovrappongono."@it ;
+    sh:not [ sh:or ( [ sh:class lrmoo:F5_Item ] ) ] ;
+    sh:severity sh:Violation ;
+    sh:targetClass lrmoo:F3_Manifestation .
 
 rs:prefixes sh:declare [ sh:namespace "https://w3id.org/rtfo/ontology#"^^xsd:anyURI ;
             sh:prefix "rtfo" ],

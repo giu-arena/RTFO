@@ -23,13 +23,14 @@ rtfo:StoryTimeShape a sh:NodeShape ;
         rtfo:holdsBefore .
 
 <https://w3id.org/rtfo/shapes> a owl:Ontology ;
-    dcterms:description "Controlli sui dati: Violation = dato errato o incompleto; Warning = informazione mancante; Info = caso filologico da studiare."@it ;
+    dcterms:description "Data checks: Violation = wrong or incomplete data; Warning = missing information; Info = philological case to study."@en,
+        "Controlli sui dati: Violation = dato errato o incompleto; Warning = informazione mancante; Info = caso filologico da studiare."@it ;
     dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:title "RTFO SHACL shapes"@en,
         "RTFO — forme SHACL"@it ;
-    owl:versionInfo "1.1.0" .
+    owl:versionInfo "1.1.1" .
 
 rs:AttributionShape a sh:NodeShape ;
     sh:property [ sh:maxCount 1 ;

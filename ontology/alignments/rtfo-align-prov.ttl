@@ -9,12 +9,12 @@
     dcterms:description "Signed attributions and genetic operations read as PROV activities. The provenance of each named graph is recorded with PROV-O in g:meta."@en ;
     dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-18"^^xsd:date ;
+    dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:title "RTFO — PROV-O alignment"@en,
         "RTFO — allineamento a PROV-O"@it ;
     owl:imports <http://www.w3.org/ns/prov-o>,
         <https://w3id.org/rtfo/ontology> ;
-    owl:versionInfo "1.1.0" .
+    owl:versionInfo "1.1.1" .
 
 rtfo:DatingAssignment rdfs:subClassOf prov:Activity .
 

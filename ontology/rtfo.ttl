@@ -87,11 +87,11 @@ rtfo:Draft a owl:Class ;
 rtfo:Drawing a owl:Class ;
     rdfs:label "Drawing"@en,
         "Disegno"@it ;
-    rdfs:comment "Drawing on a working leaf."@en,
+    rdfs:comment "Drawing on a working folio."@en,
         "Disegno tracciato su una carta di lavoro."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf crm:E36_Visual_Item ;
-    skos:definition "Drawing on a working leaf."@en,
+    skos:definition "Drawing on a working folio."@en,
         "Disegno tracciato su una carta di lavoro."@it .
 
 rtfo:Essay a owl:Class ;
@@ -135,7 +135,7 @@ rtfo:FictionalCity a owl:Class ;
         "Centro abitato del mondo narrativo."@it .
 
 rtfo:FictionalLandscape a owl:Class ;
-    rdfs:label "Fictional landscape"@en,
+    rdfs:label "Fictional natural place"@en,
         "Luogo naturale finzionale"@it ;
     rdfs:comment "Natural place of the storyworld."@en,
         "Luogo naturale del mondo narrativo."@it ;
@@ -257,11 +257,11 @@ rtfo:Manuscript a owl:Class ;
 rtfo:MarginalNote a owl:Class ;
     rdfs:label "Marginal note"@en,
         "Nota marginale"@it ;
-    rdfs:comment "Note in the margin of a leaf."@en,
+    rdfs:comment "Note in the margin of a folio."@en,
         "Annotazione a margine di una carta."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf rtfo:ProcessualFragment ;
-    skos:definition "Note in the margin of a leaf."@en,
+    skos:definition "Note in the margin of a folio."@en,
         "Annotazione a margine di una carta."@it .
 
 rtfo:Novel a owl:Class ;
@@ -297,15 +297,15 @@ rtfo:RealBuilding a owl:Class ;
 rtfo:RealCity a owl:Class ;
     rdfs:label "Town"@en,
         "Centro abitato"@it ;
-    rdfs:comment "Inhabited real place."@en,
+    rdfs:comment "Real inhabited place (town or village)."@en,
         "Luogo reale abitato."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf rtfo:RealPlace ;
-    skos:definition "Inhabited real place."@en,
+    skos:definition "Real inhabited place (town or village)."@en,
         "Luogo reale abitato."@it .
 
 rtfo:RealLandscape a owl:Class ;
-    rdfs:label "Landscape place"@en,
+    rdfs:label "Natural place"@en,
         "Luogo naturale"@it ;
     rdfs:comment "Uninhabited real place (hill, valley, river)."@en,
         "Luogo reale non abitato (collina, valle, fiume)."@it ;
@@ -601,26 +601,26 @@ rtfo:hasNote a owl:DatatypeProperty ;
 
 rtfo:hasPageNumber a owl:DatatypeProperty,
         owl:FunctionalProperty ;
-    rdfs:label "has leaf number"@en,
+    rdfs:label "has folio number"@en,
         "ha numero di carta"@it ;
-    rdfs:comment "Number of the leaf."@en,
+    rdfs:comment "Number of the folio."@en,
         "Numerazione della carta."@it ;
     rdfs:domain rtfo:Page ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range xsd:string ;
-    skos:definition "Number of the leaf."@en,
+    skos:definition "Number of the folio."@en,
         "Numerazione della carta."@it .
 
 rtfo:hasPageSide a owl:DatatypeProperty,
         owl:FunctionalProperty ;
-    rdfs:label "has side"@en,
+    rdfs:label "has side (recto or verso)"@en,
         "ha lato"@it ;
-    rdfs:comment "recto or verso."@en,
+    rdfs:comment "Side of the folio: recto or verso."@en,
         "recto o verso."@it ;
     rdfs:domain rtfo:Page ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range xsd:string ;
-    skos:definition "recto or verso."@en,
+    skos:definition "Side of the folio: recto or verso."@en,
         "recto o verso."@it .
 
 rtfo:hasPhysicalPart a owl:ObjectProperty,
@@ -789,15 +789,27 @@ rtfo:holdsBefore a owl:ObjectProperty ;
     skos:scopeNote "Non è sottoproprietà di crm:P183_ends_before_the_start_of perché il soggetto è l'attribuzione (E13), non lo stato; la corrispondenza è con P183 applicata allo stato. Il tempo della storia degli eventi resta rtfo:hasStoryTime."@it .
 
 rtfo:inStage a owl:ObjectProperty ;
-    rdfs:label "belongs to text stage"@en,
+    rdfs:label "belongs to textual stage"@en,
         "appartiene allo stadio testuale"@it ;
     rdfs:comment "Text (lrmoo:F2_Expression) standing for the genetic stage to which an expression, an apparatus entry or an attribution belongs: the notes, manuscript A, typescript dA, the editions. The order of the stages is given by rtfo:evolvesFrom between these texts."@en,
         "Testo (lrmoo:F2_Expression) che rappresenta lo stadio genetico a cui appartiene un'espressione, una voce d'apparato o un'attribuzione: gli appunti, il manoscritto A, il dattiloscritto dA, le edizioni. L'ordine degli stadi è dato da rtfo:evolvesFrom fra questi testi."@it ;
-    rdfs:domain crm:E73_Information_Object ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( crm:E73_Information_Object crm:E13_Attribute_Assignment ) ] ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range lrmoo:F2_Expression ;
     skos:definition "Text (lrmoo:F2_Expression) standing for the genetic stage to which an expression, an apparatus entry or an attribution belongs: the notes, manuscript A, typescript dA, the editions. The order of the stages is given by rtfo:evolvesFrom between these texts."@en,
         "Testo (lrmoo:F2_Expression) che rappresenta lo stadio genetico a cui appartiene un'espressione, una voce d'apparato o un'attribuzione: gli appunti, il manoscritto A, il dattiloscritto dA, le edizioni. L'ordine degli stadi è dato da rtfo:evolvesFrom fra questi testi."@it .
+
+rtfo:inferredByPersistence a owl:DatatypeProperty ;
+    rdfs:label "inferred by persistence"@en,
+        "ricavata per persistenza"@it ;
+    rdfs:comment "True for an attribution that rule R7 carries into a later genetic stage because no recorded operation changes it there (inertia); the attribution it comes from is given with prov:wasDerivedFrom and the stage with rtfo:inStage. Defeasible, closed-world inference."@en,
+        "Vero per un'attribuzione che la regola R7 porta in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso."@it ;
+    rdfs:domain crm:E13_Attribute_Assignment ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range xsd:boolean ;
+    skos:definition "True for an attribution that rule R7 carries into a later genetic stage because no recorded operation changes it there (inertia); the attribution it comes from is given with prov:wasDerivedFrom and the stage with rtfo:inStage. Defeasible, closed-world inference."@en,
+        "Vero per un'attribuzione che la regola R7 porta in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso."@it .
 
 rtfo:isAuthorOf a owl:ObjectProperty ;
     rdfs:label "inverse of has author"@en,
@@ -1081,7 +1093,7 @@ rtfo:IntertextualRelation a owl:Class ;
 rtfo:MarkFunctionAssignment a owl:Class ;
     rdfs:label "Mark function attribution"@en,
         "Attribuzione della funzione di un segno"@it ;
-    rdfs:comment "Assigns to a mark on a page (crm:E37_Mark) its function in the genesis: use tick, emphasis, ordering of the leaves, closure, carry-over, supersession."@en,
+    rdfs:comment "Assigns to a mark on a page (crm:E37_Mark) its function in the genesis: tick marking use, emphasis, ordering of the folios, closure, carry-over, supersession."@en,
         "Assegna a un segno sulla carta (crm:E37_Mark) la sua funzione nella genesi: spunta d'uso, evidenziazione, ordinamento delle carte, chiusura, riporto, superamento."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1091,7 +1103,7 @@ rtfo:MarkFunctionAssignment a owl:Class ;
             owl:allValuesFrom crm:E55_Type ;
             owl:onProperty rtfo:hasObject ],
         rtfo:InterpretativeRelation ;
-    skos:definition "Assigns to a mark on a page (crm:E37_Mark) its function in the genesis: use tick, emphasis, ordering of the leaves, closure, carry-over, supersession."@en,
+    skos:definition "Assigns to a mark on a page (crm:E37_Mark) its function in the genesis: tick marking use, emphasis, ordering of the folios, closure, carry-over, supersession."@en,
         "Assegna a un segno sulla carta (crm:E37_Mark) la sua funzione nella genesi: spunta d'uso, evidenziazione, ordinamento delle carte, chiusura, riporto, superamento."@it .
 
 rtfo:NarrativeModificationType a owl:Class ;
@@ -1364,13 +1376,13 @@ rtfo:includesTransformation a owl:ObjectProperty ;
 rtfo:isAnnotatedIn a owl:ObjectProperty ;
     rdfs:label "is written on"@en,
         "è annotato in"@it ;
-    rdfs:comment "Leaf on which the material is written."@en,
+    rdfs:comment "Folio on which the material is written."@en,
         "Carta su cui il materiale è scritto."@it ;
     rdfs:domain crm:E90_Symbolic_Object ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range rtfo:Page ;
     rdfs:subPropertyOf crm:P128i_is_carried_by ;
-    skos:definition "Leaf on which the material is written."@en,
+    skos:definition "Folio on which the material is written."@en,
         "Carta su cui il materiale è scritto."@it .
 
 rtfo:isAvantTextOf a owl:ObjectProperty ;
@@ -1557,7 +1569,7 @@ rtfo:GeneticWork a owl:Class ;
         "Progetto di scrittura in formazione: insieme dei frammenti che il critico riconduce a un'opera, compiuta o no."@it .
 
 rtfo:Organization a owl:Class ;
-    rdfs:label "Organization"@en,
+    rdfs:label "Organisation"@en,
         "Organizzazione"@it ;
     rdfs:comment "Collective body."@en,
         "Ente collettivo."@it ;
@@ -1651,13 +1663,13 @@ rtfo:isPhysicalPartOf a owl:ObjectProperty,
         owl:TransitiveProperty ;
     rdfs:label "is physical part of"@en,
         "è parte fisica di"@it ;
-    rdfs:comment "Leaf that is part of a manuscript or typescript."@en,
+    rdfs:comment "Folio that is part of a manuscript or typescript."@en,
         "Carta parte di un manoscritto o dattiloscritto."@it ;
     rdfs:domain crm:E18_Physical_Thing ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range crm:E18_Physical_Thing ;
     rdfs:subPropertyOf crm:P46i_forms_part_of ;
-    skos:definition "Leaf that is part of a manuscript or typescript."@en,
+    skos:definition "Folio that is part of a manuscript or typescript."@en,
         "Carta parte di un manoscritto o dattiloscritto."@it .
 
 rtfo:isTextualPartOf a owl:ObjectProperty,
@@ -1676,11 +1688,11 @@ rtfo:isTextualPartOf a owl:ObjectProperty,
 rtfo:AuthorialPreparatoryMaterial a owl:Class ;
     rdfs:label "Authorial preparatory material"@en,
         "Materiale preparatorio d'autore"@it ;
-    rdfs:comment "Material written by the author to prepare the work: notes, plans, drafts, marks on the leaf. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial."@en,
+    rdfs:comment "Material written by the author to prepare the work: notes, plans, drafts, marks on the folio. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial."@en,
         "Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il suo ruolo nell'avantesto di un'opera (endogenetico, esogenetico, biografico…) è un'attribuzione (rtfo:GeneticRoleAssignment). Nella v1.0: AvantTextualMaterial."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf rtfo:GeneticExpression ;
-    skos:definition "Material written by the author to prepare the work: notes, plans, drafts, marks on the leaf. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial."@en,
+    skos:definition "Material written by the author to prepare the work: notes, plans, drafts, marks on the folio. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial."@en,
         "Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il suo ruolo nell'avantesto di un'opera (endogenetico, esogenetico, biografico…) è un'attribuzione (rtfo:GeneticRoleAssignment). Nella v1.0: AvantTextualMaterial."@it .
 
 rtfo:CriticalSource a owl:Class ;
@@ -1796,13 +1808,13 @@ rtfo:GeneticOperation a owl:Class ;
         "Atto di scrittura o di invenzione che trasforma un materiale in un altro; il tipo viene dal vocabolario rtfo-op."@it .
 
 rtfo:Page a owl:Class ;
-    rdfs:label "Leaf"@en,
+    rdfs:label "Folio"@en,
         "Carta"@it ;
-    rdfs:comment "Single leaf of a manuscript or typescript, physical part of its carrier (P46). The side is given with rtfo:hasPageSide."@en,
+    rdfs:comment "Single folio of a manuscript or typescript, physical part of its carrier (P46). The side is given with rtfo:hasPageSide."@en,
         "Singola carta di un manoscritto o dattiloscritto, parte fisica del supporto (P46). Il lato è indicato con rtfo:hasPageSide."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf crm:E22_Human-Made_Object ;
-    skos:definition "Single leaf of a manuscript or typescript, physical part of its carrier (P46). The side is given with rtfo:hasPageSide."@en,
+    skos:definition "Single folio of a manuscript or typescript, physical part of its carrier (P46). The side is given with rtfo:hasPageSide."@en,
         "Singola carta di un manoscritto o dattiloscritto, parte fisica del supporto (P46). Il lato è indicato con rtfo:hasPageSide."@it .
 
 rtfo:Attribution a owl:Class ;
@@ -1840,7 +1852,7 @@ rtfo:GeneticExpression a owl:Class ;
         "Espressione intermedia e provvisoria prodotta durante la genesi (appunto, abbozzo, scaletta). Sottoclasse di F2: LRMoo ammette espressioni incomplete; lo statuto di avantesto non è una classe ma un'attribuzione (rtfo:GeneticRoleAssignment)."@it .
 
 rtfo:LiteraryProjectMaterial a owl:Class ;
-    rdfs:label "Literary project material"@en,
+    rdfs:label "Planning material"@en,
         "Materiale progettuale"@it ;
     rdfs:comment "Note for the planning of the work."@en,
         "Appunto di progettazione dell'opera."@it ;
@@ -1962,11 +1974,11 @@ rtfo:InterpretativeRelation a owl:Class ;
 rtfo:PhysicalSupport a owl:Class ;
     rdfs:label "Physical support"@en,
         "Supporto fisico"@it ;
-    rdfs:comment "Material object that carries authorial text (manuscript, typescript, leaf). Unique copy: LRMoo item and RiC-O instantiation."@en,
+    rdfs:comment "Material object that carries authorial text (manuscript, typescript, folio). Unique copy: LRMoo item and RiC-O instantiation."@en,
         "Oggetto materiale che porta testo d'autore (manoscritto, dattiloscritto, carta). Esemplare unico: item LRMoo e istanziazione RiC-O."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf lrmoo:F5_Item ;
-    skos:definition "Material object that carries authorial text (manuscript, typescript, leaf). Unique copy: LRMoo item and RiC-O instantiation."@en,
+    skos:definition "Material object that carries authorial text (manuscript, typescript, folio). Unique copy: LRMoo item and RiC-O instantiation."@en,
         "Oggetto materiale che porta testo d'autore (manoscritto, dattiloscritto, carta). Esemplare unico: item LRMoo e istanziazione RiC-O."@it .
 
 rtfo:hasObject a owl:FunctionalProperty,
@@ -1997,8 +2009,8 @@ rtfo:hasSubject a owl:FunctionalProperty,
     dcterms:bibliographicCitation "Arena, G. (2025). Avant-Texts, Characters and Factoids: Interpreting the Genesis of La luna e i falò Through an Ontology. Humanities, 14(8), 162. https://doi.org/10.3390/h14080162" ;
     dcterms:created "2024-06-01"^^xsd:date ;
     dcterms:creator <https://orcid.org/0009-0004-7190-0134> ;
-    dcterms:description "Ontology for the genesis of literary works: textual and biographical avant-text, genetic operations, transposition from the real to the fictional, and signed attributions (factoids). It extends CIDOC CRM 7.1.3 and LRMoo 1.1.1, uses the Critical Apparatus Ontology (Giovannetti 2019) for the genetic apparatus, and is aligned in separate modules to RiC-O 1.1, PROV-O, GENO and GOLEM. Case study: Cesare Pavese, La luna e i falò (1950)."@en,
-        "Ontologia per la genesi delle opere letterarie: avantesto testuale e biografico, operazioni genetiche, trasposizione dal reale al finzionale, attribuzioni firmate (factoid). Estende CIDOC CRM 7.1.3 e LRMoo 1.1.1, usa la Critical Apparatus Ontology (Giovannetti 2019) per l'apparato genetico ed è allineata, in moduli separati, a RiC-O 1.1, PROV-O, GENO e GOLEM. Caso di studio: Cesare Pavese, La luna e i falò (1950)."@it ;
+    dcterms:description "Ontology for the genesis of literary works: textual and biographical avant-text, genetic operations, transposition from the real to the fictional, and signed attributions (factoids). It extends CIDOC CRM 7.1.3 and LRMoo 1.1.1, uses the Critical Apparatus Ontology (Giovannetti 2019) for the genetic apparatus, and is aligned in separate modules to RiC-O 1.1, PROV-O and GENO. Case study: Cesare Pavese, La luna e i falò (1950)."@en,
+        "Ontologia per la genesi delle opere letterarie: avantesto testuale e biografico, operazioni genetiche, trasposizione dal reale al finzionale, attribuzioni firmate (factoid). Estende CIDOC CRM 7.1.3 e LRMoo 1.1.1, usa la Critical Apparatus Ontology (Giovannetti 2019) per l'apparato genetico ed è allineata, in moduli separati, a RiC-O 1.1, PROV-O e GENO. Caso di studio: Cesare Pavese, La luna e i falò (1950)."@it ;
     dcterms:hasPart <https://w3id.org/rtfo/align/cao>,
         <https://w3id.org/rtfo/align/geno>,
         <https://w3id.org/rtfo/align/prov>,
@@ -2017,15 +2029,18 @@ rtfo:hasSubject a owl:FunctionalProperty,
         "Ontologia Real-To-Fictional (RTFO)"@it ;
     vann:preferredNamespacePrefix "rtfo" ;
     vann:preferredNamespaceUri "https://w3id.org/rtfo/ontology#" ;
-    rdfs:comment "Gli identificativi dei termini (https://w3id.org/rtfo/ontology#…) restano stabili fra le versioni; ogni versione ha un proprio versionIRI (https://w3id.org/rtfo/ontology/<versione>)."@it ;
+    rdfs:comment "Two files are the entry points: rtfo-struttura.owl (the structure only: classes, properties, axioms, vocabularies, apparatus module, with CIDOC CRM and LRMoo included) and rtfo-completo.ttl (the structure and all the population: data, apparatus, mentions and the inferences of rules R0–R7)."@en,
+        "Due file sono i punti d'ingresso: rtfo-struttura.owl (solo la struttura: classi, proprietà, assiomi, vocabolari, modulo dell'apparato, con CIDOC CRM e LRMoo inclusi) e rtfo-completo.ttl (la struttura e tutto il popolamento: dati, apparato, menzioni e inferenze delle regole R0–R7)."@it,
+        "Term identifiers (https://w3id.org/rtfo/ontology#…) are stable across versions; each version has its own versionIRI (https://w3id.org/rtfo/ontology/<version>)."@en,
+        "Gli identificativi dei termini (https://w3id.org/rtfo/ontology#…) restano stabili fra le versioni; ogni versione ha un proprio versionIRI (https://w3id.org/rtfo/ontology/<versione>)."@it ;
     rdfs:seeAlso <https://github.com/giu-arena/RTFO> ;
     owl:imports lrmoo:,
         crm: ;
-    owl:priorVersion <https://w3id.org/rtfo/ontology/1.0> ;
-    owl:versionIRI <https://w3id.org/rtfo/ontology/1.1.0> ;
-    owl:versionInfo "1.1.0" ;
-    skos:editorialNote "The OWL axioms (restrictions, disjointness, functional and transitive properties) describe the model and let a reasoner find inconsistencies; data completeness is checked with the SHACL shapes (rtfo-shapes.ttl), because in OWL missing data is not an error (open-world assumption). The disjointness of LRMoo F1, F2, F3 and F5 is an RTFO axiom: LRMoo 1.1.1 states it in its definitions but does not declare it in OWL."@en,
-        "Gli assiomi OWL (restrizioni, disgiunzioni, proprietà funzionali e transitive) descrivono il modello e permettono al reasoner di trovare incoerenze; la completezza dei dati si controlla con le forme SHACL (rtfo-shapes.ttl), perché in OWL un dato mancante non è un errore (ipotesi del mondo aperto). La disgiunzione fra F1, F2, F3 ed F5 di LRMoo è un assioma di RTFO: LRMoo 1.1.1 la dà nelle definizioni ma non la dichiara in OWL."@it ;
+    owl:priorVersion <https://w3id.org/rtfo/ontology/1.1.0> ;
+    owl:versionIRI <https://w3id.org/rtfo/ontology/1.1.1> ;
+    owl:versionInfo "1.1.1" ;
+    skos:editorialNote "The OWL axioms (restrictions, disjointness, functional and transitive properties) describe the model and let a reasoner find inconsistencies; data completeness is checked with the SHACL shapes (rtfo-shapes.ttl), because in OWL missing data is not an error (open-world assumption). RTFO adds no axiom to imported terms: the separation of the LRMoo levels (work, expression, manifestation, item) is expressed by disjointness between RTFO classes and checked on the data by the shapes rs:WEMI_F1, rs:WEMI_F2 and rs:WEMI_F3."@en,
+        "Gli assiomi OWL (restrizioni, disgiunzioni, proprietà funzionali e transitive) descrivono il modello e permettono al reasoner di trovare incoerenze; la completezza dei dati si controlla con le forme SHACL (rtfo-shapes.ttl), perché in OWL un dato mancante non è un errore (ipotesi del mondo aperto). RTFO non aggiunge assiomi ai termini importati: la separazione dei livelli di LRMoo (opera, espressione, manifestazione, item) è espressa da disgiunzioni fra classi RTFO e controllata sui dati dalle forme rs:WEMI_F1, rs:WEMI_F2 e rs:WEMI_F3."@it ;
     skos:historyNote "Version 1.0 (2025) had the provisional Protégé IRI http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology; the file is rtfo_ontology/rtfo_v1.0_abox.owl in tag v1.0 of the repository."@en,
         "La versione 1.0 (2025) aveva l'IRI provvisorio di Protégé http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology; il file è rtfo_ontology/rtfo_v1.0_abox.owl nel tag v1.0 del repository."@it .
 

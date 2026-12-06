@@ -336,7 +336,7 @@
 <https://w3id.org/rtfo/align/v1.0> a owl:Ontology ;
     dcterms:description "Each RTFO 1.0 term (http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#) is linked with dcterms:isReplacedBy to the RTFO 1.1 term with the same meaning. Terms without a successor are listed with a skos:changeNote."@en ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:title "RTFO 1.0 → 1.1 term mapping"@en ;
-    owl:versionInfo "1.1.0" .
+    owl:versionInfo "1.1.1" .
 

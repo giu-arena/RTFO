@@ -175,15 +175,15 @@ op:transmotivation a crm:E55_Type,
 
 <https://w3id.org/rtfo/vocab> a owl:Ontology ;
     dcterms:creator "Giuseppe Arena" ;
-    dcterms:description "SKOS concept schemes used by RTFO: operations on fictional entities and on the text, interpretation criteria, genetic roles of documents, reading causes."@en,
-        "Schemi di concetti SKOS usati da RTFO: operazioni sulle entità finzionali e sul testo, criteri dell'interpretazione, ruoli genetici dei documenti, cause delle lezioni."@it ;
+    dcterms:description "SKOS concept schemes used by RTFO: operations on fictional entities and on the text, narratological categories, interpretation criteria, genetic roles of documents, reading types and causes."@en,
+        "Schemi di concetti SKOS usati da RTFO: operazioni sulle entità finzionali e sul testo, categorie narratologiche, criteri dell'interpretazione, ruoli genetici dei documenti, tipi e cause delle lezioni."@it ;
     dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:title "RTFO controlled vocabularies"@en,
         "RTFO — vocabolari controllati"@it ;
-    owl:versionIRI <https://w3id.org/rtfo/vocab/1.1.0> ;
-    owl:versionInfo "1.1.0" .
+    owl:versionIRI <https://w3id.org/rtfo/vocab/1.1.1> ;
+    owl:versionInfo "1.1.1" .
 
 op:transfer a crm:E55_Type,
         skos:Concept ;

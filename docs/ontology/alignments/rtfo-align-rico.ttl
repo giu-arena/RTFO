@@ -13,12 +13,12 @@ crm:E78_Curated_Holding skos:closeMatch rico:RecordSet .
     dcterms:description "Archival alignment of RTFO to Records in Contexts (RiC-O 1.1). Loaded only when needed; the RTFO core imports CIDOC CRM and LRMoo only."@en ;
     dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-18"^^xsd:date ;
+    dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:title "RTFO — RiC-O alignment"@en,
         "RTFO — allineamento a RiC-O"@it ;
     owl:imports <https://w3id.org/rtfo/ontology>,
         <https://www.ica.org/standards/RiC/ontology> ;
-    owl:versionInfo "1.1.0" .
+    owl:versionInfo "1.1.1" .
 
 rtfo:Archive rdfs:subClassOf rico:CorporateBody .
 

@@ -1,7 +1,6 @@
 @prefix cao: <https://w3id.org/cao/> .
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -63,8 +62,8 @@ cao:isWitnessedBy a owl:ObjectProperty ;
         "è attestata da"@it ;
     rdfs:domain cao:Reading ;
     rdfs:isDefinedBy <https://w3id.org/cao> ;
-    rdfs:range lrmoo:F2_Expression ;
-    skos:scopeNote "In RTFO il codominio è il testo (lrmoo:F2_Expression) del testimone: manoscritto A, dattiloscritto dA, edizione a stampa."@it .
+    skos:scopeNote "In RTFO the witness is the text (lrmoo:F2_Expression) of manuscript A, typescript dA or a printed edition. CAO 0.9 gives FRBRoo F2 as range; RTFO does not restate the range and checks lrmoo:F2_Expression with SHACL (rs:ReadingShape)."@en,
+        "In RTFO il testimone è il testo (lrmoo:F2_Expression) del manoscritto A, del dattiloscritto dA o di un'edizione a stampa. CAO 0.9 dà come codominio F2 di FRBRoo; RTFO non ripete il codominio e controlla lrmoo:F2_Expression con SHACL (rs:ReadingShape)."@it .
 
 cao:omission a cao:ReadingType ;
     rdfs:label "omission"@en,
@@ -104,14 +103,14 @@ rtfo:inferredExSilentio a owl:DatatypeProperty ;
         "Vero se Grasso non cita il testimone e la lezione è ricavata dai suoi criteri (il testimone ha la lezione del testo)."@it .
 
 rtfo:isOnPage a owl:ObjectProperty ;
-    rdfs:label "is on page"@en,
+    rdfs:label "is on folio"@en,
         "sta sulla carta"@it ;
-    rdfs:comment "Leaf of manuscript A on which the place of the entry is found."@en,
+    rdfs:comment "Folio of manuscript A on which the place of the entry is found."@en,
         "Carta del manoscritto A su cui si trova il luogo della voce."@it ;
     rdfs:domain rtfo:ApparatusEntry ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range rtfo:Page ;
-    skos:definition "Leaf of manuscript A on which the place of the entry is found."@en,
+    skos:definition "Folio of manuscript A on which the place of the entry is found."@en,
         "Carta del manoscritto A su cui si trova il luogo della voce."@it .
 
 rtfo:phaseLabel a owl:DatatypeProperty ;
@@ -129,19 +128,19 @@ rtfo:phaseLabel a owl:DatatypeProperty ;
     rdfs:label "RTFO — modulo apparato critico (CAO)"@it ;
     dcterms:bibliographicCitation "Giovannetti, F. (2019). The Critical Apparatus Ontology (CAO), version 0.9. https://w3id.org/cao/" ;
     dcterms:creator "Giuseppe Arena" ;
-    dcterms:description "Critical Apparatus Ontology terms used by RTFO, with their IRIs and original axioms, without importing CAO: the apparatus entries of the critical edition become variation units with one reading per witness and phase."@en,
-        "Termini della Critical Apparatus Ontology usati da RTFO, con i loro IRI e i loro assiomi originali, senza importare CAO: le voci d'apparato dell'edizione critica diventano unità di variazione con una lezione per testimone e per fase."@it ;
+    dcterms:description "Critical Apparatus Ontology terms used by RTFO, with their IRIs and a subset of their original axioms (CAO 0.9), without importing CAO and without adding axioms to them: the apparatus entries of the critical edition become variation units with one reading per witness and phase. Cardinalities and the witness range are checked with SHACL."@en,
+        "Termini della Critical Apparatus Ontology usati da RTFO, con i loro IRI e un sottoinsieme dei loro assiomi originali (CAO 0.9), senza importare CAO e senza aggiungervi assiomi: le voci d'apparato dell'edizione critica diventano unità di variazione con una lezione per testimone e per fase. Cardinalità e codominio del testimone si controllano con SHACL."@it ;
     dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:references <https://w3id.org/cao> ;
     dcterms:source <https://fgiovannetti.github.io/cao/> ;
     dcterms:title "RTFO — critical apparatus module (CAO)"@en ;
     rdfs:seeAlso <https://fgiovannetti.github.io/cao/> ;
     owl:imports <https://w3id.org/rtfo/ontology>,
         <https://w3id.org/rtfo/vocab> ;
-    owl:versionIRI <https://w3id.org/rtfo/ontology/cao/1.1.0> ;
-    owl:versionInfo "1.1.0" .
+    owl:versionIRI <https://w3id.org/rtfo/ontology/cao/1.1.1> ;
+    owl:versionInfo "1.1.1" .
 
 cao:BaseReading a owl:Class ;
     rdfs:label "base reading"@en,

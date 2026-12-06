@@ -55,7 +55,8 @@ cao:deletion skos:inScheme op:textual .
 cao:transposition skos:inScheme op:textual .
 
 crit:contemporaryDocument a hico:InterpretationCriterion,
-        skos:Concept ;
+        skos:Concept,
+        <https://w3id.org/rtfo/ontology#InterpretationCriterion> ;
     skos:definition "The attribution rests on a document from the time of writing (1949–1950) that documents it without stating it verbatim."@en,
         "L'attribuzione si fonda su un documento del tempo della stesura (1949–1950) che non la dichiara alla lettera ma la documenta."@it ;
     skos:inScheme crit: ;
@@ -64,7 +65,8 @@ crit:contemporaryDocument a hico:InterpretationCriterion,
     skos:topConceptOf crit: .
 
 crit:criticalInterpretation a hico:InterpretationCriterion,
-        skos:Concept ;
+        skos:Concept,
+        <https://w3id.org/rtfo/ontology#InterpretationCriterion> ;
     skos:definition "The attribution is the scholar's inference or conjecture from comparing the sources."@en,
         "L'attribuzione è un'inferenza o una congettura dello studioso dal confronto delle fonti."@it ;
     skos:inScheme crit: ;
@@ -73,7 +75,8 @@ crit:criticalInterpretation a hico:InterpretationCriterion,
     skos:topConceptOf crit: .
 
 crit:laterTestimony a hico:InterpretationCriterion,
-        skos:Concept ;
+        skos:Concept,
+        <https://w3id.org/rtfo/ontology#InterpretationCriterion> ;
     skos:definition "The attribution rests on a testimony given after 1950 (memoirs, interviews, biographies)."@en,
         "L'attribuzione si fonda su una testimonianza resa dopo il 1950 (ricordi, interviste, biografie)."@it ;
     skos:inScheme crit: ;
@@ -82,7 +85,8 @@ crit:laterTestimony a hico:InterpretationCriterion,
     skos:topConceptOf crit: .
 
 crit:statedInSource a hico:InterpretationCriterion,
-        skos:Concept ;
+        skos:Concept,
+        <https://w3id.org/rtfo/ontology#InterpretationCriterion> ;
     skos:definition "The source explicitly says what the attribution states (the text of the novel, a note, a letter)."@en,
         "La fonte dice esplicitamente ciò che l'attribuzione afferma (il testo del romanzo, un appunto, una lettera)."@it ;
     skos:inScheme crit: ;
@@ -171,15 +175,15 @@ op:transmotivation a crm:E55_Type,
 
 <https://w3id.org/rtfo/vocab> a owl:Ontology ;
     dcterms:creator "Giuseppe Arena" ;
-    dcterms:description "SKOS concept schemes used by RTFO: operations on fictional entities and on the text, interpretation criteria, genetic roles of documents, reading causes."@en,
-        "Schemi di concetti SKOS usati da RTFO: operazioni sulle entità finzionali e sul testo, criteri dell'interpretazione, ruoli genetici dei documenti, cause delle lezioni."@it ;
+    dcterms:description "SKOS concept schemes used by RTFO: operations on fictional entities and on the text, narratological categories, interpretation criteria, genetic roles of documents, reading types and causes."@en,
+        "Schemi di concetti SKOS usati da RTFO: operazioni sulle entità finzionali e sul testo, categorie narratologiche, criteri dell'interpretazione, ruoli genetici dei documenti, tipi e cause delle lezioni."@it ;
     dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:title "RTFO controlled vocabularies"@en,
         "RTFO — vocabolari controllati"@it ;
-    owl:versionIRI <https://w3id.org/rtfo/vocab/1.1.0> ;
-    owl:versionInfo "1.1.0" .
+    owl:versionIRI <https://w3id.org/rtfo/vocab/1.1.1> ;
+    owl:versionInfo "1.1.1" .
 
 op:transfer a crm:E55_Type,
         skos:Concept ;

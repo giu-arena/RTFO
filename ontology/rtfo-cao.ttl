@@ -103,14 +103,14 @@ rtfo:inferredExSilentio a owl:DatatypeProperty ;
         "Vero se Grasso non cita il testimone e la lezione è ricavata dai suoi criteri (il testimone ha la lezione del testo)."@it .
 
 rtfo:isOnPage a owl:ObjectProperty ;
-    rdfs:label "is on page"@en,
+    rdfs:label "is on folio"@en,
         "sta sulla carta"@it ;
-    rdfs:comment "Leaf of manuscript A on which the place of the entry is found."@en,
+    rdfs:comment "Folio of manuscript A on which the place of the entry is found."@en,
         "Carta del manoscritto A su cui si trova il luogo della voce."@it ;
     rdfs:domain rtfo:ApparatusEntry ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range rtfo:Page ;
-    skos:definition "Leaf of manuscript A on which the place of the entry is found."@en,
+    skos:definition "Folio of manuscript A on which the place of the entry is found."@en,
         "Carta del manoscritto A su cui si trova il luogo della voce."@it .
 
 rtfo:phaseLabel a owl:DatatypeProperty ;
@@ -139,8 +139,8 @@ rtfo:phaseLabel a owl:DatatypeProperty ;
     rdfs:seeAlso <https://fgiovannetti.github.io/cao/> ;
     owl:imports <https://w3id.org/rtfo/ontology>,
         <https://w3id.org/rtfo/vocab> ;
-    owl:versionIRI <https://w3id.org/rtfo/ontology/cao/1.1.0> ;
-    owl:versionInfo "1.1.0" .
+    owl:versionIRI <https://w3id.org/rtfo/ontology/cao/1.1.1> ;
+    owl:versionInfo "1.1.1" .
 
 cao:BaseReading a owl:Class ;
     rdfs:label "base reading"@en,

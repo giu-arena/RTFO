@@ -409,7 +409,15 @@
     "https://schema.org/description": [
       {
         "@language": "en",
-        "@value": "Ontology for the genesis of literary works: textual and biographical avant-text, genetic operations, transposition from the real to the fictional, and signed attributions (factoids). It extends CIDOC CRM 7.1.3 and LRMoo 1.1.1, uses the Critical Apparatus Ontology (Giovannetti 2019) for the genetic apparatus, and is aligned in separate modules to RiC-O 1.1, PROV-O, GENO and GOLEM. Case study: Cesare Pavese, La luna e i falò (1950)."
+        "@value": "Ontology for the genesis of literary works: textual and biographical avant-text, genetic operations, transposition from the real to the fictional, and signed attributions (factoids). It extends CIDOC CRM 7.1.3 and LRMoo 1.1.1, uses the Critical Apparatus Ontology (Giovannetti 2019) for the genetic apparatus, and is aligned in separate modules to RiC-O 1.1, PROV-O and GENO. Case study: Cesare Pavese, La luna e i falò (1950)."
+      },
+      {
+        "@language": "en",
+        "@value": "Term identifiers (https://w3id.org/rtfo/ontology#…) are stable across versions; each version has its own versionIRI (https://w3id.org/rtfo/ontology/<version>)."
+      },
+      {
+        "@language": "en",
+        "@value": "Two files are the entry points: rtfo-struttura.owl (the structure only: classes, properties, axioms, vocabularies, apparatus module, with CIDOC CRM and LRMoo included) and rtfo-completo.ttl (the structure and all the population: data, apparatus, mentions and the inferences of rules R0–R7)."
       }
     ],
     "https://schema.org/license": [
@@ -488,21 +496,21 @@
               <a class="hover_property" href="http://www.w3.org/2002/07/owl#versionIRI" title="The property that identifies the version IRI of an ontology. Defined in The OWL 2 Schema vocabulary (OWL 2)">Version Iri</a>
             </dt>
             <dd>
-              <a href="https://w3id.org/rtfo/ontology/1.1.0">https://w3id.org/rtfo/ontology/1.1.0</a>
+              <a href="https://w3id.org/rtfo/ontology/1.1.1">https://w3id.org/rtfo/ontology/1.1.1</a>
             </dd>
           </div>
           <div>
             <dt>
               <a class="hover_property" href="http://www.w3.org/2002/07/owl#versionInfo" title="The annotation property that provides version information for an ontology or another OWL construct. Defined in The OWL 2 Schema vocabulary (OWL 2)">Version Info</a>
             </dt>
-            <dd><p>1.1.0</p></dd>
+            <dd><p>1.1.1</p></dd>
           </div>
           <div>
             <dt>
               <a class="hover_property" href="http://www.w3.org/2002/07/owl#priorVersion" title="The annotation property that indicates the predecessor ontology of a given ontology. Defined in The OWL 2 Schema vocabulary (OWL 2)">Prior Version</a>
             </dt>
             <dd>
-              <a href="https://w3id.org/rtfo/ontology/1.0">https://w3id.org/rtfo/ontology/1.0</a>
+              <a href="https://w3id.org/rtfo/ontology/1.1.0">https://w3id.org/rtfo/ontology/1.1.0</a>
             </dd>
           </div>
           <div>
@@ -537,7 +545,13 @@
             <dt>
               <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
             </dt>
-            <dd><p>Ontology for the genesis of literary works: textual and biographical avant-text, genetic operations, transposition from the real to the fictional, and signed attributions (factoids). It extends CIDOC CRM 7.1.3 and LRMoo 1.1.1, uses the Critical Apparatus Ontology (Giovannetti 2019) for the genetic apparatus, and is aligned in separate modules to RiC-O 1.1, PROV-O, GENO and GOLEM. Case study: Cesare Pavese, La luna e i falò (1950).</p></dd>
+            <dd>
+              <ul class="pylodelitlist">
+                <li><p>Ontology for the genesis of literary works: textual and biographical avant-text, genetic operations, transposition from the real to the fictional, and signed attributions (factoids). It extends CIDOC CRM 7.1.3 and LRMoo 1.1.1, uses the Critical Apparatus Ontology (Giovannetti 2019) for the genetic apparatus, and is aligned in separate modules to RiC-O 1.1, PROV-O and GENO. Case study: Cesare Pavese, La luna e i falò (1950).</p></li>
+                <li><p>Term identifiers (https://w3id.org/rtfo/ontology#…) are stable across versions; each version has its own versionIRI (https://w3id.org/rtfo/ontology/<version>).</p></li>
+                <li><p>Two files are the entry points: rtfo-struttura.owl (the structure only: classes, properties, axioms, vocabularies, apparatus module, with CIDOC CRM and LRMoo included) and rtfo-completo.ttl (the structure and all the population: data, apparatus, mentions and the inferences of rules R0–R7).</p></li>
+              </ul>
+            </dd>
           </div>
           <div>
             <dt>
@@ -621,7 +635,7 @@
             <dt>
               <a class="hover_property" href="http://www.w3.org/2004/02/skos/core#editorialNote" title="A note for an editor, translator or maintainer of the vocabulary. Defined in None">Editorial Note</a>
             </dt>
-            <dd><p>The OWL axioms (restrictions, disjointness, functional and transitive properties) describe the model and let a reasoner find inconsistencies; data completeness is checked with the SHACL shapes (rtfo-shapes.ttl), because in OWL missing data is not an error (open-world assumption). The disjointness of LRMoo F1, F2, F3 and F5 is an RTFO axiom: LRMoo 1.1.1 states it in its definitions but does not declare it in OWL.</p></dd>
+            <dd><p>The OWL axioms (restrictions, disjointness, functional and transitive properties) describe the model and let a reasoner find inconsistencies; data completeness is checked with the SHACL shapes (rtfo-shapes.ttl), because in OWL missing data is not an error (open-world assumption). RTFO adds no axiom to imported terms: the separation of the LRMoo levels (work, expression, manifestation, item) is expressed by disjointness between RTFO classes and checked on the data by the shapes rs:WEMI_F1, rs:WEMI_F2 and rs:WEMI_F3.</p></dd>
           </div>
         </dl>
       </div>
@@ -751,7 +765,7 @@
                       <a href="#FictionalBuilding">Fictional building</a>
                     </li>
                     <li>
-                      <a href="#FictionalLandscape">Fictional landscape</a>
+                      <a href="#FictionalLandscape">Fictional natural place</a>
                     </li>
                     <li>
                       <a href="#FictionalCity">Fictional town</a>
@@ -764,6 +778,9 @@
               <a href="#FictionalEntityCreation">Fictional entity creation</a>
             </li>
             <li>
+              <a href="#Page">Folio</a>
+            </li>
+            <li>
               <a href="#GeneticExpression">Genetic expression</a>
               <ul class="hierarchy">
                 <li>
@@ -773,7 +790,7 @@
                       <a href="#Draft">Draft</a>
                     </li>
                     <li>
-                      <a href="#LiteraryProjectMaterial">Literary project material</a>
+                      <a href="#LiteraryProjectMaterial">Planning material</a>
                       <ul class="hierarchy">
                         <li>
                           <a href="#ChapterPlan">Chapter plan</a>
@@ -839,9 +856,6 @@
               <a href="#IntertextualityType">Intertextuality type</a>
             </li>
             <li>
-              <a href="#Page">Leaf</a>
-            </li>
-            <li>
               <a href="#LiteraryWork">Literary work</a>
               <ul class="hierarchy">
                 <li>
@@ -870,7 +884,7 @@
               </ul>
             </li>
             <li>
-              <a href="#Organization">Organization</a>
+              <a href="#Organization">Organisation</a>
               <ul class="hierarchy">
                 <li>
                   <a href="#Archive">Archive</a>
@@ -918,7 +932,7 @@
                   <a href="#RealBuilding">Building</a>
                 </li>
                 <li>
-                  <a href="#RealLandscape">Landscape place</a>
+                  <a href="#RealLandscape">Natural place</a>
                 </li>
                 <li>
                   <a href="#RealCity">Town</a>
@@ -1088,7 +1102,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#Organization">Organization</a>
+                  <a href="#Organization">Organisation</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -1274,7 +1288,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Material written by the author to prepare the work: notes, plans, drafts, marks on the leaf. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial.</p></td>
+              <td><p>Material written by the author to prepare the work: notes, plans, drafts, marks on the folio. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial.</p></td>
             </tr>
             <tr>
               <th>
@@ -1301,7 +1315,7 @@
                   </li>
                   <li>
                     <span>
-                      <a href="#LiteraryProjectMaterial">Literary project material</a>
+                      <a href="#LiteraryProjectMaterial">Planning material</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -1552,7 +1566,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#LiteraryProjectMaterial">Literary project material</a>
+                  <a href="#LiteraryProjectMaterial">Planning material</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -2218,7 +2232,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Drawing on a working leaf.</p></td>
+              <td><p>Drawing on a working folio.</p></td>
             </tr>
             <tr>
               <th>
@@ -2386,7 +2400,7 @@
                       <span class="cardinality">only</span>
                       <span>
                         <span>
-                          <a href="nc312e7e22dde467082284b543e718936b47">nc312e7e22dde467082284b543e718936b47</a>
+                          <a href="nb954e566872c42c88b002ec5ade4f093b50">nb954e566872c42c88b002ec5ade4f093b50</a>
                           <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                         </span>
                       </span>
@@ -2798,7 +2812,7 @@
           </table>
         </div>
         <div class="property entity" id="FictionalLandscape">
-          <h3>Fictional landscape
+          <h3>Fictional natural place
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
           <table>
@@ -2902,7 +2916,7 @@
                   </li>
                   <li>
                     <span>
-                      <a href="#FictionalLandscape">Fictional landscape</a>
+                      <a href="#FictionalLandscape">Fictional natural place</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -3576,7 +3590,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="nc312e7e22dde467082284b543e718936b16">nc312e7e22dde467082284b543e718936b16</a>
+                              <a href="nb954e566872c42c88b002ec5ade4f093b19">nb954e566872c42c88b002ec5ade4f093b19</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -3595,7 +3609,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="nc312e7e22dde467082284b543e718936b20">nc312e7e22dde467082284b543e718936b20</a>
+                              <a href="nb954e566872c42c88b002ec5ade4f093b23">nb954e566872c42c88b002ec5ade4f093b23</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -3928,7 +3942,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#LiteraryProjectMaterial">Literary project material</a>
+                  <a href="#LiteraryProjectMaterial">Planning material</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -4042,7 +4056,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#LiteraryProjectMaterial">Literary project material</a>
+                  <a href="#LiteraryProjectMaterial">Planning material</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -4050,7 +4064,7 @@
           </table>
         </div>
         <div class="property entity" id="LiteraryProjectMaterial">
-          <h3>Literary project material
+          <h3>Planning material
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
           <table>
@@ -4157,7 +4171,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#LiteraryProjectMaterial">Literary project material</a>
+                  <a href="#LiteraryProjectMaterial">Planning material</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -4350,7 +4364,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Note in the margin of a leaf.</p></td>
+              <td><p>Note in the margin of a folio.</p></td>
             </tr>
             <tr>
               <th>
@@ -4388,7 +4402,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Assigns to a mark on a page (crm:E37_Mark) its function in the genesis: use tick, emphasis, ordering of the leaves, closure, carry-over, supersession.</p></td>
+              <td><p>Assigns to a mark on a page (crm:E37_Mark) its function in the genesis: tick marking use, emphasis, ordering of the folios, closure, carry-over, supersession.</p></td>
             </tr>
             <tr>
               <th>
@@ -4620,7 +4634,7 @@
           </table>
         </div>
         <div class="property entity" id="Organization">
-          <h3>Organization
+          <h3>Organisation
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
           <table>
@@ -4676,7 +4690,7 @@
           </table>
         </div>
         <div class="property entity" id="Page">
-          <h3>Leaf
+          <h3>Folio
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
           <table>
@@ -4698,7 +4712,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Single leaf of a manuscript or typescript, physical part of its carrier (P46). The side is given with rtfo:hasPageSide.</p></td>
+              <td><p>Single folio of a manuscript or typescript, physical part of its carrier (P46). The side is given with rtfo:hasPageSide.</p></td>
             </tr>
             <tr>
               <th>
@@ -4716,13 +4730,13 @@
                 <ul class="pylodelitlist">
                   <li>
                     <span>
-                      <a href="#hasPageNumber">has leaf number</a>
+                      <a href="#hasPageNumber">has folio number</a>
                       <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
                     </span>
                   </li>
                   <li>
                     <span>
-                      <a href="#hasPageSide">has side</a>
+                      <a href="#hasPageSide">has side (recto or verso)</a>
                       <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
                     </span>
                   </li>
@@ -4790,7 +4804,7 @@
                       <span class="cardinality">some</span>
                       <span>
                         <span>
-                          <a href="nc312e7e22dde467082284b543e718936b28">nc312e7e22dde467082284b543e718936b28</a>
+                          <a href="nb954e566872c42c88b002ec5ade4f093b31">nb954e566872c42c88b002ec5ade4f093b31</a>
                           <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                         </span>
                       </span>
@@ -4824,7 +4838,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Material object that carries authorial text (manuscript, typescript, leaf). Unique copy: LRMoo item and RiC-O instantiation.</p></td>
+              <td><p>Material object that carries authorial text (manuscript, typescript, folio). Unique copy: LRMoo item and RiC-O instantiation.</p></td>
             </tr>
             <tr>
               <th>
@@ -4985,7 +4999,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#Organization">Organization</a>
+                  <a href="#Organization">Organisation</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -5064,7 +5078,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Inhabited real place.</p></td>
+              <td><p>Real inhabited place (town or village).</p></td>
             </tr>
             <tr>
               <th>
@@ -5136,7 +5150,7 @@
           </table>
         </div>
         <div class="property entity" id="RealLandscape">
-          <h3>Landscape place
+          <h3>Natural place
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
           <table>
@@ -5261,7 +5275,7 @@
                   </li>
                   <li>
                     <span>
-                      <a href="#RealLandscape">Landscape place</a>
+                      <a href="#RealLandscape">Natural place</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -5466,7 +5480,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="nc312e7e22dde467082284b543e718936b32">nc312e7e22dde467082284b543e718936b32</a>
+                              <a href="nb954e566872c42c88b002ec5ade4f093b35">nb954e566872c42c88b002ec5ade4f093b35</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -5567,7 +5581,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#LiteraryProjectMaterial">Literary project material</a>
+                  <a href="#LiteraryProjectMaterial">Planning material</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -5703,7 +5717,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="nc312e7e22dde467082284b543e718936b39">nc312e7e22dde467082284b543e718936b39</a>
+                              <a href="nb954e566872c42c88b002ec5ade4f093b42">nb954e566872c42c88b002ec5ade4f093b42</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -6525,7 +6539,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="nc312e7e22dde467082284b543e718936b55">nc312e7e22dde467082284b543e718936b55</a>
+                              <a href="nb954e566872c42c88b002ec5ade4f093b58">nb954e566872c42c88b002ec5ade4f093b58</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -6659,7 +6673,7 @@
               <a href="#assignsRelationPropertyOfType">assigns property of type</a>
             </li>
             <li>
-              <a href="#inStage">belongs to text stage</a>
+              <a href="#inStage">belongs to textual stage</a>
             </li>
             <li>
               <a href="#carriedOutBy">carried out by</a>
@@ -8255,7 +8269,7 @@
           </table>
         </div>
         <div class="property entity" id="inStage">
-          <h3>belongs to text stage
+          <h3>belongs to textual stage
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -8284,7 +8298,15 @@
                 <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
               </th>
               <td>
-                <a href="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object">crm:E73_Information_Object</a>
+                <span>
+                  <a href="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object">crm:E73_Information_Object</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+                <span class="cardinality">or</span>
+                <span>
+                  <a href="http://www.cidoc-crm.org/cidoc-crm/E13_Attribute_Assignment">crm:E13_Attribute_Assignment</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
               </td>
             </tr>
             <tr>
@@ -8369,7 +8391,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Leaf on which the material is written.</p></td>
+              <td><p>Folio on which the material is written.</p></td>
             </tr>
             <tr>
               <th>
@@ -8393,7 +8415,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#Page">Leaf</a>
+                  <a href="#Page">Folio</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -8902,7 +8924,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Leaf that is part of a manuscript or typescript.</p></td>
+              <td><p>Folio that is part of a manuscript or typescript.</p></td>
             </tr>
             <tr>
               <th>
@@ -9876,7 +9898,7 @@
           </table>
         </div>
         <div class="property entity" id="hasPageNumber">
-          <h3>has leaf number
+          <h3>has folio number
             <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
           </h3>
           <table>
@@ -9898,7 +9920,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Number of the leaf.</p></td>
+              <td><p>Number of the folio.</p></td>
             </tr>
             <tr>
               <th>
@@ -9906,7 +9928,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#Page">Leaf</a>
+                  <a href="#Page">Folio</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -9922,7 +9944,7 @@
           </table>
         </div>
         <div class="property entity" id="hasPageSide">
-          <h3>has side
+          <h3>has side (recto or verso)
             <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
           </h3>
           <table>
@@ -9944,7 +9966,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>recto or verso.</p></td>
+              <td><p>Side of the folio: recto or verso.</p></td>
             </tr>
             <tr>
               <th>
@@ -9952,7 +9974,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#Page">Leaf</a>
+                  <a href="#Page">Folio</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -10135,6 +10157,49 @@
               </th>
               <td>
                 <a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="inferredbypersistence">
+          <h3>inferred by persistence
+            <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/rtfo/ontology#inferredByPersistence</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/rtfo/ontology">Real-To-Fictional Ontology (RTFO)</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>True for an attribution that rule R7 carries into a later genetic stage because no recorded operation changes it there (inertia); the attribution it comes from is given with prov:wasDerivedFrom and the stage with rtfo:inStage. Defeasible, closed-world inference.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
+              </th>
+              <td>
+                <a href="http://www.cidoc-crm.org/cidoc-crm/E13_Attribute_Assignment">crm:E13_Attribute_Assignment</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
+              </th>
+              <td>
+                <a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a>
               </td>
             </tr>
           </table>
@@ -10429,7 +10494,7 @@
           </table>
         </div>
         <div class="property entity" id="hasPageNumber">
-          <h3>has leaf number
+          <h3>has folio number
             <sup class="sup-fp" title="OWL Functional Property">fp</sup>
           </h3>
           <table>
@@ -10451,7 +10516,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Number of the leaf.</p></td>
+              <td><p>Number of the folio.</p></td>
             </tr>
             <tr>
               <th>
@@ -10459,7 +10524,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#Page">Leaf</a>
+                  <a href="#Page">Folio</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -10475,7 +10540,7 @@
           </table>
         </div>
         <div class="property entity" id="hasPageSide">
-          <h3>has side
+          <h3>has side (recto or verso)
             <sup class="sup-fp" title="OWL Functional Property">fp</sup>
           </h3>
           <table>
@@ -10497,7 +10562,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>recto or verso.</p></td>
+              <td><p>Side of the folio: recto or verso.</p></td>
             </tr>
             <tr>
               <th>
@@ -10505,7 +10570,7 @@
               </th>
               <td>
                 <span>
-                  <a href="#Page">Leaf</a>
+                  <a href="#Page">Folio</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -10849,7 +10914,7 @@
               <a href="#FictionalEvent">Fictional event</a>
             </li>
             <li style="margin-left:10px;">
-              <a href="#FictionalLandscape">Fictional landscape</a>
+              <a href="#FictionalLandscape">Fictional natural place</a>
             </li>
             <li style="margin-left:10px;">
               <a href="#FictionalPlace">Fictional place</a>
@@ -10912,7 +10977,7 @@
               <a href="#ListOfCharacters">List of characters</a>
             </li>
             <li style="margin-left:10px;">
-              <a href="#LiteraryProjectMaterial">Literary project material</a>
+              <a href="#LiteraryProjectMaterial">Planning material</a>
             </li>
             <li style="margin-left:10px;">
               <a href="#LiteraryReference">Literary reference</a>
@@ -10939,10 +11004,10 @@
               <a href="#Novel">Novel</a>
             </li>
             <li style="margin-left:10px;">
-              <a href="#Organization">Organization</a>
+              <a href="#Organization">Organisation</a>
             </li>
             <li style="margin-left:10px;">
-              <a href="#Page">Leaf</a>
+              <a href="#Page">Folio</a>
             </li>
             <li style="margin-left:10px;">
               <a href="#PageZone">Page zone</a>
@@ -10969,7 +11034,7 @@
               <a href="#RealEvent">Real event</a>
             </li>
             <li style="margin-left:10px;">
-              <a href="#RealLandscape">Landscape place</a>
+              <a href="#RealLandscape">Natural place</a>
             </li>
             <li style="margin-left:10px;">
               <a href="#RealPerson">Real person</a>
@@ -11168,7 +11233,7 @@
               <a href="#holdsBefore">holds before</a>
             </li>
             <li style="margin-left:10px;">
-              <a href="#inStage">belongs to text stage</a>
+              <a href="#inStage">belongs to textual stage</a>
             </li>
             <li style="margin-left:10px;">
               <a href="#includesTransformation">includes transformation</a>
@@ -11277,10 +11342,10 @@
               <a href="#hasChapterTitle">has chapter title</a>
             </li>
             <li>
-              <a href="#hasPageNumber">has leaf number</a>
+              <a href="#hasPageNumber">has folio number</a>
             </li>
             <li>
-              <a href="#hasPageSide">has side</a>
+              <a href="#hasPageSide">has side (recto or verso)</a>
             </li>
             <li>
               <a href="#hasname">has name</a>
@@ -11302,6 +11367,9 @@
             </li>
             <li>
               <a href="#hastitle">has title</a>
+            </li>
+            <li>
+              <a href="#inferredbypersistence">inferred by persistence</a>
             </li>
             <li>
               <a href="#lemma">lemma</a>
@@ -11329,10 +11397,10 @@
               <a href="#hasOperationType">has operation type</a>
             </li>
             <li>
-              <a href="#hasPageNumber">has leaf number</a>
+              <a href="#hasPageNumber">has folio number</a>
             </li>
             <li>
-              <a href="#hasPageSide">has side</a>
+              <a href="#hasPageSide">has side (recto or verso)</a>
             </li>
             <li>
               <a href="#hasStoryTime">has story time</a>

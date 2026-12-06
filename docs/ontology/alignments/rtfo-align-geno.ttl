@@ -10,11 +10,11 @@
     dcterms:description "SKOS closeMatch only. GENO types witnesses (documents); RTFO types expressions and treats the genetic role of external documents as a signed attribution. The texts used with rtfo:inStage are not geno:GeneticStage."@en ;
     dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:references <https://gen-o.github.io/> ;
     dcterms:title "RTFO — GENO alignment"@en,
         "RTFO — allineamento a GENO"@it ;
-    owl:versionInfo "1.1.0" .
+    owl:versionInfo "1.1.1" .
 
 rtfo:AuthorialPreparatoryMaterial skos:closeMatch geno:Avant-textualWitness .
 

@@ -10,7 +10,7 @@
     dcterms:description "CAO 0.9 uses FRBRoo F2_Expression as the range of cao:isWitnessedBy; RTFO uses its successor, LRMoo F2_Expression. RTFO uses the CAO reading types directly for operations on the text."@en ;
     dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:title "RTFO — CAO correspondences"@en ;
-    owl:versionInfo "1.1.0" .
+    owl:versionInfo "1.1.1" .
 
