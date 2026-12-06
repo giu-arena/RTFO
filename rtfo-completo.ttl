@@ -3740,6 +3740,23 @@ d:ER_ValinoTragedy_place_CasottoGaminella a owl:NamedIndividual,
     rtfo:hasSubject d:ValinoTragedy_fictional ;
     rtfo:inStage d:E_Edition1950b .
 
+d:ER_ValinoTragedy_victim_SuoceraValino a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the Valino tragedy — has victim — the old woman of the Valino's house [source: passage «Ha bruciato la casa, – ripeteva Cinto…»]"@en,
+        "la tragedia del Valino — ha come vittima — la vecchia di casa del Valino [fonte: passo «Ha bruciato la casa, – ripeteva Cinto…»]"@it ;
+    hico:hasInterpretationCriterion crit:criticalInterpretation ;
+    crm:P140_assigned_attribute_to d:ValinoTragedy_fictional ;
+    crm:P141_assigned d:SuoceraValino_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventVictim ;
+    crm:P17_was_motivated_by d:TC_XXVI_Valino ;
+    rtfo:assignsRelationPropertyOfType d:eventVictim ;
+    rtfo:hasNote "«ha ammazzato Rosina e la nonna»: la nonna di Cinto è la vecchia di casa del Valino."@it ;
+    rtfo:hasObject d:SuoceraValino_fictional ;
+    rtfo:hasSource d:TC_XXVI_Valino ;
+    rtfo:hasSubject d:ValinoTragedy_fictional ;
+    rtfo:inStage d:E_Edition1950b .
+
 d:ER_ValinoViolence_agent a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "Valino whips the women and Cinto — has agent — Valino"@en,
@@ -6460,6 +6477,15 @@ d:SymR_Pivano_falo a owl:NamedIndividual,
     rtfo:hasSource d:Letter_19420625_Pivano,
         d:Letter_19420627_Pivano ;
     rtfo:hasSubject d:Letter_19420627_Pivano .
+
+d:TC_XXI_Rosanne a owl:NamedIndividual,
+        rtfo:TextChunk ;
+    rdfs:label "passage «Nei mesi che Rosanne fu la mia ragazza» (ch. XXI)"@en,
+        "passo «Nei mesi che Rosanne fu la mia ragazza» (cap. XXI)"@it ;
+    rtfo:hasTextContent "Nei mesi che Rosanne fu la mia ragazza" ;
+    rtfo:inStage d:E_Edition1950b ;
+    rtfo:isPassageOf d:Pub_Chapter_21 ;
+    rtfo:refersTo d:Rossane_fictional .
 
 d:TC_XXI_Teresa a owl:NamedIndividual,
         rtfo:TextChunk ;
@@ -100431,8 +100457,8 @@ d:socialRelation a owl:NamedIndividual,
 
 <https://w3id.org/rtfo/graph/derivato/R0> a owl:NamedIndividual,
         prov:Entity ;
-    dcterms:description "Triples inferred by rules R0 (2430 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R0 (2430 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R0 (2434 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R0 (2434 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
@@ -100487,8 +100513,8 @@ d:socialRelation a owl:NamedIndividual,
 
 <https://w3id.org/rtfo/graph/derivato/R6> a owl:NamedIndividual,
         prov:Entity ;
-    dcterms:description "Triples inferred by rules R6 (611 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R6 (611 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R6 (631 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R6 (631 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
@@ -107228,13 +107254,6 @@ d:ER_Wife_notes a owl:NamedIndividual,
     rtfo:hasSubject d:Departure_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
 
-d:Emilia_fictional a owl:NamedIndividual,
-        rtfo:FictionalCharacter ;
-    rdfs:label "Emilia, a maid at the Mora"@en,
-        "l'Emilia, donna di servizio della Mora"@it ;
-    skos:hiddenLabel "Emilia"@it ;
-    rtfo:hasNote "Dipendente del sor Matteo alla Mora. Sarà proprio Emilia a mettergli il nome di Anguilla, a immaginare che sia figlio di un saltimbanco o di una capra dell'alta Langa; anche se poi lui, scherzando, dirà di esser figlio di un prete."@it .
-
 d:EventRelation_1 a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the finding of bodies at Santo Stefano Belbo after the war — takes place at — Santo Stefano Belbo"@en,
@@ -107544,13 +107563,6 @@ d:Omega_edizioni a owl:NamedIndividual,
     rdfs:label "Omega edizioni"@en,
         "Omega edizioni"@it .
 
-d:Orto_fictional a owl:NamedIndividual,
-        rtfo:FictionalPlace ;
-    rdfs:label "the Orto"@en,
-        "l'Orto"@it ;
-    skos:hiddenLabel "Orto"@it ;
-    rtfo:hasNote "In A (cap. I, 18 settembre) è la località di Nuto; dal cap. VI (30 settembre–2 ottobre) è la cascina dove stava il Valino prima di Gaminella."@it .
-
 d:Page_API10181 a owl:NamedIndividual,
         rtfo:Page ;
     rdfs:label "manuscript A, f. 181 (= XX.8 in Grasso's edition)"@en,
@@ -107610,15 +107622,6 @@ d:Record_API10 a owl:NamedIndividual,
     rdfs:label "AP I 10 – La luna e i falò, manuscript and notes"@en,
         "AP I 10 – La luna e i falò, manoscritto e appunti"@it ;
     rico:isOrWasIncludedIn d:FondoSini .
-
-d:Rossane_fictional a owl:NamedIndividual,
-        rtfo:FictionalCharacter ;
-    rdfs:label "Rosanne, the narrator's American girlfriend"@en,
-        "Rosanne, la ragazza americana del narratore"@it ;
-    skos:hiddenLabel "Rosanne"@it,
-        "Rossane"@it ;
-    rtfo:hasNote "Fidanzata americana di Anguilla."@it,
-        "Romanzo, cap. XXI: «Nei mesi che Rosanne fu la mia ragazza»."@it .
 
 d:RtF_Pinolo_residence a owl:NamedIndividual,
         rtfo:RealToFictionalTransformation ;
@@ -109916,7 +109919,8 @@ d:rdg_app_III_136_1 a owl:NamedIndividual,
     rdf:value "l’America è" ;
     cao:isFollowedBy d:rdg_app_III_136_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_III_136_2 .
+    cao:wasCorrectedTo d:rdg_app_III_136_2 ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_III_137_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -110691,7 +110695,8 @@ d:rdg_app_III_80_1 a owl:NamedIndividual,
     cao:isFollowedBy d:rdg_app_III_80_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
     cao:wasCorrectedTo d:rdg_app_III_80_2 ;
-    rtfo:phaseLabel "1a" .
+    rtfo:phaseLabel "1a" ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_III_81_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -115685,7 +115690,8 @@ d:rdg_app_I_218_1 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "dell’Orto" ;
     cao:isFollowedBy d:rdg_app_I_218_2 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Orto_fictional .
 
 d:rdg_app_I_219_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -115920,7 +115926,8 @@ d:rdg_app_I_248_1 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "dall’Orto" ;
     cao:isFollowedBy d:rdg_app_I_248_2 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Orto_fictional .
 
 d:rdg_app_I_249_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -124193,14 +124200,16 @@ d:rdg_app_XIV_118_1 a owl:NamedIndividual,
     rdf:value "L’Emilia Poi" ;
     cao:isFollowedBy d:rdg_app_XIV_118_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XIV_118_2 .
+    cao:wasCorrectedTo d:rdg_app_XIV_118_2 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XIV_119_1 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "chiamarono l’Emilia" ;
     cao:isFollowedBy d:rdg_app_XIV_119_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XIV_119_2 .
+    cao:wasCorrectedTo d:rdg_app_XIV_119_2 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XIV_11_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -124382,6 +124391,7 @@ d:rdg_app_XIV_140_1 a owl:NamedIndividual,
     rtfo:refersTo d:Belbo_fictional,
         d:Canelli_fictional,
         d:Cirino_fictional,
+        d:Emilia_fictional,
         d:Gaminella_fictional,
         d:Matteo_fictional,
         d:Salto_fictional .
@@ -127360,7 +127370,8 @@ d:rdg_app_XI_87_1 a owl:NamedIndividual,
     rdf:value "in cui non c’era la ferrata, né il telegrafo, né l’America in cui" ;
     cao:isFollowedBy d:rdg_app_XI_87_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XI_87_2 .
+    cao:wasCorrectedTo d:rdg_app_XI_87_2 ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_XI_88_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -129112,7 +129123,8 @@ d:rdg_app_XVII_5_1 a owl:NamedIndividual,
     cao:isWitnessedBy d:E_Manuscript_API10 ;
     cao:wasCorrectedTo d:rdg_app_XVII_5_2 ;
     rtfo:phaseLabel "1" ;
-    rtfo:refersTo d:Nuto_fictional .
+    rtfo:refersTo d:Emilia_fictional,
+        d:Nuto_fictional .
 
 d:rdg_app_XVII_60_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -130463,7 +130475,8 @@ d:rdg_app_XV_106_1 a owl:NamedIndividual,
     cao:isFollowedBy d:rdg_app_XV_106_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
     cao:wasCorrectedTo d:rdg_app_XV_106_2 ;
-    rtfo:phaseLabel "1" .
+    rtfo:phaseLabel "1" ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XV_107_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -130852,7 +130865,8 @@ d:rdg_app_XV_26_1 a owl:NamedIndividual,
     rdf:value "e l’Emilia" ;
     cao:isFollowedBy d:rdg_app_XV_26_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XV_26_2 .
+    cao:wasCorrectedTo d:rdg_app_XV_26_2 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XV_27_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -131628,7 +131642,8 @@ d:rdg_app_XXIII_122_1 a owl:NamedIndividual,
     rdf:value "d’Irene" ;
     cao:isFollowedBy d:rdg_app_XXIII_122_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XXIII_122_2 .
+    cao:wasCorrectedTo d:rdg_app_XXIII_122_2 ;
+    rtfo:refersTo d:Irene_fictional .
 
 d:rdg_app_XXIII_123_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -132468,7 +132483,8 @@ d:rdg_app_XXIII_67_1 a owl:NamedIndividual,
     rdf:value "con quell’Arturo lui" ;
     cao:isFollowedBy d:rdg_app_XXIII_67_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XXIII_67_2 .
+    cao:wasCorrectedTo d:rdg_app_XXIII_67_2 ;
+    rtfo:refersTo d:Arturo_fictional .
 
 d:rdg_app_XXIII_68_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -133970,7 +133986,8 @@ d:rdg_app_XXIV_114_1 a owl:NamedIndividual,
     rdf:value "quell’Arturo" ;
     cao:isFollowedBy d:rdg_app_XXIV_114_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Arturo_fictional .
 
 d:rdg_app_XXIV_115_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -134087,7 +134104,8 @@ d:rdg_app_XXIV_12_1 a owl:NamedIndividual,
     rdf:value "l’Emilia" ;
     cao:isFollowedBy d:rdg_app_XXIV_12_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XXIV_12_2 .
+    cao:wasCorrectedTo d:rdg_app_XXIV_12_2 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXIV_130_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -135336,7 +135354,8 @@ d:rdg_app_XXIX_144_1 a owl:NamedIndividual,
     rdf:value "l’Emilia," ;
     cao:isFollowedBy d:rdg_app_XXIX_144_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XXIX_144_2 .
+    cao:wasCorrectedTo d:rdg_app_XXIX_144_2 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXIX_145_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -135866,7 +135885,8 @@ d:rdg_app_XXIX_66_1 a owl:NamedIndividual,
     rdf:value "Leggendo i romanzi d’Irene A me" ;
     cao:isFollowedBy d:rdg_app_XXIX_66_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XXIX_66_2 .
+    cao:wasCorrectedTo d:rdg_app_XXIX_66_2 ;
+    rtfo:refersTo d:Irene_fictional .
 
 d:rdg_app_XXIX_67_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -136991,7 +137011,8 @@ d:rdg_app_XXI_51_1 a owl:NamedIndividual,
     rdf:value "L’ide L’Emilia" ;
     cao:isFollowedBy d:rdg_app_XXI_51_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XXI_51_2 .
+    cao:wasCorrectedTo d:rdg_app_XXI_51_2 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXI_52_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -137654,7 +137675,8 @@ d:rdg_app_XXVIII_133_1 a owl:NamedIndividual,
     rdf:value "l’America," ;
     cao:isFollowedBy d:rdg_app_XXVIII_133_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XXVIII_133_2 .
+    cao:wasCorrectedTo d:rdg_app_XXVIII_133_2 ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_XXVIII_134_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -141861,7 +141883,8 @@ d:rdg_app_XXV_71_1 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "– diceva l’Emilia –" ;
     cao:isFollowedBy d:rdg_app_XXV_71_2 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXV_72_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -144836,7 +144859,8 @@ d:rdg_app_XXXI_79_1 a owl:NamedIndividual,
     rdf:value "bionda come il grano più bella d’Irene" ;
     cao:isFollowedBy d:rdg_app_XXXI_79_2 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
-    cao:wasCorrectedTo d:rdg_app_XXXI_79_2 .
+    cao:wasCorrectedTo d:rdg_app_XXXI_79_2 ;
+    rtfo:refersTo d:Irene_fictional .
 
 d:rdg_app_XXXI_7_1 a owl:NamedIndividual,
         cao:Reading ;
@@ -150840,6 +150864,15 @@ d:RealToFictionalTransformation_2 a owl:NamedIndividual,
     rtfo:modifiesAttribution d:HumanRelation_2 ;
     rtfo:overridesAttribution d:HumanRelation_1 .
 
+d:Rossane_fictional a owl:NamedIndividual,
+        rtfo:FictionalCharacter ;
+    rdfs:label "Rosanne, the narrator's American girlfriend"@en,
+        "Rosanne, la ragazza americana del narratore"@it ;
+    skos:hiddenLabel "Rosanne"@it,
+        "Rossane"@it ;
+    rtfo:hasNote "Fidanzata americana di Anguilla."@it,
+        "Romanzo, cap. XXI: «Nei mesi che Rosanne fu la mia ragazza»."@it .
+
 d:SR_Anguilla_prov_dA a owl:NamedIndividual,
         rtfo:StateRelation ;
     rdfs:label "Anguilla — comes from — foundling from the Alessandria hospital"@en,
@@ -150993,7 +151026,8 @@ d:TC_VI_gamba a owl:NamedIndividual,
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isPassageOf d:Pub_Chapter_6 ;
     rtfo:refersTo d:Cinto_fictional,
-        d:Mentina_fictional .
+        d:Mentina_fictional,
+        d:Orto_fictional .
 
 d:TC_XIII_cagnetta a owl:NamedIndividual,
         rtfo:TextChunk ;
@@ -151040,7 +151074,8 @@ d:TC_XXIX_carte a owl:NamedIndividual,
     rtfo:hasTextContent "Arturo era sempre lo stesso, aveva mangiato altri soldi a suo padre, strizzava l’occhio anche all’Emilia, ma si sapeva che fuori delle carte e del tirasegno non valeva un quattrino" ;
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isPassageOf d:Pub_Chapter_29 ;
-    rtfo:refersTo d:Arturo_fictional .
+    rtfo:refersTo d:Arturo_fictional,
+        d:Emilia_fictional .
 
 d:TC_XXX_Silvia a owl:NamedIndividual,
         rtfo:TextChunk ;
@@ -154064,12 +154099,14 @@ d:rdg_app_III_7_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "l’America finiva nel" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_III_7_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "l’America finiva nel" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_III_80_4 a owl:NamedIndividual,
         cao:Reading ;
@@ -155443,7 +155480,8 @@ d:rdg_app_II_191_3 a owl:NamedIndividual,
     rdf:value "d’Alba" ;
     cao:isFollowedBy d:rdg_app_II_191_4 ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    cao:wasCorrectedTo d:rdg_app_II_191_4 .
+    cao:wasCorrectedTo d:rdg_app_II_191_4 ;
+    rtfo:refersTo d:Alba_fictional .
 
 d:rdg_app_II_191_T a owl:NamedIndividual,
         cao:BaseReading ;
@@ -156143,12 +156181,14 @@ d:rdg_app_II_3_5 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "dell’Angelo" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:AlbergoAngelo_fictional .
 
 d:rdg_app_II_3_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "dell’Angelo" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:AlbergoAngelo_fictional .
 
 d:rdg_app_II_40_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -161745,7 +161785,8 @@ d:rdg_app_I_218_2 a owl:NamedIndividual,
     rdf:value "dell’Orto" ;
     cao:isFollowedBy d:rdg_app_I_218_3 ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    cao:wasCorrectedTo d:rdg_app_I_218_3 .
+    cao:wasCorrectedTo d:rdg_app_I_218_3 ;
+    rtfo:refersTo d:Orto_fictional .
 
 d:rdg_app_I_218_T a owl:NamedIndividual,
         cao:BaseReading ;
@@ -162114,7 +162155,8 @@ d:rdg_app_I_248_2 a owl:NamedIndividual,
     rdf:value "dell’Orto" ;
     cao:isFollowedBy d:rdg_app_I_248_3 ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    cao:wasCorrectedTo d:rdg_app_I_248_3 .
+    cao:wasCorrectedTo d:rdg_app_I_248_3 ;
+    rtfo:refersTo d:Orto_fictional .
 
 d:rdg_app_I_248_T a owl:NamedIndividual,
         cao:BaseReading ;
@@ -163574,12 +163616,14 @@ d:rdg_app_VIII_13_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "l’albergo dell’Angelo" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:AlbergoAngelo_fictional .
 
 d:rdg_app_VIII_13_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "l’albergo dell’Angelo" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:AlbergoAngelo_fictional .
 
 d:rdg_app_VIII_140_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -167695,12 +167739,14 @@ d:rdg_app_VI_159_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "dell’Angelo" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:AlbergoAngelo_fictional .
 
 d:rdg_app_VI_159_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "dell’Angelo" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:AlbergoAngelo_fictional .
 
 d:rdg_app_VI_15_6 a owl:NamedIndividual,
         cao:Reading ;
@@ -174609,12 +174655,14 @@ d:rdg_app_XIV_114_5 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "disse all’Emilia che mi trovasse una giacca per l’inverno" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XIV_114_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "disse all’Emilia che mi trovasse una giacca per l’inverno" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XIV_115_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -174660,12 +174708,14 @@ d:rdg_app_XIV_119_4 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "l’Emilia la chiamarono" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XIV_119_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "l’Emilia la chiamarono" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XIV_11_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -174926,6 +174976,7 @@ d:rdg_app_XIV_140_2 a owl:NamedIndividual,
     rtfo:refersTo d:Belbo_fictional,
         d:Canelli_fictional,
         d:Cirino_fictional,
+        d:Emilia_fictional,
         d:Gaminella_fictional,
         d:Matteo_fictional,
         d:Salto_fictional .
@@ -174937,6 +174988,7 @@ d:rdg_app_XIV_140_T a owl:NamedIndividual,
     rtfo:refersTo d:Belbo_fictional,
         d:Canelli_fictional,
         d:Cirino_fictional,
+        d:Emilia_fictional,
         d:Gaminella_fictional,
         d:Matteo_fictional,
         d:Salto_fictional .
@@ -176833,12 +176885,14 @@ d:rdg_app_XIX_2_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "all’Angelo" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:AlbergoAngelo_fictional .
 
 d:rdg_app_XIX_2_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "all’Angelo" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:AlbergoAngelo_fictional .
 
 d:rdg_app_XIX_30_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -177537,12 +177591,14 @@ d:rdg_app_XIX_88_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "e la bambina con l’Emilia," ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XIX_88_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "e la bambina con l’Emilia," ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XIX_89_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -180505,12 +180561,14 @@ d:rdg_app_XVIII_37_2 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "l’Emilia" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XVIII_37_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "l’Emilia" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XVIII_38_5 a owl:NamedIndividual,
         cao:Reading ;
@@ -184263,12 +184321,14 @@ d:rdg_app_XV_106_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "l’Emilia che serviva il caffè" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XV_106_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "l’Emilia che serviva il caffè" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XV_107_T a owl:NamedIndividual,
         cao:BaseReading ;
@@ -184841,12 +184901,14 @@ d:rdg_app_XV_26_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "l’Emilia" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XV_26_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "l’Emilia" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XV_27_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -187103,12 +187165,14 @@ d:rdg_app_XXIII_49_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "quell’Arturo" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Arturo_fictional .
 
 d:rdg_app_XXIII_49_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "quell’Arturo" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Arturo_fictional .
 
 d:rdg_app_XXIII_4_4 a owl:NamedIndividual,
         cao:Reading ;
@@ -189682,7 +189746,8 @@ d:rdg_app_XXIV_114_2 a owl:NamedIndividual,
 d:rdg_app_XXIV_114_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "quell’Arturo" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Arturo_fictional .
 
 d:rdg_app_XXIV_115_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -189863,12 +189928,14 @@ d:rdg_app_XXIV_12_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "all’Emilia" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXIV_12_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "all’Emilia" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXIV_130_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -190161,12 +190228,14 @@ d:rdg_app_XXIV_29_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "all’Emilia" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXIV_29_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "all’Emilia" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXIV_2_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -191861,12 +191930,14 @@ d:rdg_app_XXIX_144_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "l’Emilia" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXIX_144_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "l’Emilia" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXIX_145_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -194386,12 +194457,14 @@ d:rdg_app_XXI_51_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "L’Emilia" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXI_51_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "L’Emilia" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXI_52_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -195431,12 +195504,14 @@ d:rdg_app_XXVIII_133_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "l’America" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_XXVIII_133_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "l’America" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_XXVIII_134_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -199386,12 +199461,14 @@ d:rdg_app_XXVI_148_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "sulle strade d’America" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_XXVI_148_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "sulle strade d’America" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_XXVI_149_4 a owl:NamedIndividual,
         cao:Reading ;
@@ -201966,12 +202043,14 @@ d:rdg_app_XXV_71_2 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "– diceva l’Emilia –" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXV_71_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "– diceva l’Emilia –" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXV_72_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -206589,12 +206668,14 @@ d:rdg_app_XXXI_79_3 a owl:NamedIndividual,
         cao:Reading ;
     rdf:value "più bella d’Irene" ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-    rtfo:inferredExSilentio true .
+    rtfo:inferredExSilentio true ;
+    rtfo:refersTo d:Irene_fictional .
 
 d:rdg_app_XXXI_79_T a owl:NamedIndividual,
         cao:BaseReading ;
     rdf:value "più bella d’Irene" ;
-    cao:isWitnessedBy d:E_Edition1950b .
+    cao:isWitnessedBy d:E_Edition1950b ;
+    rtfo:refersTo d:Irene_fictional .
 
 d:rdg_app_XXXI_7_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -209344,6 +209425,7 @@ d:rdg_app_XX_116_4 a owl:NamedIndividual,
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
     cao:wasCorrectedTo d:rdg_app_XX_116_5 ;
     rtfo:refersTo d:Cirino_fictional,
+        d:Emilia_fictional,
         d:Serafina_fictional .
 
 d:rdg_app_XX_116_T a owl:NamedIndividual,
@@ -209351,6 +209433,7 @@ d:rdg_app_XX_116_T a owl:NamedIndividual,
     rdf:value "tra l’Emilia, Cirino, la Serafina" ;
     cao:isWitnessedBy d:E_Edition1950b ;
     rtfo:refersTo d:Cirino_fictional,
+        d:Emilia_fictional,
         d:Serafina_fictional .
 
 d:rdg_app_XX_117_2 a owl:NamedIndividual,
@@ -213713,12 +213796,6 @@ d:Salto_real a owl:NamedIndividual,
         "la collina del Salto, di fronte a Gaminella, lungo la strada per Canelli"@it ;
     rtfo:hasNote "Vaccaneo, p. 88."@it .
 
-d:SuoceraValino_fictional a owl:NamedIndividual,
-        rtfo:FictionalCharacter ;
-    rdfs:label "the old woman in Valino's house"@en,
-        "la vecchia di casa del Valino"@it ;
-    rtfo:hasNote "Nel romanzo è «la vecchia» di casa del Valino (capp. V, VI, XXVI)."@it .
-
 d:TC_II_ospedale a owl:NamedIndividual,
         rtfo:TextChunk ;
     rdfs:label "passage «– Non hai fornito l’ospedale di Alessandria? –…» (ch. II)"@en,
@@ -213755,7 +213832,8 @@ d:TC_VII_Orto a owl:NamedIndividual,
     rtfo:hasTextContent "Disse che allora stava all'Orto, e aveva visto bruciare la casa del Ciora." ;
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isPassageOf d:Pub_Chapter_7 ;
-    rtfo:refersTo d:Valino_fictional .
+    rtfo:refersTo d:Orto_fictional,
+        d:Valino_fictional .
 
 d:TC_VI_Orto a owl:NamedIndividual,
         rtfo:TextChunk ;
@@ -213765,6 +213843,7 @@ d:TC_VI_Orto a owl:NamedIndividual,
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isPassageOf d:Pub_Chapter_6 ;
     rtfo:refersTo d:Mentina_fictional,
+        d:Orto_fictional,
         d:Valino_fictional .
 
 d:TC_X_ospedale a owl:NamedIndividual,
@@ -215654,7 +215733,8 @@ d:rdg_app_III_7_2 a owl:NamedIndividual,
     rdf:value "l’America finiva nel" ;
     cao:hasReadingType cao:correction ;
     cao:isFollowedBy d:rdg_app_III_7_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_III_80_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -216892,7 +216972,8 @@ d:rdg_app_II_191_2 a owl:NamedIndividual,
     rdf:value "d’Alba?" ;
     cao:hasReadingType cao:correction ;
     cao:isFollowedBy d:rdg_app_II_191_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Alba_fictional .
 
 d:rdg_app_II_191_4 a owl:NamedIndividual,
         cao:Reading ;
@@ -219115,7 +219196,8 @@ d:rdg_app_IV_3_4 a owl:NamedIndividual,
     cao:isFollowedBy d:rdg_app_IV_3_5 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
     cao:wasCorrectedTo d:rdg_app_IV_3_5 ;
-    rtfo:phaseLabel "2b" .
+    rtfo:phaseLabel "2b" ;
+    rtfo:refersTo d:AlbergoAngelo_fictional .
 
 d:rdg_app_IV_3_5 a owl:NamedIndividual,
         cao:Reading ;
@@ -227620,7 +227702,8 @@ d:rdg_app_VI_159_2 a owl:NamedIndividual,
     rdf:value "dell’Angelo" ;
     cao:hasReadingType cao:addition ;
     cao:isFollowedBy d:rdg_app_VI_159_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:AlbergoAngelo_fictional .
 
 d:rdg_app_VI_15_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -234004,7 +234087,8 @@ d:rdg_app_XIV_114_4 a owl:NamedIndividual,
     rdf:value "disse all’Emilia che mi trovasse una giacca per l’inverno" ;
     cao:hasReadingType cao:correction ;
     cao:isFollowedBy d:rdg_app_XIV_114_5 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XIV_115_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -234055,7 +234139,8 @@ d:rdg_app_XIV_119_3 a owl:NamedIndividual,
     cao:hasReadingType cao:correction,
         cao:transposition ;
     cao:isFollowedBy d:rdg_app_XIV_119_4 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XIV_11_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -235936,7 +236021,8 @@ d:rdg_app_XIX_2_2 a owl:NamedIndividual,
     rdf:value "all’Angelo" ;
     cao:hasReadingType cao:addition ;
     cao:isFollowedBy d:rdg_app_XIX_2_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:AlbergoAngelo_fictional .
 
 d:rdg_app_XIX_30_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -236493,7 +236579,8 @@ d:rdg_app_XIX_88_2 a owl:NamedIndividual,
     rdf:value "e la bambina con l’Emilia," ;
     cao:hasReadingType cao:addition ;
     cao:isFollowedBy d:rdg_app_XIX_88_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XIX_89_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -241870,7 +241957,8 @@ d:rdg_app_XV_106_2 a owl:NamedIndividual,
     rdf:value "l’Emilia che serviva il caffè" ;
     cao:hasReadingType cao:correction ;
     cao:isFollowedBy d:rdg_app_XV_106_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XV_107_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -242159,7 +242247,8 @@ d:rdg_app_XV_141_2 a owl:NamedIndividual,
     cao:isFollowedBy d:rdg_app_XV_141_3 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
     cao:wasCorrectedTo d:rdg_app_XV_141_3 ;
-    rtfo:refersTo d:Serafina_fictional .
+    rtfo:refersTo d:Emilia_fictional,
+        d:Serafina_fictional .
 
 d:rdg_app_XV_141_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -242308,7 +242397,8 @@ d:rdg_app_XV_26_2 a owl:NamedIndividual,
     rdf:value "l’Emilia" ;
     cao:hasReadingType cao:deletion ;
     cao:isFollowedBy d:rdg_app_XV_26_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XV_27_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -243264,7 +243354,8 @@ d:rdg_app_XXIII_122_3 a owl:NamedIndividual,
     rdf:value "parlava soltanto d’Irene e del figlio" ;
     cao:hasReadingType cao:correction ;
     cao:isFollowedBy d:rdg_app_XXIII_122_4 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Irene_fictional .
 
 d:rdg_app_XXIII_123_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -244121,7 +244212,8 @@ d:rdg_app_XXIII_49_2 a owl:NamedIndividual,
     rdf:value "quell’Arturo" ;
     cao:hasReadingType cao:addition ;
     cao:isFollowedBy d:rdg_app_XXIII_49_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Arturo_fictional .
 
 d:rdg_app_XXIII_4_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -244166,7 +244258,8 @@ d:rdg_app_XXIII_53_2 a owl:NamedIndividual,
     cao:isFollowedBy d:rdg_app_XXIII_53_3 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
     cao:wasCorrectedTo d:rdg_app_XXIII_53_3 ;
-    rtfo:phaseLabel "2" .
+    rtfo:phaseLabel "2" ;
+    rtfo:refersTo d:Irene_fictional .
 
 d:rdg_app_XXIII_53_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -246125,7 +246218,8 @@ d:rdg_app_XXIV_114_3 a owl:NamedIndividual,
     rdf:value "quell’Arturo" ;
     cao:hasAttributedHand d:CesarePavese ;
     cao:hasReadingType cao:addition ;
-    cao:isWitnessedBy d:E_Typescript_FE16RomanziIV .
+    cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+    rtfo:refersTo d:Arturo_fictional .
 
 d:rdg_app_XXIV_115_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -246237,7 +246331,8 @@ d:rdg_app_XXIV_12_2 a owl:NamedIndividual,
     rdf:value "all’Emilia" ;
     cao:hasReadingType cao:correction ;
     cao:isFollowedBy d:rdg_app_XXIV_12_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXIV_130_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -246511,7 +246606,8 @@ d:rdg_app_XXIV_29_2 a owl:NamedIndividual,
     rdf:value "all’Emilia" ;
     cao:hasReadingType cao:correction ;
     cao:isFollowedBy d:rdg_app_XXIV_29_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXIV_2_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -247962,7 +248058,8 @@ d:rdg_app_XXIX_144_2 a owl:NamedIndividual,
     rdf:value "l’Emilia" ;
     cao:hasReadingType cao:correction ;
     cao:isFollowedBy d:rdg_app_XXIX_144_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXIX_145_3 a owl:NamedIndividual,
         cao:Reading ;
@@ -250127,7 +250224,8 @@ d:rdg_app_XXI_51_2 a owl:NamedIndividual,
     rdf:value "L’Emilia" ;
     cao:hasReadingType cao:deletion ;
     cao:isFollowedBy d:rdg_app_XXI_51_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Emilia_fictional .
 
 d:rdg_app_XXI_52_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -251044,7 +251142,8 @@ d:rdg_app_XXVIII_133_2 a owl:NamedIndividual,
     rdf:value "l’America" ;
     cao:hasReadingType cao:correction ;
     cao:isFollowedBy d:rdg_app_XXVIII_133_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_XXVIII_135_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -254306,7 +254405,8 @@ d:rdg_app_XXVI_148_2 a owl:NamedIndividual,
     rdf:value "sulle strade d’America" ;
     cao:hasReadingType cao:correction ;
     cao:isFollowedBy d:rdg_app_XXVI_148_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:America_fictional .
 
 d:rdg_app_XXVI_149_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -260367,7 +260467,8 @@ d:rdg_app_XXXI_79_2 a owl:NamedIndividual,
     rdf:value "più bella d’Irene" ;
     cao:hasReadingType cao:deletion ;
     cao:isFollowedBy d:rdg_app_XXXI_79_3 ;
-    cao:isWitnessedBy d:E_Manuscript_API10 .
+    cao:isWitnessedBy d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Irene_fictional .
 
 d:rdg_app_XXXI_7_2 a owl:NamedIndividual,
         cao:Reading ;
@@ -262542,6 +262643,7 @@ d:rdg_app_XX_116_3 a owl:NamedIndividual,
     cao:isFollowedBy d:rdg_app_XX_116_4 ;
     cao:isWitnessedBy d:E_Manuscript_API10 ;
     rtfo:refersTo d:Cirino_fictional,
+        d:Emilia_fictional,
         d:Serafina_fictional .
 
 d:rdg_app_XX_116_5 a owl:NamedIndividual,
@@ -262551,6 +262653,7 @@ d:rdg_app_XX_116_5 a owl:NamedIndividual,
     cao:hasReadingType cao:correction ;
     cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
     rtfo:refersTo d:Cirino_fictional,
+        d:Emilia_fictional,
         d:Serafina_fictional .
 
 d:rdg_app_XX_117_3 a owl:NamedIndividual,
@@ -267450,6 +267553,12 @@ d:SantoStefano_fictional a owl:NamedIndividual,
     rtfo:hasNote "Romanzo, cap. XXVIII: «Santo Stefano» nel testo (apparato XXVIII.35; «S. Stefano» in A e dA). Il paese del narratore non è nominato."@it ;
     rtfo:isFictionalAnalogOf d:SantoStefanoBelbo .
 
+d:SuoceraValino_fictional a owl:NamedIndividual,
+        rtfo:FictionalCharacter ;
+    rdfs:label "the old woman in Valino's house"@en,
+        "la vecchia di casa del Valino"@it ;
+    rtfo:hasNote "Nel romanzo è «la vecchia» di casa del Valino (capp. V, VI, XXVI)."@it .
+
 d:TC_XVII_maiale a owl:NamedIndividual,
         rtfo:TextChunk ;
     rdfs:label "passage «ammazzavano il maiale e le donne eran tutte…» (ch. XVII)"@en,
@@ -267850,6 +267959,13 @@ d:Oakland_fictional a owl:NamedIndividual,
     rdfs:label "Oakland (California)"@en,
         "Oakland (California)"@it ;
     skos:hiddenLabel "Oakland"@it .
+
+d:Orto_fictional a owl:NamedIndividual,
+        rtfo:FictionalPlace ;
+    rdfs:label "the Orto"@en,
+        "l'Orto"@it ;
+    skos:hiddenLabel "Orto"@it ;
+    rtfo:hasNote "In A (cap. I, 18 settembre) è la località di Nuto; dal cap. VI (30 settembre–2 ottobre) è la cascina dove stava il Valino prima di Gaminella."@it .
 
 d:Page_API10291 a owl:NamedIndividual,
         rtfo:Page ;
@@ -268808,19 +268924,6 @@ d:TC_XIX_festa a owl:NamedIndividual,
         d:Cirino_fictional,
         d:FestaLontana_fictional .
 
-d:TC_XXVI_Valino a owl:NamedIndividual,
-        rtfo:TextChunk ;
-    rdfs:label "passage «Ha bruciato la casa, – ripeteva Cinto. –…» (ch. XXVI)"@en,
-        "passo «Ha bruciato la casa, – ripeteva Cinto. –…» (cap. XXVI)"@it ;
-    rtfo:hasTextContent "Ha bruciato la casa, – ripeteva Cinto. – Voleva ammazzarmi… Si è impiccato… ha bruciato la casa… – Avranno rovesciato la lampada, – dissi. – No no, – gridò Cinto, – ha ammazzato Rosina e la nonna. Voleva ammazzarmi ma non l’ho lasciato… Poi ha dato fuoco alla paglia e mi cercava ancora, ma io avevo il coltello e allora si è impiccato nella vigna" ;
-    rtfo:inStage d:E_Edition1950b ;
-    rtfo:isPassageOf d:Pub_Chapter_26 ;
-    rtfo:refersTo d:CasottoGaminella_fictional,
-        d:Cinto_fictional,
-        d:Rosina_fictional,
-        d:ValinoTragedy_fictional,
-        d:Valino_fictional .
-
 d:TC_XX_acqua a owl:NamedIndividual,
         rtfo:TextChunk ;
     rdfs:label "passage «Ma un giorno che Irene era venuta a…» (ch. XX)"@en,
@@ -269317,6 +269420,20 @@ d:Page_API1054 a owl:NamedIndividual,
     rtfo:hasSignature "API10,54" ;
     rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
 
+d:TC_XXVI_Valino a owl:NamedIndividual,
+        rtfo:TextChunk ;
+    rdfs:label "passage «Ha bruciato la casa, – ripeteva Cinto. –…» (ch. XXVI)"@en,
+        "passo «Ha bruciato la casa, – ripeteva Cinto. –…» (cap. XXVI)"@it ;
+    rtfo:hasTextContent "Ha bruciato la casa, – ripeteva Cinto. – Voleva ammazzarmi… Si è impiccato… ha bruciato la casa… – Avranno rovesciato la lampada, – dissi. – No no, – gridò Cinto, – ha ammazzato Rosina e la nonna. Voleva ammazzarmi ma non l’ho lasciato… Poi ha dato fuoco alla paglia e mi cercava ancora, ma io avevo il coltello e allora si è impiccato nella vigna" ;
+    rtfo:inStage d:E_Edition1950b ;
+    rtfo:isPassageOf d:Pub_Chapter_26 ;
+    rtfo:refersTo d:CasottoGaminella_fictional,
+        d:Cinto_fictional,
+        d:Rosina_fictional,
+        d:SuoceraValino_fictional,
+        d:ValinoTragedy_fictional,
+        d:Valino_fictional .
+
 d:TU_293v_bruciammo a owl:NamedIndividual,
         rtfo:TextualUnit ;
     rdfs:label "f. 293v, scaletta «2»"@en,
@@ -269370,12 +269487,6 @@ rtfo:RealPerson a owl:Class ;
     rdfs:subClassOf crm:E21_Person ;
     skos:definition "Person who actually lived and appears as model, witness or reference in the genesis of a work (e.g. Pinolo Scaglione, model of Nuto)."@en,
         "Persona realmente esistita che compare come modello, testimone o riferimento della genesi di un'opera (ad esempio Pinolo Scaglione, modello di Nuto)."@it .
-
-d:America_fictional a owl:NamedIndividual,
-        rtfo:FictionalPlace ;
-    rdfs:label "America (California)"@en,
-        "l'America (California)"@it ;
-    skos:hiddenLabel "America"@it .
 
 d:AntonioDiSilvestro a crm:E21_Person,
         owl:NamedIndividual ;
@@ -269868,15 +269979,6 @@ rtfo:hasSubject a owl:FunctionalProperty,
     skos:definition "Entity to which the attribution assigns something."@en,
         "Entità a cui l'attribuzione assegna qualcosa."@it .
 
-d:AlbergoAngelo_fictional a owl:NamedIndividual,
-        rtfo:FictionalBuilding ;
-    rdfs:label "the Albergo dell'Angelo"@en,
-        "l'albergo dell'Angelo"@it ;
-    skos:hiddenLabel "Angelo"@it,
-        "albergo dell'Angelo"@it,
-        "albergo dell’Angelo"@it ;
-    rtfo:isFictionalAnalogOf d:AlbergoPosta_real .
-
 d:CP_10ott a owl:NamedIndividual,
         rtfo:ChapterPlan ;
     rdfs:label "chapter plan «X Ma Cinto non sa queste cose (nemm.…» (f. 289)"@en,
@@ -270105,8 +270207,8 @@ d:derivazione a owl:NamedIndividual,
         prov:Activity ;
     rdfs:label "Application of the RTFO derivation rules"@en,
         "Applicazione delle regole di derivazione RTFO"@it ;
-    prov:endedAtTime "2026-12-06T15:07:56+00:00"^^xsd:dateTime ;
-    prov:startedAtTime "2026-12-06T15:04:44+00:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-06T15:27:33+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-06T15:24:17+00:00"^^xsd:dateTime ;
     prov:used g:apparato-grasso,
         g:rtfo,
         <https://w3id.org/rtfo/rules/rtfo-rules.ru> ;
@@ -272015,14 +272117,6 @@ d:topographicSimilarity a owl:NamedIndividual,
     rdfs:label "topographic similarity"@en,
         "somiglianza di luogo"@it .
 
-d:Alba_fictional a owl:NamedIndividual,
-        rtfo:FictionalCity ;
-    rdfs:label "Alba (in the novel)"@en,
-        "Alba (nel romanzo)"@it ;
-    skos:hiddenLabel "Alba"@it ;
-    rtfo:hasNote "Romanzo, cap. XII («che la sentissero da Alba») e cap. XXV («in Alba»); negli abbozzi è anche la città dell'ospedale dei trovatelli, poi Alessandria (apparato I.11, X.54, XI.113, XXXI.10)."@it ;
-    rtfo:isFictionalAnalogOf d:Alba_real .
-
 d:Baracca_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "Baracca"@en,
@@ -272171,6 +272265,14 @@ d:Page_API1040 a owl:NamedIndividual,
     rtfo:hasSignature "API10,40" ;
     rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
 
+d:Alba_fictional a owl:NamedIndividual,
+        rtfo:FictionalCity ;
+    rdfs:label "Alba (in the novel)"@en,
+        "Alba (nel romanzo)"@it ;
+    skos:hiddenLabel "Alba"@it ;
+    rtfo:hasNote "Romanzo, cap. XII («che la sentissero da Alba») e cap. XXV («in Alba»); negli abbozzi è anche la città dell'ospedale dei trovatelli, poi Alessandria (apparato I.11, X.54, XI.113, XXXI.10)."@it ;
+    rtfo:isFictionalAnalogOf d:Alba_real .
+
 d:CP_292v_2 a owl:NamedIndividual,
         rtfo:ChapterPlan ;
     rdfs:label "chapter plan «2) XVI Io a Belbo. Io allora. Cinto.…» (f. 292v)"@en,
@@ -272245,11 +272347,6 @@ d:TextualUnit_4 a owl:NamedIndividual,
         d:Gianni_fictional,
         d:Nizza_fictional .
 
-d:eventVictim a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event victim"@en,
-        "vittima dell'evento"@it .
-
 d:medium_redPencil a crm:E55_Type,
         owl:NamedIndividual ;
     rdfs:label "red pencil"@en,
@@ -272265,6 +272362,12 @@ rtfo:IntertextualRelation a owl:Class ;
     rdfs:subClassOf rtfo:InterpretativeRelation ;
     skos:definition "Links a work or a passage to another work."@en,
         "Collega un'opera o un passo a un'altra opera."@it .
+
+d:America_fictional a owl:NamedIndividual,
+        rtfo:FictionalPlace ;
+    rdfs:label "America (California)"@en,
+        "l'America (California)"@it ;
+    skos:hiddenLabel "America"@it .
 
 d:CP_293r_3 a owl:NamedIndividual,
         rtfo:ChapterPlan ;
@@ -272319,6 +272422,15 @@ d:residence a owl:NamedIndividual,
     rdfs:label "residence"@en,
         "residenza"@it .
 
+d:AlbergoAngelo_fictional a owl:NamedIndividual,
+        rtfo:FictionalBuilding ;
+    rdfs:label "the Albergo dell'Angelo"@en,
+        "l'albergo dell'Angelo"@it ;
+    skos:hiddenLabel "Angelo"@it,
+        "albergo dell'Angelo"@it,
+        "albergo dell’Angelo"@it ;
+    rtfo:isFictionalAnalogOf d:AlbergoPosta_real .
+
 d:CP_9ott a owl:NamedIndividual,
         rtfo:ChapterPlan ;
     rdfs:label "chapter plan «fine capitolo a) scoperta due (X) b) Interruzione…» (c. _9ott)"@en,
@@ -272335,6 +272447,11 @@ d:CP_9ott a owl:NamedIndividual,
         d:Irene_fictional,
         d:Nuto_fictional,
         d:Salto_fictional .
+
+d:eventVictim a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event victim"@en,
+        "vittima dell'evento"@it .
 
 d:DiscoveryCorpses_fictional a owl:NamedIndividual,
         rtfo:FictionalEvent ;
@@ -272447,16 +272564,6 @@ d:Page_API10201 a owl:NamedIndividual,
     rtfo:hasSignature "API10,201" ;
     rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
 
-d:ValinoTragedy_fictional a owl:NamedIndividual,
-        rtfo:FictionalEvent ;
-    rdfs:label "Valino's tragedy"@en,
-        "la tragedia del Valino"@it ;
-    rtfo:fictionallyTookPlaceIn d:CasottoGaminella_fictional ;
-    rtfo:hasFictionalParticipant d:Cinto_fictional,
-        d:Rosina_fictional,
-        d:Valino_fictional ;
-    rtfo:hasStoryTime d:TS_story_ValinoTragedy .
-
 role:endogenetic a crm:E55_Type,
         skos:Concept ;
     skos:closeMatch geno:EndogenesisWitness ;
@@ -272500,6 +272607,17 @@ d:CP_5nov a owl:NamedIndividual,
         d:OldWomanDeath_fictional,
         d:SantaStory_fictional,
         d:SilviaDeath_fictional .
+
+d:ValinoTragedy_fictional a owl:NamedIndividual,
+        rtfo:FictionalEvent ;
+    rdfs:label "Valino's tragedy"@en,
+        "la tragedia del Valino"@it ;
+    rtfo:fictionallyTookPlaceIn d:CasottoGaminella_fictional ;
+    rtfo:hasFictionalParticipant d:Cinto_fictional,
+        d:Rosina_fictional,
+        d:SuoceraValino_fictional,
+        d:Valino_fictional ;
+    rtfo:hasStoryTime d:TS_story_ValinoTragedy .
 
 d:mfn_useTick a crm:E55_Type,
         owl:NamedIndividual ;
@@ -272593,13 +272711,6 @@ d:Cirino_fictional a owl:NamedIndividual,
         "Cirino, il servitore della Mora"@it ;
     skos:hiddenLabel "Cirino"@it ;
     rtfo:hasNote "Romanzo, cap. XIV: «Chi mi accolse alla Mora fu Cirino il servitore»."@it .
-
-d:Arturo_fictional a owl:NamedIndividual,
-        rtfo:FictionalCharacter ;
-    rdfs:label "Arturo"@en,
-        "Arturo"@it ;
-    skos:hiddenLabel "Arturo"@it ;
-    rtfo:hasTrait d:Trait_gambler .
 
 d:Crevalcuore_fictional a owl:NamedIndividual,
         rtfo:FictionalPlace ;
@@ -272734,6 +272845,13 @@ d:ListOfCharacters_1 a owl:NamedIndividual,
         d:Varino_fictional,
         d:Vincenzo_fictional .
 
+d:Arturo_fictional a owl:NamedIndividual,
+        rtfo:FictionalCharacter ;
+    rdfs:label "Arturo"@en,
+        "Arturo"@it ;
+    skos:hiddenLabel "Arturo"@it ;
+    rtfo:hasTrait d:Trait_gambler .
+
 d:ThematicAssignment a owl:NamedIndividual,
         rtfo:ThemeType ;
     rdfs:label "thematic assignment"@en,
@@ -272764,6 +272882,13 @@ d:IntertextualReference a owl:NamedIndividual,
         rtfo:IntertextualityType ;
     rdfs:label "intertextual reference"@en,
         "riferimento intertestuale"@it .
+
+d:Emilia_fictional a owl:NamedIndividual,
+        rtfo:FictionalCharacter ;
+    rdfs:label "Emilia, a maid at the Mora"@en,
+        "l'Emilia, donna di servizio della Mora"@it ;
+    skos:hiddenLabel "Emilia"@it ;
+    rtfo:hasNote "Dipendente del sor Matteo alla Mora. Sarà proprio Emilia a mettergli il nome di Anguilla, a immaginare che sia figlio di un saltimbanco o di una capra dell'alta Langa; anche se poi lui, scherzando, dirà di esser figlio di un prete."@it .
 
 rtfo:Testimony a owl:Class ;
     rdfs:label "Testimony"@en,
@@ -273054,15 +273179,6 @@ d:narrativeOrder a owl:NamedIndividual,
     rdfs:label "narrative order"@en,
         "posizione nel racconto"@it .
 
-d:Irene_fictional a owl:NamedIndividual,
-        rtfo:FictionalCharacter ;
-    rdfs:label "Irene"@en,
-        "Irene"@it ;
-    skos:hiddenLabel "Irene"@it ;
-    rtfo:hasState d:residence_Nizza ;
-    rtfo:hasTrait d:Trait_languid,
-        d:wishToEscape .
-
 d:Pub_Chapter_16 a owl:NamedIndividual,
         rtfo:Chapter ;
     rdfs:label "chapter XVI (1950 edition)"@en,
@@ -273073,19 +273189,14 @@ d:Pub_Chapter_16 a owl:NamedIndividual,
     rtfo:refersTo d:Cinto_fictional,
         d:Rosina_fictional .
 
-rtfo:EventRelation a owl:Class ;
-    rdfs:label "Event attribution"@en,
-        "Attribuzione di evento"@it ;
-    rdfs:comment "Assigns participants, place, agent, victim or motive to an event."@en,
-        "Assegna partecipanti o luogo a un evento."@it ;
-    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
-    rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom [ a owl:Class ;
-                    owl:unionOf ( rtfo:FictionalEvent rtfo:RealEvent ) ] ;
-            owl:onProperty rtfo:hasSubject ],
-        rtfo:InterpretativeRelation ;
-    skos:definition "Assigns participants, place, agent, victim or motive to an event."@en,
-        "Assegna partecipanti o luogo a un evento."@it .
+d:Irene_fictional a owl:NamedIndividual,
+        rtfo:FictionalCharacter ;
+    rdfs:label "Irene"@en,
+        "Irene"@it ;
+    skos:hiddenLabel "Irene"@it ;
+    rtfo:hasState d:residence_Nizza ;
+    rtfo:hasTrait d:Trait_languid,
+        d:wishToEscape .
 
 d:Pub_Chapter_4 a owl:NamedIndividual,
         rtfo:Chapter ;
@@ -273111,6 +273222,20 @@ d:Pub_Chapter_5 a owl:NamedIndividual,
         d:SuoceraValino_fictional,
         d:Valino_fictional .
 
+rtfo:EventRelation a owl:Class ;
+    rdfs:label "Event attribution"@en,
+        "Attribuzione di evento"@it ;
+    rdfs:comment "Assigns participants, place, agent, victim or motive to an event."@en,
+        "Assegna partecipanti o luogo a un evento."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( rtfo:FictionalEvent rtfo:RealEvent ) ] ;
+            owl:onProperty rtfo:hasSubject ],
+        rtfo:InterpretativeRelation ;
+    skos:definition "Assigns participants, place, agent, victim or motive to an event."@en,
+        "Assegna partecipanti o luogo a un evento."@it .
+
 d:Pub_Chapter_15 a owl:NamedIndividual,
         rtfo:Chapter ;
     rdfs:label "chapter XV (1950 edition)"@en,
@@ -273119,6 +273244,7 @@ d:Pub_Chapter_15 a owl:NamedIndividual,
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isTextualPartOf d:E_Edition1950b ;
     rtfo:refersTo d:Cirino_fictional,
+        d:Emilia_fictional,
         d:Lanzone_fictional,
         d:Matteo_fictional,
         d:Mora_fictional,
@@ -273134,6 +273260,7 @@ d:Pub_Chapter_20 a owl:NamedIndividual,
     rtfo:isTextualPartOf d:E_Edition1950b ;
     rtfo:refersTo d:Bathing_fictional,
         d:Cirino_fictional,
+        d:Emilia_fictional,
         d:Gaminella_fictional,
         d:Irene_fictional,
         d:Nido_fictional,
@@ -273229,8 +273356,8 @@ d:E_Appunti_API10 a owl:NamedIndividual,
         d:TextualUnit_6,
         d:TextualUnit_7,
         d:TextualUnit_8 ;
-    dcterms:description "Triples inferred by rules R4/R5 (559 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (559 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R4/R5 (561 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R4/R5 (561 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
@@ -273255,8 +273382,10 @@ d:Pub_Chapter_19 a owl:NamedIndividual,
     rtfo:hasChapterTitle "XIX" ;
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isTextualPartOf d:E_Edition1950b ;
-    rtfo:refersTo d:Angiolina_fictional,
+    rtfo:refersTo d:AlbergoAngelo_fictional,
+        d:Angiolina_fictional,
         d:Cirino_fictional,
+        d:Emilia_fictional,
         d:FestaLontana_fictional,
         d:Giulia_fictional,
         d:Nizza_fictional,
@@ -273272,6 +273401,7 @@ d:Pub_Chapter_25 a owl:NamedIndividual,
     rtfo:refersTo d:Alba_fictional,
         d:Canelli_fictional,
         d:Crevalcuore_fictional,
+        d:Emilia_fictional,
         d:Irene_fictional,
         d:Lanzone_fictional,
         d:Mora_fictional,
@@ -273289,6 +273419,7 @@ d:Pub_Chapter_18 a owl:NamedIndividual,
         d:Canelli_fictional,
         d:Cirino_fictional,
         d:Elvira_fictional,
+        d:Emilia_fictional,
         d:Irene_fictional,
         d:Matteo_fictional,
         d:Nuto_fictional,
@@ -273304,7 +273435,9 @@ d:Pub_Chapter_24 a owl:NamedIndividual,
     rtfo:hasChapterTitle "XXIV" ;
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isTextualPartOf d:E_Edition1950b ;
-    rtfo:refersTo d:Crevalcuore_fictional,
+    rtfo:refersTo d:Arturo_fictional,
+        d:Crevalcuore_fictional,
+        d:Emilia_fictional,
         d:Genova_fictional,
         d:Irene_fictional,
         d:Matteo_fictional,
@@ -273342,7 +273475,8 @@ d:Pub_Chapter_21 a owl:NamedIndividual,
     rtfo:hasChapterTitle "XXI" ;
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isTextualPartOf d:E_Edition1950b ;
-    rtfo:refersTo d:Genova_fictional,
+    rtfo:refersTo d:Emilia_fictional,
+        d:Genova_fictional,
         d:Irene_fictional,
         d:Mora_fictional,
         d:Rossane_fictional,
@@ -273360,6 +273494,7 @@ d:Pub_Chapter_31 a owl:NamedIndividual,
         d:Departure_fictional,
         d:Gaminella_fictional,
         d:Genova_fictional,
+        d:Irene_fictional,
         d:Matteo_fictional,
         d:Mora_fictional,
         d:Nuto_fictional,
@@ -273374,7 +273509,8 @@ d:Pub_Chapter_3 a owl:NamedIndividual,
     rtfo:hasChapterTitle "III" ;
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isTextualPartOf d:E_Edition1950b ;
-    rtfo:refersTo d:Bubbio_fictional,
+    rtfo:refersTo d:America_fictional,
+        d:Bubbio_fictional,
         d:Canelli_fictional,
         d:Nizza_fictional,
         d:Nora_fictional .
@@ -273412,7 +273548,8 @@ d:Pub_Chapter_26 a owl:NamedIndividual,
     rtfo:hasChapterTitle "XXVI" ;
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isTextualPartOf d:E_Edition1950b ;
-    rtfo:refersTo d:Cinto_fictional,
+    rtfo:refersTo d:America_fictional,
+        d:Cinto_fictional,
         d:Genova_fictional,
         d:Mora_fictional,
         d:Nuto_fictional,
@@ -273431,6 +273568,7 @@ d:Pub_Chapter_29 a owl:NamedIndividual,
     rtfo:refersTo d:Arturo_fictional,
         d:DomesticViolence_fictional,
         d:Elvira_fictional,
+        d:Emilia_fictional,
         d:Gaminella_fictional,
         d:Genova_fictional,
         d:IreneArturo_fictional,
@@ -273523,7 +273661,8 @@ d:Pub_Chapter_8 a owl:NamedIndividual,
     rtfo:hasChapterTitle "VIII" ;
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isTextualPartOf d:E_Edition1950b ;
-    rtfo:refersTo d:America_fictional,
+    rtfo:refersTo d:AlbergoAngelo_fictional,
+        d:America_fictional,
         d:Cavaliere_fictional,
         d:Cinto_fictional .
 
@@ -273534,7 +273673,8 @@ d:Pub_Chapter_28 a owl:NamedIndividual,
     rtfo:hasChapterTitle "XXVIII" ;
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isTextualPartOf d:E_Edition1950b ;
-    rtfo:refersTo d:Arturo_fictional,
+    rtfo:refersTo d:America_fictional,
+        d:Arturo_fictional,
         d:Canelli_fictional,
         d:Crevalcuore_fictional,
         d:Genova_fictional,
@@ -273554,7 +273694,8 @@ d:Pub_Chapter_6 a owl:NamedIndividual,
     rtfo:hasChapterTitle "VI" ;
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isTextualPartOf d:E_Edition1950b ;
-    rtfo:refersTo d:Canelli_fictional,
+    rtfo:refersTo d:AlbergoAngelo_fictional,
+        d:Canelli_fictional,
         d:Cinto_fictional,
         d:Gaminella_fictional,
         d:Mentina_fictional,
@@ -273633,7 +273774,8 @@ d:Pub_Chapter_2 a owl:NamedIndividual,
     rtfo:hasChapterTitle "II" ;
     rtfo:inStage d:E_Edition1950b ;
     rtfo:isTextualPartOf d:E_Edition1950b ;
-    rtfo:refersTo d:America_fictional,
+    rtfo:refersTo d:AlbergoAngelo_fictional,
+        d:America_fictional,
         d:Mora_fictional,
         d:Nuto_fictional,
         d:Padrino_fictional .
@@ -273791,8 +273933,8 @@ d:E_Edition1950b a owl:NamedIndividual,
         rtfo:CompleteExpression ;
     rdfs:label "Second edition, Einaudi, October 1950 (base text of Grasso 2020 and Oscar 2021)"@en,
         "Seconda edizione, Einaudi, ottobre 1950 (testo base di Grasso 2020 e Oscar 2021)"@it ;
-    dcterms:description "Triples inferred by rules R4/R5 (1107 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (1107 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R4/R5 (1142 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R4/R5 (1142 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione ;
@@ -273804,8 +273946,8 @@ d:E_Typescript_FE16RomanziIV a owl:NamedIndividual,
     rdfs:label "Typescript dA (FE 16)"@en,
         "Dattiloscritto dA (FE 16)"@it ;
     lrmoo:R76_is_derivative_of d:E_Manuscript_API10 ;
-    dcterms:description "Triples inferred by rules R4/R5 (543 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (543 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R4/R5 (570 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R4/R5 (570 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione ;
@@ -273816,8 +273958,8 @@ d:E_Manuscript_API10 a owl:NamedIndividual,
         rtfo:CompleteExpression ;
     rdfs:label "Manuscript A (AP I 10)"@en,
         "Manoscritto A (AP I 10)"@it ;
-    dcterms:description "Triples inferred by rules R4/R5 (771 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (771 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R4/R5 (814 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R4/R5 (814 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione ;

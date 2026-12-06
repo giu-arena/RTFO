@@ -16,6 +16,43 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+g:meta {
+    g:menzioni a prov:Entity ;
+        rdfs:label "Mentions of entities in the texts (apparatus and avant-text)"@en,
+            "Menzioni delle entità nei testi (apparato e avantesto)"@it ;
+        prov:wasDerivedFrom g:apparato-grasso,
+            g:rtfo ;
+        prov:wasGeneratedBy d:Activity_menzioni .
+
+    d:Activity_menzioni a prov:Activity ;
+        rdfs:label "Name recognition in the texts"@en,
+            "Riconoscimento dei nomi nei testi"@it ;
+        rdfs:comment "Every apparatus reading (rdf:value) and every text of the avant-text or of the novel (rtfo:hasTextContent of notes, plans, sketches, textual units, zones, passages) that contains a name form of a fictional entity (skos:hiddenLabel, whole word, capitalised) gets rtfo:refersTo to the entity. Ambiguous forms (Santa Ana, America del Sud, Angelo, Posta, casotto di Gaminella) are excluded or restricted. It is not an interpretation: it only says that the text names the entity."@en,
+            "Ogni lezione dell'apparato (rdf:value) e ogni testo d'avantesto o del romanzo (rtfo:hasTextContent di appunti, scalette, abbozzi, unità testuali, zone, passi) che contiene una forma del nome di un'entità finzionale (skos:hiddenLabel, a parola intera e con la maiuscola) riceve rtfo:refersTo verso l'entità. Le forme ambigue (Santa Ana, America del Sud, Angelo, Posta, casotto di Gaminella) sono escluse o ristrette. Non è un'interpretazione: dice solo che il testo nomina l'entità."@it ;
+        prov:endedAtTime "2026-12-06T00:00:00"^^xsd:dateTime ;
+        prov:wasAssociatedWith d:GiuseppeArena .
+
+    g:apparato-grasso a prov:Entity ;
+        rdfs:label "Genetic apparatus of the Grasso 2020 critical edition"@en,
+            "Apparato genetico dell'edizione critica Grasso 2020"@it ;
+        dcterms:description "The apparatus entries of M. Grasso's critical edition (2020), encoded by Giuseppe Arena with the Critical Apparatus Ontology: one reading per witness and phase. The apparatus notes (crm:P3_has_note) are by M. Grasso, reproduced with her permission. Entries with rtfo:apparatusWarning have a reading order to be checked against the edition."@en,
+            "Le voci d'apparato dell'edizione critica di M. Grasso (2020), codificate da Giuseppe Arena con la Critical Apparatus Ontology: una lezione per testimone e per fase. Le note d'apparato (crm:P3_has_note) sono di M. Grasso, riprodotte con la sua autorizzazione. Le voci con rtfo:apparatusWarning hanno un ordine delle lezioni da verificare sull'edizione."@it ;
+        prov:wasAttributedTo d:GiuseppeArena ;
+        prov:wasDerivedFrom d:Grasso2020 .
+
+    g:rtfo a prov:Entity ;
+        rdfs:label "RTFO: attributions, texts, avant-text, characters and places"@en,
+            "RTFO: attribuzioni, testi, avantesto, personaggi e luoghi"@it ;
+        dcterms:creator "Giuseppe Arena"@it ;
+        dcterms:description "Giuseppe Arena's research graph on the genesis of La luna e i falò. Each attribution (crm:E13_Attribute_Assignment) states who holds it (crm:P14_carried_out_by), on which source (rtfo:hasSource) and with which criterion (hico:hasInterpretationCriterion): attributions by other scholars (Grasso, Di Silvestro, Sichera, Vaccaneo) remain in their names. Derived shortcuts are generated only from Giuseppe Arena's attributions."@en,
+            "Grafo di ricerca di Giuseppe Arena sulla genesi della Luna e i falò. Ogni attribuzione (crm:E13_Attribute_Assignment) dice chi la sostiene (crm:P14_carried_out_by), su quale fonte (rtfo:hasSource) e con quale criterio (hico:hasInterpretationCriterion): le attribuzioni di altri studiosi (Grasso, Di Silvestro, Sichera, Vaccaneo) restano a nome loro. Le scorciatoie derivate partono solo dalle attribuzioni di Giuseppe Arena."@it ;
+        prov:wasAttributedTo d:GiuseppeArena ;
+        prov:wasDerivedFrom <https://doi.org/10.3390/h14080162> .
+
+    d:GiuseppeArena a prov:Agent ;
+        rdfs:label "Giuseppe Arena"@it .
+}
+
 g:rtfo {
     d:AE_I_43 a rtfo:ApparatusEntry ;
         rdfs:label "Apparatus, ch. I"@en,
@@ -1107,6 +1144,17 @@ g:rtfo {
         rtfo:assignsRelationPropertyOfType d:eventPlace ;
         rtfo:hasNote "La casa che il Valino brucia è il casotto di Gaminella, dove era cresciuto il narratore."@it ;
         rtfo:hasObject d:CasottoGaminella_fictional ;
+        rtfo:hasSource d:TC_XXVI_Valino ;
+        rtfo:hasSubject d:ValinoTragedy_fictional .
+
+    d:ER_ValinoTragedy_victim_SuoceraValino a rtfo:EventRelation ;
+        rdfs:label "the Valino tragedy — has victim — the old woman of the Valino's house [source: passage «Ha bruciato la casa, – ripeteva Cinto…»]"@en,
+            "la tragedia del Valino — ha come vittima — la vecchia di casa del Valino [fonte: passo «Ha bruciato la casa, – ripeteva Cinto…»]"@it ;
+        hico:hasInterpretationCriterion crit:criticalInterpretation ;
+        crm:P14_carried_out_by d:GiuseppeArena ;
+        rtfo:assignsRelationPropertyOfType d:eventVictim ;
+        rtfo:hasNote "«ha ammazzato Rosina e la nonna»: la nonna di Cinto è la vecchia di casa del Valino."@it ;
+        rtfo:hasObject d:SuoceraValino_fictional ;
         rtfo:hasSource d:TC_XXVI_Valino ;
         rtfo:hasSubject d:ValinoTragedy_fictional .
 
@@ -2961,6 +3009,13 @@ g:rtfo {
         rtfo:hasSource d:Letter_19420625_Pivano,
             d:Letter_19420627_Pivano ;
         rtfo:hasSubject d:Letter_19420627_Pivano .
+
+    d:TC_XXI_Rosanne a rtfo:TextChunk ;
+        rdfs:label "passage «Nei mesi che Rosanne fu la mia ragazza» (ch. XXI)"@en,
+            "passo «Nei mesi che Rosanne fu la mia ragazza» (cap. XXI)"@it ;
+        rtfo:hasTextContent "Nei mesi che Rosanne fu la mia ragazza" ;
+        rtfo:inStage d:E_Edition1950b ;
+        rtfo:isPassageOf d:Pub_Chapter_21 .
 
     d:TC_XXI_Teresa a rtfo:TextChunk ;
         rdfs:label "passage «Teresa era la cameriera e mi canzonava per…» (ch. XXI)"@en,
@@ -12426,14 +12481,6 @@ g:rtfo {
         rtfo:inStage d:E_Edition1950b ;
         rtfo:isTextualPartOf d:E_Edition1950b .
 
-    d:Pub_Chapter_21 a rtfo:Chapter ;
-        rdfs:label "chapter XXI (1950 edition)"@en,
-            "cap. XXI (edizione 1950)"@it ;
-        rtfo:hasChapterTitle "XXI" ;
-        rtfo:inStage d:E_Edition1950b ;
-        rtfo:isTextualPartOf d:E_Edition1950b ;
-        rtfo:refersTo d:Rossane_fictional .
-
     d:Pub_Chapter_3 a rtfo:Chapter ;
         rdfs:label "chapter III (1950 edition)"@en,
             "cap. III (edizione 1950)"@it ;
@@ -13384,6 +13431,14 @@ g:rtfo {
             d:Emilia_fictional,
             d:Lanzone_fictional .
 
+    d:Pub_Chapter_21 a rtfo:Chapter ;
+        rdfs:label "chapter XXI (1950 edition)"@en,
+            "cap. XXI (edizione 1950)"@it ;
+        rtfo:hasChapterTitle "XXI" ;
+        rtfo:inStage d:E_Edition1950b ;
+        rtfo:isTextualPartOf d:E_Edition1950b ;
+        rtfo:refersTo d:Rossane_fictional .
+
     d:Pub_Chapter_22 a rtfo:Chapter ;
         rdfs:label "chapter XXII (1950 edition)"@en,
             "cap. XXII (edizione 1950)"@it ;
@@ -13449,11 +13504,6 @@ g:rtfo {
         rdfs:label "A. Sichera, Introduction, in C. Pavese, La luna e i falò, ed. A. Sichera and A. Di Silvestro, Mondadori 2021, pp. V–XXXIV"@en,
             "A. Sichera, Introduzione, in C. Pavese, La luna e i falò, a cura di A. Sichera e A. Di Silvestro, Mondadori 2021, pp. V–XXXIV"@it ;
         rtfo:hasAuthor d:AntonioSichera .
-
-    d:SuoceraValino_fictional a rtfo:FictionalCharacter ;
-        rdfs:label "the old woman in Valino's house"@en,
-            "la vecchia di casa del Valino"@it ;
-        rtfo:hasNote "Nel romanzo è «la vecchia» di casa del Valino (capp. V, VI, XXVI)."@it .
 
     d:Symbol_Falo a rtfo:Symbol ;
         rdfs:label "the bonfire: agrarian rite and pyre"@en,
@@ -13974,6 +14024,11 @@ g:rtfo {
             "la morte di Silvia"@it ;
         rtfo:hasStoryTime d:TS_story_SilviaDeath .
 
+    d:SuoceraValino_fictional a rtfo:FictionalCharacter ;
+        rdfs:label "the old woman in Valino's house"@en,
+            "la vecchia di casa del Valino"@it ;
+        rtfo:hasNote "Nel romanzo è «la vecchia» di casa del Valino (capp. V, VI, XXVI)."@it .
+
     d:TC_I_ritorno a rtfo:TextChunk ;
         rdfs:label "passage «C’è una ragione perché sono tornato in questo…» (ch. I)"@en,
             "passo «C’è una ragione perché sono tornato in questo…» (cap. I)"@it ;
@@ -14235,13 +14290,6 @@ g:rtfo {
         rtfo:inStage d:E_Edition1950b ;
         rtfo:isPassageOf d:Pub_Chapter_18 .
 
-    d:TC_XXVI_Valino a rtfo:TextChunk ;
-        rdfs:label "passage «Ha bruciato la casa, – ripeteva Cinto. –…» (ch. XXVI)"@en,
-            "passo «Ha bruciato la casa, – ripeteva Cinto. –…» (cap. XXVI)"@it ;
-        rtfo:hasTextContent "Ha bruciato la casa, – ripeteva Cinto. – Voleva ammazzarmi… Si è impiccato… ha bruciato la casa… – Avranno rovesciato la lampada, – dissi. – No no, – gridò Cinto, – ha ammazzato Rosina e la nonna. Voleva ammazzarmi ma non l’ho lasciato… Poi ha dato fuoco alla paglia e mi cercava ancora, ma io avevo il coltello e allora si è impiccato nella vigna" ;
-        rtfo:inStage d:E_Edition1950b ;
-        rtfo:isPassageOf d:Pub_Chapter_26 .
-
     d:TU_297v_haipiu a rtfo:TextualUnit ;
         rdfs:label "note «26. Hai più visto nessuno? chiede Nuto. L'America…» (f. 297v)"@en,
             "appunto «26. Hai più visto nessuno? chiede Nuto. L'America…» (c. 297v)"@it ;
@@ -14467,6 +14515,13 @@ g:rtfo {
         rtfo:isPassageOf d:Pub_Chapter_29 ;
         rtfo:refersTo d:Arturo_fictional,
             d:Silvia_fictional .
+
+    d:TC_XXVI_Valino a rtfo:TextChunk ;
+        rdfs:label "passage «Ha bruciato la casa, – ripeteva Cinto. –…» (ch. XXVI)"@en,
+            "passo «Ha bruciato la casa, – ripeteva Cinto. –…» (cap. XXVI)"@it ;
+        rtfo:hasTextContent "Ha bruciato la casa, – ripeteva Cinto. – Voleva ammazzarmi… Si è impiccato… ha bruciato la casa… – Avranno rovesciato la lampada, – dissi. – No no, – gridò Cinto, – ha ammazzato Rosina e la nonna. Voleva ammazzarmi ma non l’ho lasciato… Poi ha dato fuoco alla paglia e mi cercava ancora, ma io avevo il coltello e allora si è impiccato nella vigna" ;
+        rtfo:inStage d:E_Edition1950b ;
+        rtfo:isPassageOf d:Pub_Chapter_26 .
 
     d:TC_XXXII_salita a rtfo:TextChunk ;
         rdfs:label "passage «guardava le stoppie, le vigne vuote, il versante…» (ch. XXXII)"@en,
@@ -15206,11 +15261,6 @@ VIC Grande festa ascensione.""" ;
         rtfo:refersTo d:DiscoveryCorpses_fictional,
             d:Moro_fictional .
 
-    d:ValinoTragedy_fictional a rtfo:FictionalEvent ;
-        rdfs:label "Valino's tragedy"@en,
-            "la tragedia del Valino"@it ;
-        rtfo:hasStoryTime d:TS_story_ValinoTragedy .
-
     d:Canelli_fictional a rtfo:FictionalCity ;
         rdfs:label "Canelli (in the novel)"@en,
             "Canelli (nel romanzo)"@it ;
@@ -15227,9 +15277,10 @@ VIC Grande festa ascensione.""" ;
             "il Salto"@it ;
         skos:hiddenLabel "Salto"@it .
 
-    d:eventVictim a rtfo:EventRelationType ;
-        rdfs:label "event victim"@en,
-            "vittima dell'evento"@it .
+    d:ValinoTragedy_fictional a rtfo:FictionalEvent ;
+        rdfs:label "Valino's tragedy"@en,
+            "la tragedia del Valino"@it ;
+        rtfo:hasStoryTime d:TS_story_ValinoTragedy .
 
     d:topographicSimilarity a rtfo:SimilarityRelationType ;
         rdfs:label "topographic similarity"@en,
@@ -15254,6 +15305,10 @@ VIC Grande festa ascensione.""" ;
             "Santa (Santina), la figlia minore del sor Matteo"@it ;
         skos:hiddenLabel "Santa"@it,
             "Santina"@it .
+
+    d:eventVictim a rtfo:EventRelationType ;
+        rdfs:label "event victim"@en,
+            "vittima dell'evento"@it .
 
     d:occupation a rtfo:StateType ;
         rdfs:label "occupation"@en,
@@ -15638,6 +15693,8 @@ g:menzioni {
 
     d:rdg_app_III_126_T rtfo:refersTo d:Nora_fictional .
 
+    d:rdg_app_III_136_1 rtfo:refersTo d:America_fictional .
+
     d:rdg_app_III_159_1 rtfo:refersTo d:Nora_fictional .
 
     d:rdg_app_III_159_2 rtfo:refersTo d:Nora_fictional .
@@ -15663,6 +15720,14 @@ g:menzioni {
     d:rdg_app_III_73_1 rtfo:refersTo d:Canelli_fictional .
 
     d:rdg_app_III_77_1 rtfo:refersTo d:Bubbio_fictional .
+
+    d:rdg_app_III_7_2 rtfo:refersTo d:America_fictional .
+
+    d:rdg_app_III_7_3 rtfo:refersTo d:America_fictional .
+
+    d:rdg_app_III_7_T rtfo:refersTo d:America_fictional .
+
+    d:rdg_app_III_80_1 rtfo:refersTo d:America_fictional .
 
     d:rdg_app_III_90_1 rtfo:refersTo d:Nizza_fictional .
 
@@ -15706,6 +15771,10 @@ g:menzioni {
 
     d:rdg_app_II_157_T rtfo:refersTo d:Mora_fictional .
 
+    d:rdg_app_II_191_2 rtfo:refersTo d:Alba_fictional .
+
+    d:rdg_app_II_191_3 rtfo:refersTo d:Alba_fictional .
+
     d:rdg_app_II_209_2 rtfo:refersTo d:Nuto_fictional .
 
     d:rdg_app_II_209_3 rtfo:refersTo d:Nuto_fictional .
@@ -15727,6 +15796,10 @@ g:menzioni {
     d:rdg_app_II_231_5 rtfo:refersTo d:Cassinasco_fictional .
 
     d:rdg_app_II_231_6 rtfo:refersTo d:Oakland_fictional .
+
+    d:rdg_app_II_3_5 rtfo:refersTo d:AlbergoAngelo_fictional .
+
+    d:rdg_app_II_3_T rtfo:refersTo d:AlbergoAngelo_fictional .
 
     d:rdg_app_II_73_2 rtfo:refersTo d:Mora_fictional .
 
@@ -15798,6 +15871,8 @@ g:menzioni {
     d:rdg_app_IV_38_3 rtfo:refersTo d:Nuto_fictional .
 
     d:rdg_app_IV_38_T rtfo:refersTo d:Nuto_fictional .
+
+    d:rdg_app_IV_3_4 rtfo:refersTo d:AlbergoAngelo_fictional .
 
     d:rdg_app_IV_42_1 rtfo:refersTo d:Nuto_fictional .
 
@@ -15951,6 +16026,10 @@ g:menzioni {
 
     d:rdg_app_I_210_1 rtfo:refersTo d:Belbo_fictional .
 
+    d:rdg_app_I_218_1 rtfo:refersTo d:Orto_fictional .
+
+    d:rdg_app_I_218_2 rtfo:refersTo d:Orto_fictional .
+
     d:rdg_app_I_218_3 rtfo:refersTo d:Salto_fictional .
 
     d:rdg_app_I_218_T rtfo:refersTo d:Salto_fictional .
@@ -15962,6 +16041,10 @@ g:menzioni {
     d:rdg_app_I_245_3 rtfo:refersTo d:Nuto_fictional .
 
     d:rdg_app_I_245_T rtfo:refersTo d:Nuto_fictional .
+
+    d:rdg_app_I_248_1 rtfo:refersTo d:Orto_fictional .
+
+    d:rdg_app_I_248_2 rtfo:refersTo d:Orto_fictional .
 
     d:rdg_app_I_248_3 rtfo:refersTo d:Salto_fictional .
 
@@ -16019,6 +16102,10 @@ g:menzioni {
     d:rdg_app_VIII_100_T rtfo:refersTo d:Cavaliere_fictional .
 
     d:rdg_app_VIII_105_1 rtfo:refersTo d:Cavaliere_fictional .
+
+    d:rdg_app_VIII_13_3 rtfo:refersTo d:AlbergoAngelo_fictional .
+
+    d:rdg_app_VIII_13_T rtfo:refersTo d:AlbergoAngelo_fictional .
 
     d:rdg_app_VIII_186_2 rtfo:refersTo d:Cavaliere_fictional .
 
@@ -16157,6 +16244,12 @@ g:menzioni {
     d:rdg_app_VI_158_3 rtfo:refersTo d:Canelli_fictional .
 
     d:rdg_app_VI_158_T rtfo:refersTo d:Canelli_fictional .
+
+    d:rdg_app_VI_159_2 rtfo:refersTo d:AlbergoAngelo_fictional .
+
+    d:rdg_app_VI_159_3 rtfo:refersTo d:AlbergoAngelo_fictional .
+
+    d:rdg_app_VI_159_T rtfo:refersTo d:AlbergoAngelo_fictional .
 
     d:rdg_app_VI_169_1 rtfo:refersTo d:Salto_fictional .
 
@@ -16320,15 +16413,32 @@ g:menzioni {
 
     d:rdg_app_XII_99_T rtfo:refersTo d:Alba_fictional .
 
+    d:rdg_app_XIV_114_4 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XIV_114_5 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XIV_114_T rtfo:refersTo d:Emilia_fictional .
+
     d:rdg_app_XIV_116_1 rtfo:refersTo d:Cirino_fictional .
 
     d:rdg_app_XIV_116_3 rtfo:refersTo d:Cirino_fictional .
 
     d:rdg_app_XIV_116_T rtfo:refersTo d:Cirino_fictional .
 
+    d:rdg_app_XIV_118_1 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XIV_119_1 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XIV_119_3 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XIV_119_4 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XIV_119_T rtfo:refersTo d:Emilia_fictional .
+
     d:rdg_app_XIV_140_1 rtfo:refersTo d:Belbo_fictional,
             d:Canelli_fictional,
             d:Cirino_fictional,
+            d:Emilia_fictional,
             d:Gaminella_fictional,
             d:Matteo_fictional,
             d:Salto_fictional .
@@ -16336,6 +16446,7 @@ g:menzioni {
     d:rdg_app_XIV_140_2 rtfo:refersTo d:Belbo_fictional,
             d:Canelli_fictional,
             d:Cirino_fictional,
+            d:Emilia_fictional,
             d:Gaminella_fictional,
             d:Matteo_fictional,
             d:Salto_fictional .
@@ -16343,6 +16454,7 @@ g:menzioni {
     d:rdg_app_XIV_140_T rtfo:refersTo d:Belbo_fictional,
             d:Canelli_fictional,
             d:Cirino_fictional,
+            d:Emilia_fictional,
             d:Gaminella_fictional,
             d:Matteo_fictional,
             d:Salto_fictional .
@@ -16408,6 +16520,12 @@ g:menzioni {
 
     d:rdg_app_XIX_110_T rtfo:refersTo d:Nizza_fictional .
 
+    d:rdg_app_XIX_2_2 rtfo:refersTo d:AlbergoAngelo_fictional .
+
+    d:rdg_app_XIX_2_3 rtfo:refersTo d:AlbergoAngelo_fictional .
+
+    d:rdg_app_XIX_2_T rtfo:refersTo d:AlbergoAngelo_fictional .
+
     d:rdg_app_XIX_57_5 rtfo:refersTo d:Cassinasco_fictional .
 
     d:rdg_app_XIX_57_9 rtfo:refersTo d:Cirino_fictional .
@@ -16432,6 +16550,12 @@ g:menzioni {
 
     d:rdg_app_XIX_80_T rtfo:refersTo d:Cirino_fictional .
 
+    d:rdg_app_XIX_88_2 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XIX_88_3 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XIX_88_T rtfo:refersTo d:Emilia_fictional .
+
     d:rdg_app_XIX_sys1_1 rtfo:refersTo d:Gisella_fictional .
 
     d:rdg_app_XIX_sys1_2 rtfo:refersTo d:Gisella_fictional .
@@ -16454,6 +16578,8 @@ g:menzioni {
 
     d:rdg_app_XI_113_4 rtfo:refersTo d:Alba_fictional .
 
+    d:rdg_app_XI_87_1 rtfo:refersTo d:America_fictional .
+
     d:rdg_app_XVIII_106_T rtfo:refersTo d:SantAntonino_fictional .
 
     d:rdg_app_XVIII_12_1 rtfo:refersTo d:Gisella_fictional .
@@ -16473,6 +16599,10 @@ g:menzioni {
     d:rdg_app_XVIII_1_4 rtfo:refersTo d:Cirino_fictional .
 
     d:rdg_app_XVIII_1_T rtfo:refersTo d:Cirino_fictional .
+
+    d:rdg_app_XVIII_37_2 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XVIII_37_T rtfo:refersTo d:Emilia_fictional .
 
     d:rdg_app_XVIII_38_4 rtfo:refersTo d:Gisella_fictional .
 
@@ -16641,7 +16771,8 @@ g:menzioni {
 
     d:rdg_app_XVII_4_2 rtfo:refersTo d:Matteo_fictional .
 
-    d:rdg_app_XVII_5_1 rtfo:refersTo d:Nuto_fictional .
+    d:rdg_app_XVII_5_1 rtfo:refersTo d:Emilia_fictional,
+            d:Nuto_fictional .
 
     d:rdg_app_XVII_5_2 rtfo:refersTo d:Nuto_fictional .
 
@@ -16699,6 +16830,14 @@ g:menzioni {
 
     d:rdg_app_XVI_95_T rtfo:refersTo d:Rosina_fictional .
 
+    d:rdg_app_XV_106_1 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XV_106_2 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XV_106_3 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XV_106_T rtfo:refersTo d:Emilia_fictional .
+
     d:rdg_app_XV_12_1 rtfo:refersTo d:Padrino_fictional .
 
     d:rdg_app_XV_12_2 rtfo:refersTo d:Padrino_fictional .
@@ -16707,7 +16846,16 @@ g:menzioni {
 
     d:rdg_app_XV_12_T rtfo:refersTo d:Padrino_fictional .
 
-    d:rdg_app_XV_141_2 rtfo:refersTo d:Serafina_fictional .
+    d:rdg_app_XV_141_2 rtfo:refersTo d:Emilia_fictional,
+            d:Serafina_fictional .
+
+    d:rdg_app_XV_26_1 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XV_26_2 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XV_26_3 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XV_26_T rtfo:refersTo d:Emilia_fictional .
 
     d:rdg_app_XV_28_1 rtfo:refersTo d:Matteo_fictional .
 
@@ -16753,6 +16901,10 @@ g:menzioni {
 
     d:rdg_app_XXIII_112_1 rtfo:refersTo d:Gisella_fictional .
 
+    d:rdg_app_XXIII_122_1 rtfo:refersTo d:Irene_fictional .
+
+    d:rdg_app_XXIII_122_3 rtfo:refersTo d:Irene_fictional .
+
     d:rdg_app_XXIII_122_4 rtfo:refersTo d:Irene_fictional .
 
     d:rdg_app_XXIII_122_T rtfo:refersTo d:Irene_fictional .
@@ -16796,11 +16948,19 @@ g:menzioni {
 
     d:rdg_app_XXIII_48_2 rtfo:refersTo d:Matteo_fictional .
 
+    d:rdg_app_XXIII_49_2 rtfo:refersTo d:Arturo_fictional .
+
+    d:rdg_app_XXIII_49_3 rtfo:refersTo d:Arturo_fictional .
+
+    d:rdg_app_XXIII_49_T rtfo:refersTo d:Arturo_fictional .
+
     d:rdg_app_XXIII_52_1 rtfo:refersTo d:Gisella_fictional .
 
     d:rdg_app_XXIII_52_2 rtfo:refersTo d:Silvia_fictional .
 
     d:rdg_app_XXIII_52_T rtfo:refersTo d:Silvia_fictional .
+
+    d:rdg_app_XXIII_53_2 rtfo:refersTo d:Irene_fictional .
 
     d:rdg_app_XXIII_59_1 rtfo:refersTo d:Elvira_fictional .
 
@@ -16813,6 +16973,8 @@ g:menzioni {
     d:rdg_app_XXIII_60_4 rtfo:refersTo d:Santina_fictional .
 
     d:rdg_app_XXIII_60_T rtfo:refersTo d:Santina_fictional .
+
+    d:rdg_app_XXIII_67_1 rtfo:refersTo d:Arturo_fictional .
 
     d:rdg_app_XXIII_69_2 rtfo:refersTo d:Arturo_fictional .
 
@@ -16998,9 +17160,29 @@ g:menzioni {
 
     d:rdg_app_XXIV_108_T rtfo:refersTo d:Silvia_fictional .
 
+    d:rdg_app_XXIV_114_1 rtfo:refersTo d:Arturo_fictional .
+
+    d:rdg_app_XXIV_114_3 rtfo:refersTo d:Arturo_fictional .
+
+    d:rdg_app_XXIV_114_T rtfo:refersTo d:Arturo_fictional .
+
     d:rdg_app_XXIV_122_T rtfo:refersTo d:Santina_fictional .
 
+    d:rdg_app_XXIV_12_1 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXIV_12_2 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXIV_12_3 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXIV_12_T rtfo:refersTo d:Emilia_fictional .
+
     d:rdg_app_XXIV_24_1 rtfo:refersTo d:Canelli_fictional .
+
+    d:rdg_app_XXIV_29_2 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXIV_29_3 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXIV_29_T rtfo:refersTo d:Emilia_fictional .
 
     d:rdg_app_XXIV_32_2 rtfo:refersTo d:Nido_fictional .
 
@@ -17228,6 +17410,14 @@ g:menzioni {
 
     d:rdg_app_XXIX_128_7 rtfo:refersTo d:Santina_fictional .
 
+    d:rdg_app_XXIX_144_1 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXIX_144_2 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXIX_144_3 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXIX_144_T rtfo:refersTo d:Emilia_fictional .
+
     d:rdg_app_XXIX_154_1 rtfo:refersTo d:Mora_fictional .
 
     d:rdg_app_XXIX_154_2 rtfo:refersTo d:Mora_fictional .
@@ -17261,6 +17451,8 @@ g:menzioni {
     d:rdg_app_XXIX_55_3 rtfo:refersTo d:Gaminella_fictional .
 
     d:rdg_app_XXIX_55_T rtfo:refersTo d:Gaminella_fictional .
+
+    d:rdg_app_XXIX_66_1 rtfo:refersTo d:Irene_fictional .
 
     d:rdg_app_XXIX_69_1 rtfo:refersTo d:Nuto_fictional .
 
@@ -17379,6 +17571,14 @@ g:menzioni {
 
     d:rdg_app_XXI_42_T rtfo:refersTo d:Genova_fictional .
 
+    d:rdg_app_XXI_51_1 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXI_51_2 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXI_51_3 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXI_51_T rtfo:refersTo d:Emilia_fictional .
+
     d:rdg_app_XXI_5_2 rtfo:refersTo d:Gisella_fictional,
             d:Irene_fictional .
 
@@ -17483,6 +17683,14 @@ g:menzioni {
     d:rdg_app_XXVIII_132_4 rtfo:refersTo d:Genova_fictional .
 
     d:rdg_app_XXVIII_132_T rtfo:refersTo d:Genova_fictional .
+
+    d:rdg_app_XXVIII_133_1 rtfo:refersTo d:America_fictional .
+
+    d:rdg_app_XXVIII_133_2 rtfo:refersTo d:America_fictional .
+
+    d:rdg_app_XXVIII_133_3 rtfo:refersTo d:America_fictional .
+
+    d:rdg_app_XXVIII_133_T rtfo:refersTo d:America_fictional .
 
     d:rdg_app_XXVIII_140_5 rtfo:refersTo d:Elvira_fictional .
 
@@ -17803,6 +18011,12 @@ g:menzioni {
 
     d:rdg_app_XXVI_148_1 rtfo:refersTo d:America_fictional .
 
+    d:rdg_app_XXVI_148_2 rtfo:refersTo d:America_fictional .
+
+    d:rdg_app_XXVI_148_3 rtfo:refersTo d:America_fictional .
+
+    d:rdg_app_XXVI_148_T rtfo:refersTo d:America_fictional .
+
     d:rdg_app_XXVI_152_1 rtfo:refersTo d:Remo_fictional .
 
     d:rdg_app_XXVI_152_4 rtfo:refersTo d:Remo_fictional .
@@ -17928,6 +18142,12 @@ g:menzioni {
     d:rdg_app_XXV_63_2 rtfo:refersTo d:Irene_fictional .
 
     d:rdg_app_XXV_63_T rtfo:refersTo d:Irene_fictional .
+
+    d:rdg_app_XXV_71_1 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXV_71_2 rtfo:refersTo d:Emilia_fictional .
+
+    d:rdg_app_XXV_71_T rtfo:refersTo d:Emilia_fictional .
 
     d:rdg_app_XXV_7_1 rtfo:refersTo d:Santina_fictional .
 
@@ -18278,6 +18498,14 @@ g:menzioni {
 
     d:rdg_app_XXXI_6_1 rtfo:refersTo d:Cinto_fictional .
 
+    d:rdg_app_XXXI_79_1 rtfo:refersTo d:Irene_fictional .
+
+    d:rdg_app_XXXI_79_2 rtfo:refersTo d:Irene_fictional .
+
+    d:rdg_app_XXXI_79_3 rtfo:refersTo d:Irene_fictional .
+
+    d:rdg_app_XXXI_79_T rtfo:refersTo d:Irene_fictional .
+
     d:rdg_app_XXXI_88_1 rtfo:refersTo d:Gisella_fictional,
             d:Irene_fictional .
 
@@ -18536,15 +18764,19 @@ g:menzioni {
     d:rdg_app_XX_116_1 rtfo:refersTo d:Serafina_fictional .
 
     d:rdg_app_XX_116_3 rtfo:refersTo d:Cirino_fictional,
+            d:Emilia_fictional,
             d:Serafina_fictional .
 
     d:rdg_app_XX_116_4 rtfo:refersTo d:Cirino_fictional,
+            d:Emilia_fictional,
             d:Serafina_fictional .
 
     d:rdg_app_XX_116_5 rtfo:refersTo d:Cirino_fictional,
+            d:Emilia_fictional,
             d:Serafina_fictional .
 
     d:rdg_app_XX_116_T rtfo:refersTo d:Cirino_fictional,
+            d:Emilia_fictional,
             d:Serafina_fictional .
 
     d:rdg_app_XX_120_1 rtfo:refersTo d:Elvira_fictional .
@@ -18638,6 +18870,8 @@ g:menzioni {
 
     d:rdg_app_X_96_2 rtfo:refersTo d:Giulia_fictional .
 
+    d:TC_XXI_Rosanne rtfo:refersTo d:Rossane_fictional .
+
     d:TC_XXI_Teresa rtfo:refersTo d:Teresa_fictional .
 
     d:TC_IV_soldi rtfo:refersTo d:Nuto_fictional .
@@ -18651,13 +18885,15 @@ g:menzioni {
             d:Maurino_fictional .
 
     d:TC_VI_gamba rtfo:refersTo d:Cinto_fictional,
-            d:Mentina_fictional .
+            d:Mentina_fictional,
+            d:Orto_fictional .
 
     d:TC_XVIII_SantAntonino rtfo:refersTo d:SantAntonino_fictional .
 
     d:TC_XXIV_Silvia rtfo:refersTo d:Silvia_fictional .
 
-    d:TC_XXIX_carte rtfo:refersTo d:Arturo_fictional .
+    d:TC_XXIX_carte rtfo:refersTo d:Arturo_fictional,
+            d:Emilia_fictional .
 
     d:TC_XXX_Silvia rtfo:refersTo d:Irene_fictional,
             d:Silvia_fictional .
@@ -18679,7 +18915,10 @@ g:menzioni {
 
     d:TC_I_svolta rtfo:refersTo d:Belbo_fictional .
 
-    d:TC_VI_Orto rtfo:refersTo d:Mentina_fictional .
+    d:TC_VII_Orto rtfo:refersTo d:Orto_fictional .
+
+    d:TC_VI_Orto rtfo:refersTo d:Mentina_fictional,
+            d:Orto_fictional .
 
     d:TC_XVI_cinghia rtfo:refersTo d:Valino_fictional .
 
@@ -18702,12 +18941,15 @@ g:menzioni {
 
     d:TextualUnit_7 rtfo:refersTo d:Mora_fictional .
 
+    d:TC_II_Angelo rtfo:refersTo d:AlbergoAngelo_fictional .
+
     d:TC_XIV_Mora rtfo:refersTo d:Mora_fictional .
 
     d:TC_XIX_Cinto rtfo:refersTo d:Cinto_fictional,
             d:Gaminella_fictional .
 
-    d:TC_XIX_coltello rtfo:refersTo d:Cinto_fictional .
+    d:TC_XIX_coltello rtfo:refersTo d:AlbergoAngelo_fictional,
+            d:Cinto_fictional .
 
     d:TC_XXIV_contino rtfo:refersTo d:Irene_fictional,
             d:Silvia_fictional .
@@ -18757,10 +18999,8 @@ g:menzioni {
 
     d:TC_XVIII_Elvira rtfo:refersTo d:Elvira_fictional .
 
-    d:TC_XXVI_Valino rtfo:refersTo d:Cinto_fictional,
-            d:Rosina_fictional .
-
-    d:TU_297v_haipiu rtfo:refersTo d:Nuto_fictional .
+    d:TU_297v_haipiu rtfo:refersTo d:America_fictional,
+            d:Nuto_fictional .
 
     d:TextChunk_5 rtfo:refersTo d:Gaminella_fictional .
 
@@ -18777,6 +19017,9 @@ g:menzioni {
     d:TC_XXIX_Arturo rtfo:refersTo d:Arturo_fictional,
             d:Irene_fictional,
             d:Silvia_fictional .
+
+    d:TC_XXVI_Valino rtfo:refersTo d:Cinto_fictional,
+            d:Rosina_fictional .
 
     d:TC_XXXII_salita rtfo:refersTo d:Belbo_fictional,
             d:Gaminella_fictional .
@@ -18838,6 +19081,8 @@ g:menzioni {
     d:TU_301_ricerca rtfo:refersTo d:Angiolina_fictional,
             d:Gianni_fictional,
             d:Moro_fictional .
+
+    d:TextualUnit_5 rtfo:refersTo d:Angiolina_fictional .
 
     d:CP_20ott rtfo:refersTo d:Santina_fictional .
 
@@ -102631,12 +102876,6 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_III_135_2 .
 
-    d:rdg_app_III_136_1 a cao:Reading ;
-        rdf:value "l’America è" ;
-        cao:isFollowedBy d:rdg_app_III_136_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_III_136_2 .
-
     d:rdg_app_III_137_1 a cao:Reading ;
         rdf:value "" ;
         cao:hasReadingType cao:omission ;
@@ -103260,13 +103499,6 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_III_7_2 ;
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_III_7_2 .
-
-    d:rdg_app_III_80_1 a cao:Reading ;
-        rdf:value "è l’America" ;
-        cao:isFollowedBy d:rdg_app_III_80_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_III_80_2 ;
-        rtfo:phaseLabel "1a" .
 
     d:rdg_app_III_81_1 a cao:Reading ;
         rdf:value "" ;
@@ -107401,11 +107633,6 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_I_217_2 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_I_218_1 a cao:Reading ;
-        rdf:value "dell’Orto" ;
-        cao:isFollowedBy d:rdg_app_I_218_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
-
     d:rdg_app_I_219_1 a cao:Reading ;
         rdf:value "" ;
         cao:hasReadingType cao:omission ;
@@ -107595,11 +107822,6 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_I_247_2 ;
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_I_247_2 .
-
-    d:rdg_app_I_248_1 a cao:Reading ;
-        rdf:value "dall’Orto" ;
-        cao:isFollowedBy d:rdg_app_I_248_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_I_249_1 a cao:Reading ;
         rdf:value "non per farcela" ;
@@ -114454,18 +114676,6 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XIV_117_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XIV_118_1 a cao:Reading ;
-        rdf:value "L’Emilia Poi" ;
-        cao:isFollowedBy d:rdg_app_XIV_118_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XIV_118_2 .
-
-    d:rdg_app_XIV_119_1 a cao:Reading ;
-        rdf:value "chiamarono l’Emilia" ;
-        cao:isFollowedBy d:rdg_app_XIV_119_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XIV_119_2 .
-
     d:rdg_app_XIV_11_1 a cao:Reading ;
         rdf:value "sono" ;
         cao:isFollowedBy d:rdg_app_XIV_11_2 ;
@@ -117081,12 +117291,6 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XI_86_2 .
 
-    d:rdg_app_XI_87_1 a cao:Reading ;
-        rdf:value "in cui non c’era la ferrata, né il telegrafo, né l’America in cui" ;
-        cao:isFollowedBy d:rdg_app_XI_87_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XI_87_2 .
-
     d:rdg_app_XI_88_1 a cao:Reading ;
         rdf:value "Ancora adesso la ferrata e il telegrafo Quel filo" ;
         cao:isFollowedBy d:rdg_app_XI_88_2 ;
@@ -119568,13 +119772,6 @@ g:apparato-grasso {
         cao:wasCorrectedTo d:rdg_app_XV_105_2 ;
         rtfo:phaseLabel "1" .
 
-    d:rdg_app_XV_106_1 a cao:Reading ;
-        rdf:value "l’Emilia faceva il caffè" ;
-        cao:isFollowedBy d:rdg_app_XV_106_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XV_106_2 ;
-        rtfo:phaseLabel "1" .
-
     d:rdg_app_XV_107_1 a cao:Reading ;
         rdf:value "i conti" ;
         cao:hasReadingType <https://w3id.org/rtfo/vocab/reading/alternative> ;
@@ -119896,12 +120093,6 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XV_25_2 ;
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XV_25_2 .
-
-    d:rdg_app_XV_26_1 a cao:Reading ;
-        rdf:value "e l’Emilia" ;
-        cao:isFollowedBy d:rdg_app_XV_26_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XV_26_2 .
 
     d:rdg_app_XV_27_1 a cao:Reading ;
         rdf:value "le" ;
@@ -120531,12 +120722,6 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXIII_121_2 ;
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXIII_121_2 .
-
-    d:rdg_app_XXIII_122_1 a cao:Reading ;
-        rdf:value "d’Irene" ;
-        cao:isFollowedBy d:rdg_app_XXIII_122_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XXIII_122_2 .
 
     d:rdg_app_XXIII_123_1 a cao:Reading ;
         rdf:value "chiedeva e rispondeva" ;
@@ -121191,12 +121376,6 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXIII_66_2 ;
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXIII_66_2 .
-
-    d:rdg_app_XXIII_67_1 a cao:Reading ;
-        rdf:value "con quell’Arturo lui" ;
-        cao:isFollowedBy d:rdg_app_XXIII_67_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XXIII_67_2 .
 
     d:rdg_app_XXIII_68_1 a cao:Reading ;
         rdf:value "invece invece" ;
@@ -122345,12 +122524,6 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXIV_113_2 .
 
-    d:rdg_app_XXIV_114_1 a cao:Reading ;
-        rdf:value "quell’Arturo" ;
-        cao:isFollowedBy d:rdg_app_XXIV_114_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        rtfo:inferredExSilentio true .
-
     d:rdg_app_XXIV_115_1 a cao:Reading ;
         rdf:value "all’amore" ;
         cao:isFollowedBy d:rdg_app_XXIV_115_2 ;
@@ -122444,12 +122617,6 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXIV_129_2 ;
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXIV_129_2 .
-
-    d:rdg_app_XXIV_12_1 a cao:Reading ;
-        rdf:value "l’Emilia" ;
-        cao:isFollowedBy d:rdg_app_XXIV_12_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XXIV_12_2 .
 
     d:rdg_app_XXIV_130_1 a cao:Reading ;
         rdf:value "preso fermato" ;
@@ -123365,12 +123532,6 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXIX_143_2 .
 
-    d:rdg_app_XXIX_144_1 a cao:Reading ;
-        rdf:value "l’Emilia," ;
-        cao:isFollowedBy d:rdg_app_XXIX_144_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XXIX_144_2 .
-
     d:rdg_app_XXIX_145_1 a cao:Reading ;
         rdf:value "una figlia" ;
         cao:isFollowedBy d:rdg_app_XXIX_145_2 ;
@@ -123784,12 +123945,6 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXIX_65_2 ;
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXIX_65_2 .
-
-    d:rdg_app_XXIX_66_1 a cao:Reading ;
-        rdf:value "Leggendo i romanzi d’Irene A me" ;
-        cao:isFollowedBy d:rdg_app_XXIX_66_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XXIX_66_2 .
 
     d:rdg_app_XXIX_67_1 a cao:Reading ;
         rdf:value "che" ;
@@ -124659,12 +124814,6 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXI_50_2 .
 
-    d:rdg_app_XXI_51_1 a cao:Reading ;
-        rdf:value "L’ide L’Emilia" ;
-        cao:isFollowedBy d:rdg_app_XXI_51_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XXI_51_2 .
-
     d:rdg_app_XXI_52_1 a cao:Reading ;
         rdf:value "sempre invece" ;
         cao:isFollowedBy d:rdg_app_XXI_52_2 ;
@@ -125180,12 +125329,6 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXVIII_132_2 ;
         rtfo:phaseLabel "1" .
-
-    d:rdg_app_XXVIII_133_1 a cao:Reading ;
-        rdf:value "l’America," ;
-        cao:isFollowedBy d:rdg_app_XXVIII_133_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XXVIII_133_2 .
 
     d:rdg_app_XXVIII_134_1 a cao:Reading ;
         rdf:value "quello" ;
@@ -128450,11 +128593,6 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXV_70_2 .
 
-    d:rdg_app_XXV_71_1 a cao:Reading ;
-        rdf:value "– diceva l’Emilia –" ;
-        cao:isFollowedBy d:rdg_app_XXV_71_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
-
     d:rdg_app_XXV_72_1 a cao:Reading ;
         rdf:value "ricordava" ;
         cao:isFollowedBy d:rdg_app_XXV_72_2 ;
@@ -130743,12 +130881,6 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXXI_78_2 ;
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXXI_78_2 .
-
-    d:rdg_app_XXXI_79_1 a cao:Reading ;
-        rdf:value "bionda come il grano più bella d’Irene" ;
-        cao:isFollowedBy d:rdg_app_XXXI_79_2 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XXXI_79_2 .
 
     d:rdg_app_XXXI_7_1 a cao:Reading ;
         rdf:value "cercato fatto" ;
@@ -134373,6 +134505,12 @@ g:apparato-grasso {
         rdf:value "dormirci" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
+    d:rdg_app_III_136_1 a cao:Reading ;
+        rdf:value "l’America è" ;
+        cao:isFollowedBy d:rdg_app_III_136_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_III_136_2 .
+
     d:rdg_app_III_136_3 a cao:Reading ;
         rdf:value "il paese era" ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
@@ -135354,14 +135492,12 @@ g:apparato-grasso {
         rdf:value "i paesi" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_III_7_3 a cao:Reading ;
-        rdf:value "l’America finiva nel" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_III_7_T a cao:BaseReading ;
-        rdf:value "l’America finiva nel" ;
-        cao:isWitnessedBy d:E_Edition1950b .
+    d:rdg_app_III_80_1 a cao:Reading ;
+        rdf:value "è l’America" ;
+        cao:isFollowedBy d:rdg_app_III_80_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_III_80_2 ;
+        rtfo:phaseLabel "1a" .
 
     d:rdg_app_III_80_4 a cao:Reading ;
         rdf:value "è la luna" ;
@@ -136433,12 +136569,6 @@ g:apparato-grasso {
         rdf:value "se" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_II_191_3 a cao:Reading ;
-        rdf:value "d’Alba" ;
-        cao:isFollowedBy d:rdg_app_II_191_4 ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        cao:wasCorrectedTo d:rdg_app_II_191_4 .
-
     d:rdg_app_II_191_T a cao:BaseReading ;
         rdf:value "di Alessandria?" ;
         cao:isWitnessedBy d:E_Edition1950b .
@@ -136991,15 +137121,6 @@ g:apparato-grasso {
 
     d:rdg_app_II_39_T a cao:BaseReading ;
         rdf:value "le calze" ;
-        cao:isWitnessedBy d:E_Edition1950b .
-
-    d:rdg_app_II_3_5 a cao:Reading ;
-        rdf:value "dell’Angelo" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_II_3_T a cao:BaseReading ;
-        rdf:value "dell’Angelo" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_II_40_3 a cao:Reading ;
@@ -141440,11 +141561,10 @@ g:apparato-grasso {
         rdf:value "in" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_I_218_2 a cao:Reading ;
+    d:rdg_app_I_218_1 a cao:Reading ;
         rdf:value "dell’Orto" ;
-        cao:isFollowedBy d:rdg_app_I_218_3 ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        cao:wasCorrectedTo d:rdg_app_I_218_3 .
+        cao:isFollowedBy d:rdg_app_I_218_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_I_219_3 a cao:Reading ;
         rdf:value "il gusto di" ;
@@ -141733,11 +141853,10 @@ g:apparato-grasso {
         rdf:value "allontanato" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_I_248_2 a cao:Reading ;
-        rdf:value "dell’Orto" ;
-        cao:isFollowedBy d:rdg_app_I_248_3 ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        cao:wasCorrectedTo d:rdg_app_I_248_3 .
+    d:rdg_app_I_248_1 a cao:Reading ;
+        rdf:value "dall’Orto" ;
+        cao:isFollowedBy d:rdg_app_I_248_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_I_249_5 a cao:Reading ;
         rdf:value "per farcela" ;
@@ -142907,15 +143026,6 @@ g:apparato-grasso {
 
     d:rdg_app_VIII_139_T a cao:BaseReading ;
         rdf:value "entrai" ;
-        cao:isWitnessedBy d:E_Edition1950b .
-
-    d:rdg_app_VIII_13_3 a cao:Reading ;
-        rdf:value "l’albergo dell’Angelo" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_VIII_13_T a cao:BaseReading ;
-        rdf:value "l’albergo dell’Angelo" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_VIII_140_3 a cao:Reading ;
@@ -146185,15 +146295,6 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_VI_158_2 ;
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_VI_158_2 .
-
-    d:rdg_app_VI_159_3 a cao:Reading ;
-        rdf:value "dell’Angelo" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_VI_159_T a cao:BaseReading ;
-        rdf:value "dell’Angelo" ;
-        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_VI_15_6 a cao:Reading ;
         rdf:value "somigliargli." ;
@@ -151740,15 +151841,6 @@ g:apparato-grasso {
         rdf:value "facevo" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XIV_114_5 a cao:Reading ;
-        rdf:value "disse all’Emilia che mi trovasse una giacca per l’inverno" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XIV_114_T a cao:BaseReading ;
-        rdf:value "disse all’Emilia che mi trovasse una giacca per l’inverno" ;
-        cao:isWitnessedBy d:E_Edition1950b .
-
     d:rdg_app_XIV_115_3 a cao:Reading ;
         rdf:value "il" ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
@@ -151774,6 +151866,12 @@ g:apparato-grasso {
         rdf:value "la vergogna" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
+    d:rdg_app_XIV_118_1 a cao:Reading ;
+        rdf:value "L’Emilia Poi" ;
+        cao:isFollowedBy d:rdg_app_XIV_118_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XIV_118_2 .
+
     d:rdg_app_XIV_118_3 a cao:Reading ;
         rdf:value "Poi" ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
@@ -151783,14 +151881,11 @@ g:apparato-grasso {
         rdf:value "Poi" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XIV_119_4 a cao:Reading ;
-        rdf:value "l’Emilia la chiamarono" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XIV_119_T a cao:BaseReading ;
-        rdf:value "l’Emilia la chiamarono" ;
-        cao:isWitnessedBy d:E_Edition1950b .
+    d:rdg_app_XIV_119_1 a cao:Reading ;
+        rdf:value "chiamarono l’Emilia" ;
+        cao:isFollowedBy d:rdg_app_XIV_119_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XIV_119_2 .
 
     d:rdg_app_XIV_11_3 a cao:Reading ;
         rdf:value "Eccomi" ;
@@ -153521,15 +153616,6 @@ g:apparato-grasso {
         rdf:value "Lui teneva" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XIX_2_3 a cao:Reading ;
-        rdf:value "all’Angelo" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XIX_2_T a cao:BaseReading ;
-        rdf:value "all’Angelo" ;
-        cao:isWitnessedBy d:E_Edition1950b .
-
     d:rdg_app_XIX_30_3 a cao:Reading ;
         rdf:value "lo" ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
@@ -154082,15 +154168,6 @@ g:apparato-grasso {
 
     d:rdg_app_XIX_87_T a cao:BaseReading ;
         rdf:value "padroni" ;
-        cao:isWitnessedBy d:E_Edition1950b .
-
-    d:rdg_app_XIX_88_3 a cao:Reading ;
-        rdf:value "e la bambina con l’Emilia," ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XIX_88_T a cao:BaseReading ;
-        rdf:value "e la bambina con l’Emilia," ;
         cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XIX_89_3 a cao:Reading ;
@@ -155639,6 +155716,12 @@ g:apparato-grasso {
         rdf:value "in cui" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
+    d:rdg_app_XI_87_1 a cao:Reading ;
+        rdf:value "in cui non c’era la ferrata, né il telegrafo, né l’America in cui" ;
+        cao:isFollowedBy d:rdg_app_XI_87_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XI_87_2 .
+
     d:rdg_app_XI_87_3 a cao:Reading ;
         rdf:value "in cui" ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
@@ -156478,15 +156561,6 @@ g:apparato-grasso {
 
     d:rdg_app_XVIII_36_T a cao:BaseReading ;
         rdf:value "una cosa" ;
-        cao:isWitnessedBy d:E_Edition1950b .
-
-    d:rdg_app_XVIII_37_2 a cao:Reading ;
-        rdf:value "l’Emilia" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XVIII_37_T a cao:BaseReading ;
-        rdf:value "l’Emilia" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XVIII_39_3 a cao:Reading ;
@@ -159412,14 +159486,12 @@ g:apparato-grasso {
         rdf:value "chiudevano di sopra" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XV_106_3 a cao:Reading ;
-        rdf:value "l’Emilia che serviva il caffè" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XV_106_T a cao:BaseReading ;
-        rdf:value "l’Emilia che serviva il caffè" ;
-        cao:isWitnessedBy d:E_Edition1950b .
+    d:rdg_app_XV_106_1 a cao:Reading ;
+        rdf:value "l’Emilia faceva il caffè" ;
+        cao:isFollowedBy d:rdg_app_XV_106_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XV_106_2 ;
+        rtfo:phaseLabel "1" .
 
     d:rdg_app_XV_107_T a cao:BaseReading ;
         rdf:value "i conti" ;
@@ -159880,14 +159952,11 @@ g:apparato-grasso {
         rdf:value "dalle sarte" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XV_26_3 a cao:Reading ;
-        rdf:value "l’Emilia" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XV_26_T a cao:BaseReading ;
-        rdf:value "l’Emilia" ;
-        cao:isWitnessedBy d:E_Edition1950b .
+    d:rdg_app_XV_26_1 a cao:Reading ;
+        rdf:value "e l’Emilia" ;
+        cao:isFollowedBy d:rdg_app_XV_26_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XV_26_2 .
 
     d:rdg_app_XV_27_3 a cao:Reading ;
         rdf:value "li" ;
@@ -160816,6 +160885,12 @@ g:apparato-grasso {
         rdf:value "accoppiati" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
+    d:rdg_app_XXIII_122_1 a cao:Reading ;
+        rdf:value "d’Irene" ;
+        cao:isFollowedBy d:rdg_app_XXIII_122_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XXIII_122_2 .
+
     d:rdg_app_XXIII_123_4 a cao:Reading ;
         rdf:value "e rispondeva" ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
@@ -161687,15 +161762,6 @@ g:apparato-grasso {
         rdf:value "Qualche volta" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XXIII_49_3 a cao:Reading ;
-        rdf:value "quell’Arturo" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XXIII_49_T a cao:BaseReading ;
-        rdf:value "quell’Arturo" ;
-        cao:isWitnessedBy d:E_Edition1950b .
-
     d:rdg_app_XXIII_4_4 a cao:Reading ;
         rdf:value "Sono" ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
@@ -161865,6 +161931,12 @@ g:apparato-grasso {
     d:rdg_app_XXIII_66_T a cao:BaseReading ;
         rdf:value "ce" ;
         cao:isWitnessedBy d:E_Edition1950b .
+
+    d:rdg_app_XXIII_67_1 a cao:Reading ;
+        rdf:value "con quell’Arturo lui" ;
+        cao:isFollowedBy d:rdg_app_XXIII_67_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XXIII_67_2 .
 
     d:rdg_app_XXIII_67_3 a cao:Reading ;
         rdf:value "lui" ;
@@ -163638,16 +163710,18 @@ g:apparato-grasso {
         rdf:value "padre" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
+    d:rdg_app_XXIV_114_1 a cao:Reading ;
+        rdf:value "quell’Arturo" ;
+        cao:isFollowedBy d:rdg_app_XXIV_114_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        rtfo:inferredExSilentio true .
+
     d:rdg_app_XXIV_114_2 a cao:Reading ;
         rdf:value "" ;
         cao:hasReadingType cao:omission ;
         cao:isFollowedBy d:rdg_app_XXIV_114_3 ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
         cao:wasCorrectedTo d:rdg_app_XXIV_114_3 .
-
-    d:rdg_app_XXIV_114_T a cao:BaseReading ;
-        rdf:value "quell’Arturo" ;
-        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXIV_115_3 a cao:Reading ;
         rdf:value "l’amore" ;
@@ -163787,14 +163861,11 @@ g:apparato-grasso {
         rdf:value "nessuno" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XXIV_12_3 a cao:Reading ;
-        rdf:value "all’Emilia" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XXIV_12_T a cao:BaseReading ;
-        rdf:value "all’Emilia" ;
-        cao:isWitnessedBy d:E_Edition1950b .
+    d:rdg_app_XXIV_12_1 a cao:Reading ;
+        rdf:value "l’Emilia" ;
+        cao:isFollowedBy d:rdg_app_XXIV_12_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XXIV_12_2 .
 
     d:rdg_app_XXIV_130_3 a cao:Reading ;
         rdf:value "fermato" ;
@@ -164035,15 +164106,6 @@ g:apparato-grasso {
 
     d:rdg_app_XXIV_28_T a cao:BaseReading ;
         rdf:value "con uno" ;
-        cao:isWitnessedBy d:E_Edition1950b .
-
-    d:rdg_app_XXIV_29_3 a cao:Reading ;
-        rdf:value "all’Emilia" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XXIV_29_T a cao:BaseReading ;
-        rdf:value "all’Emilia" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXIV_2_3 a cao:Reading ;
@@ -165229,14 +165291,11 @@ g:apparato-grasso {
         rdf:value "quasi più" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XXIX_144_3 a cao:Reading ;
-        rdf:value "l’Emilia" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XXIX_144_T a cao:BaseReading ;
-        rdf:value "l’Emilia" ;
-        cao:isWitnessedBy d:E_Edition1950b .
+    d:rdg_app_XXIX_144_1 a cao:Reading ;
+        rdf:value "l’Emilia," ;
+        cao:isFollowedBy d:rdg_app_XXIX_144_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XXIX_144_2 .
 
     d:rdg_app_XXIX_145_2 a cao:Reading ;
         rdf:value "una figlia" ;
@@ -165847,6 +165906,12 @@ g:apparato-grasso {
     d:rdg_app_XXIX_65_T a cao:BaseReading ;
         rdf:value "figlio" ;
         cao:isWitnessedBy d:E_Edition1950b .
+
+    d:rdg_app_XXIX_66_1 a cao:Reading ;
+        rdf:value "Leggendo i romanzi d’Irene A me" ;
+        cao:isFollowedBy d:rdg_app_XXIX_66_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XXIX_66_2 .
 
     d:rdg_app_XXIX_66_3 a cao:Reading ;
         rdf:value "A me" ;
@@ -167207,14 +167272,11 @@ g:apparato-grasso {
         rdf:value "i peli ricci" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XXI_51_3 a cao:Reading ;
-        rdf:value "L’Emilia" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XXI_51_T a cao:BaseReading ;
-        rdf:value "L’Emilia" ;
-        cao:isWitnessedBy d:E_Edition1950b .
+    d:rdg_app_XXI_51_1 a cao:Reading ;
+        rdf:value "L’ide L’Emilia" ;
+        cao:isFollowedBy d:rdg_app_XXI_51_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XXI_51_2 .
 
     d:rdg_app_XXI_52_3 a cao:Reading ;
         rdf:value "sempre" ;
@@ -167969,14 +168031,11 @@ g:apparato-grasso {
         rdf:value "fu" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XXVIII_133_3 a cao:Reading ;
-        rdf:value "l’America" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XXVIII_133_T a cao:BaseReading ;
-        rdf:value "l’America" ;
-        cao:isWitnessedBy d:E_Edition1950b .
+    d:rdg_app_XXVIII_133_1 a cao:Reading ;
+        rdf:value "l’America," ;
+        cao:isFollowedBy d:rdg_app_XXVIII_133_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XXVIII_133_2 .
 
     d:rdg_app_XXVIII_134_2 a cao:Reading ;
         rdf:value "quel" ;
@@ -170993,15 +171052,6 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXVI_148_2 .
 
-    d:rdg_app_XXVI_148_3 a cao:Reading ;
-        rdf:value "sulle strade d’America" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XXVI_148_T a cao:BaseReading ;
-        rdf:value "sulle strade d’America" ;
-        cao:isWitnessedBy d:E_Edition1950b .
-
     d:rdg_app_XXVI_149_4 a cao:Reading ;
         rdf:value "non si sente più da un pezzo" ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
@@ -173008,14 +173058,10 @@ g:apparato-grasso {
         rdf:value "a ascoltare" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XXV_71_2 a cao:Reading ;
+    d:rdg_app_XXV_71_1 a cao:Reading ;
         rdf:value "– diceva l’Emilia –" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XXV_71_T a cao:BaseReading ;
-        rdf:value "– diceva l’Emilia –" ;
-        cao:isWitnessedBy d:E_Edition1950b .
+        cao:isFollowedBy d:rdg_app_XXV_71_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_XXV_72_3 a cao:Reading ;
         rdf:value "accennava" ;
@@ -176522,14 +176568,11 @@ g:apparato-grasso {
         rdf:value "vista" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XXXI_79_3 a cao:Reading ;
-        rdf:value "più bella d’Irene" ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
-        rtfo:inferredExSilentio true .
-
-    d:rdg_app_XXXI_79_T a cao:BaseReading ;
-        rdf:value "più bella d’Irene" ;
-        cao:isWitnessedBy d:E_Edition1950b .
+    d:rdg_app_XXXI_79_1 a cao:Reading ;
+        rdf:value "bionda come il grano più bella d’Irene" ;
+        cao:isFollowedBy d:rdg_app_XXXI_79_2 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XXXI_79_2 .
 
     d:rdg_app_XXXI_7_3 a cao:Reading ;
         rdf:value "fatto" ;
@@ -182789,11 +182832,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_III_79_4 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_III_7_2 a cao:Reading ;
+    d:rdg_app_III_7_3 a cao:Reading ;
         rdf:value "l’America finiva nel" ;
-        cao:hasReadingType cao:correction ;
-        cao:isFollowedBy d:rdg_app_III_7_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_III_7_T a cao:BaseReading ;
+        rdf:value "l’America finiva nel" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_III_80_2 a cao:Reading ;
         rdf:value "siamo sulla luna" ;
@@ -183859,11 +183905,11 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_II_190_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_II_191_2 a cao:Reading ;
-        rdf:value "d’Alba?" ;
-        cao:hasReadingType cao:correction ;
-        cao:isFollowedBy d:rdg_app_II_191_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+    d:rdg_app_II_191_3 a cao:Reading ;
+        rdf:value "d’Alba" ;
+        cao:isFollowedBy d:rdg_app_II_191_4 ;
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        cao:wasCorrectedTo d:rdg_app_II_191_4 .
 
     d:rdg_app_II_191_4 a cao:Reading ;
         rdf:value "di Alessandria?" ;
@@ -184415,6 +184461,15 @@ g:apparato-grasso {
         cao:hasReadingType cao:correction ;
         cao:isFollowedBy d:rdg_app_II_3_5 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_II_3_5 a cao:Reading ;
+        rdf:value "dell’Angelo" ;
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_II_3_T a cao:BaseReading ;
+        rdf:value "dell’Angelo" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_II_40_2 a cao:Reading ;
         rdf:value "delle donne" ;
@@ -185706,13 +185761,6 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_IV_3_4 ;
         rtfo:phaseLabel "1a" .
-
-    d:rdg_app_IV_3_4 a cao:Reading ;
-        rdf:value "farmi visita all’Angelo" ;
-        cao:isFollowedBy d:rdg_app_IV_3_5 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_IV_3_5 ;
-        rtfo:phaseLabel "2b" .
 
     d:rdg_app_IV_3_5 a cao:Reading ;
         rdf:value "M’invitò a pranzo" ;
@@ -188606,6 +188654,12 @@ g:apparato-grasso {
         cao:hasReadingType cao:correction ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV .
 
+    d:rdg_app_I_218_2 a cao:Reading ;
+        rdf:value "dell’Orto" ;
+        cao:isFollowedBy d:rdg_app_I_218_3 ;
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        cao:wasCorrectedTo d:rdg_app_I_218_3 .
+
     d:rdg_app_I_218_T a cao:BaseReading ;
         rdf:value "del Salto" ;
         cao:isWitnessedBy d:E_Edition1950b .
@@ -188854,6 +188908,12 @@ g:apparato-grasso {
         cao:hasReadingType cao:correction ;
         cao:isFollowedBy d:rdg_app_I_247_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_I_248_2 a cao:Reading ;
+        rdf:value "dell’Orto" ;
+        cao:isFollowedBy d:rdg_app_I_248_3 ;
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        cao:wasCorrectedTo d:rdg_app_I_248_3 .
 
     d:rdg_app_I_248_T a cao:BaseReading ;
         rdf:value "dal Salto" ;
@@ -190029,6 +190089,15 @@ g:apparato-grasso {
         cao:hasReadingType cao:addition ;
         cao:isFollowedBy d:rdg_app_VIII_13_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_VIII_13_3 a cao:Reading ;
+        rdf:value "l’albergo dell’Angelo" ;
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_VIII_13_T a cao:BaseReading ;
+        rdf:value "l’albergo dell’Angelo" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_VIII_140_2 a cao:Reading ;
         rdf:value "anch’io" ;
@@ -193002,11 +193071,14 @@ g:apparato-grasso {
         rdf:value "di Canelli" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_VI_159_2 a cao:Reading ;
+    d:rdg_app_VI_159_3 a cao:Reading ;
         rdf:value "dell’Angelo" ;
-        cao:hasReadingType cao:addition ;
-        cao:isFollowedBy d:rdg_app_VI_159_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_VI_159_T a cao:BaseReading ;
+        rdf:value "dell’Angelo" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_VI_15_2 a cao:Reading ;
         rdf:value "anche" ;
@@ -198471,11 +198543,14 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XIV_114_4 .
 
-    d:rdg_app_XIV_114_4 a cao:Reading ;
+    d:rdg_app_XIV_114_5 a cao:Reading ;
         rdf:value "disse all’Emilia che mi trovasse una giacca per l’inverno" ;
-        cao:hasReadingType cao:correction ;
-        cao:isFollowedBy d:rdg_app_XIV_114_5 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XIV_114_T a cao:BaseReading ;
+        rdf:value "disse all’Emilia che mi trovasse una giacca per l’inverno" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XIV_115_2 a cao:Reading ;
         rdf:value "il" ;
@@ -198511,12 +198586,14 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XIV_119_3 .
 
-    d:rdg_app_XIV_119_3 a cao:Reading ;
+    d:rdg_app_XIV_119_4 a cao:Reading ;
         rdf:value "l’Emilia la chiamarono" ;
-        cao:hasReadingType cao:correction,
-            cao:transposition ;
-        cao:isFollowedBy d:rdg_app_XIV_119_4 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XIV_119_T a cao:BaseReading ;
+        rdf:value "l’Emilia la chiamarono" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XIV_11_2 a cao:Reading ;
         rdf:value "Eccomi" ;
@@ -200147,11 +200224,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XIX_29_4 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XIX_2_2 a cao:Reading ;
+    d:rdg_app_XIX_2_3 a cao:Reading ;
         rdf:value "all’Angelo" ;
-        cao:hasReadingType cao:addition ;
-        cao:isFollowedBy d:rdg_app_XIX_2_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XIX_2_T a cao:BaseReading ;
+        rdf:value "all’Angelo" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XIX_30_2 a cao:Reading ;
         rdf:value "lo" ;
@@ -200615,11 +200695,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XIX_87_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XIX_88_2 a cao:Reading ;
+    d:rdg_app_XIX_88_3 a cao:Reading ;
         rdf:value "e la bambina con l’Emilia," ;
-        cao:hasReadingType cao:addition ;
-        cao:isFollowedBy d:rdg_app_XIX_88_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XIX_88_T a cao:BaseReading ;
+        rdf:value "e la bambina con l’Emilia," ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XIX_89_2 a cao:Reading ;
         rdf:value "sulla" ;
@@ -202691,6 +202774,15 @@ g:apparato-grasso {
         cao:hasReadingType cao:correction ;
         cao:isFollowedBy d:rdg_app_XVIII_36_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_XVIII_37_2 a cao:Reading ;
+        rdf:value "l’Emilia" ;
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XVIII_37_T a cao:BaseReading ;
+        rdf:value "l’Emilia" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XVIII_38_2 a cao:Reading ;
         rdf:value "aveva detto" ;
@@ -205257,11 +205349,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XV_105_4 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XV_106_2 a cao:Reading ;
+    d:rdg_app_XV_106_3 a cao:Reading ;
         rdf:value "l’Emilia che serviva il caffè" ;
-        cao:hasReadingType cao:correction ;
-        cao:isFollowedBy d:rdg_app_XV_106_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XV_106_T a cao:BaseReading ;
+        rdf:value "l’Emilia che serviva il caffè" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XV_107_3 a cao:Reading ;
         rdf:value "tutto" ;
@@ -205628,11 +205723,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XV_25_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XV_26_2 a cao:Reading ;
+    d:rdg_app_XV_26_3 a cao:Reading ;
         rdf:value "l’Emilia" ;
-        cao:hasReadingType cao:deletion ;
-        cao:isFollowedBy d:rdg_app_XV_26_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XV_26_T a cao:BaseReading ;
+        rdf:value "l’Emilia" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XV_27_2 a cao:Reading ;
         rdf:value "li" ;
@@ -206459,12 +206557,6 @@ g:apparato-grasso {
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXIII_122_3 .
 
-    d:rdg_app_XXIII_122_3 a cao:Reading ;
-        rdf:value "parlava soltanto d’Irene e del figlio" ;
-        cao:hasReadingType cao:correction ;
-        cao:isFollowedBy d:rdg_app_XXIII_122_4 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
-
     d:rdg_app_XXIII_122_4 a cao:Reading ;
         rdf:value "brontolava soltanto su Irene e il figlio" ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
@@ -207206,11 +207298,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXIII_48_4 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XXIII_49_2 a cao:Reading ;
+    d:rdg_app_XXIII_49_3 a cao:Reading ;
         rdf:value "quell’Arturo" ;
-        cao:hasReadingType cao:addition ;
-        cao:isFollowedBy d:rdg_app_XXIII_49_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XXIII_49_T a cao:BaseReading ;
+        rdf:value "quell’Arturo" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXIII_4_2 a cao:Reading ;
         rdf:value "Erano" ;
@@ -207252,13 +207347,6 @@ g:apparato-grasso {
     d:rdg_app_XXIII_52_T a cao:BaseReading ;
         rdf:value "Silvia," ;
         cao:isWitnessedBy d:E_Edition1950b .
-
-    d:rdg_app_XXIII_53_2 a cao:Reading ;
-        rdf:value "all’Irene co lui" ;
-        cao:isFollowedBy d:rdg_app_XXIII_53_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 ;
-        cao:wasCorrectedTo d:rdg_app_XXIII_53_3 ;
-        rtfo:phaseLabel "2" .
 
     d:rdg_app_XXIII_53_3 a cao:Reading ;
         rdf:value "lui" ;
@@ -208999,11 +209087,9 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXIV_113_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XXIV_114_3 a cao:Reading ;
+    d:rdg_app_XXIV_114_T a cao:BaseReading ;
         rdf:value "quell’Arturo" ;
-        cao:hasAttributedHand d:CesarePavese ;
-        cao:hasReadingType cao:addition ;
-        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV .
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXIV_115_2 a cao:Reading ;
         rdf:value "l’amore" ;
@@ -209099,11 +209185,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXIV_129_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XXIV_12_2 a cao:Reading ;
+    d:rdg_app_XXIV_12_3 a cao:Reading ;
         rdf:value "all’Emilia" ;
-        cao:hasReadingType cao:correction ;
-        cao:isFollowedBy d:rdg_app_XXIV_12_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XXIV_12_T a cao:BaseReading ;
+        rdf:value "all’Emilia" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXIV_130_2 a cao:Reading ;
         rdf:value "fermato" ;
@@ -209335,11 +209424,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXIV_28_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XXIV_29_2 a cao:Reading ;
+    d:rdg_app_XXIV_29_3 a cao:Reading ;
         rdf:value "all’Emilia" ;
-        cao:hasReadingType cao:correction ;
-        cao:isFollowedBy d:rdg_app_XXIV_29_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XXIV_29_T a cao:BaseReading ;
+        rdf:value "all’Emilia" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXIV_2_2 a cao:Reading ;
         rdf:value "una cosa da vedere" ;
@@ -210633,11 +210725,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXIX_143_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XXIX_144_2 a cao:Reading ;
+    d:rdg_app_XXIX_144_3 a cao:Reading ;
         rdf:value "l’Emilia" ;
-        cao:hasReadingType cao:correction ;
-        cao:isFollowedBy d:rdg_app_XXIX_144_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XXIX_144_T a cao:BaseReading ;
+        rdf:value "l’Emilia" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXIX_145_3 a cao:Reading ;
         rdf:value "una che lei teneva come figlia" ;
@@ -212535,11 +212630,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXI_50_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XXI_51_2 a cao:Reading ;
+    d:rdg_app_XXI_51_3 a cao:Reading ;
         rdf:value "L’Emilia" ;
-        cao:hasReadingType cao:deletion ;
-        cao:isFollowedBy d:rdg_app_XXI_51_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XXI_51_T a cao:BaseReading ;
+        rdf:value "L’Emilia" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXI_52_2 a cao:Reading ;
         rdf:value "sempre" ;
@@ -213301,11 +213399,14 @@ g:apparato-grasso {
         rdf:value "Genova" ;
         cao:isWitnessedBy d:E_Edition1950b .
 
-    d:rdg_app_XXVIII_133_2 a cao:Reading ;
+    d:rdg_app_XXVIII_133_3 a cao:Reading ;
         rdf:value "l’America" ;
-        cao:hasReadingType cao:correction ;
-        cao:isFollowedBy d:rdg_app_XXVIII_133_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XXVIII_133_T a cao:BaseReading ;
+        rdf:value "l’America" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXVIII_135_2 a cao:Reading ;
         rdf:value "della gente ricca e delle corse" ;
@@ -216195,11 +216296,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXVI_147_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XXVI_148_2 a cao:Reading ;
+    d:rdg_app_XXVI_148_3 a cao:Reading ;
         rdf:value "sulle strade d’America" ;
-        cao:hasReadingType cao:correction ;
-        cao:isFollowedBy d:rdg_app_XXVI_148_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XXVI_148_T a cao:BaseReading ;
+        rdf:value "sulle strade d’America" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXVI_149_2 a cao:Reading ;
         rdf:value "più da un pezzo" ;
@@ -218056,6 +218160,15 @@ g:apparato-grasso {
         cao:hasReadingType cao:correction ;
         cao:isFollowedBy d:rdg_app_XXV_70_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_XXV_71_2 a cao:Reading ;
+        rdf:value "– diceva l’Emilia –" ;
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XXV_71_T a cao:BaseReading ;
+        rdf:value "– diceva l’Emilia –" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXV_72_2 a cao:Reading ;
         rdf:value "accennava" ;
@@ -221556,11 +221669,14 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXXI_78_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
-    d:rdg_app_XXXI_79_2 a cao:Reading ;
+    d:rdg_app_XXXI_79_3 a cao:Reading ;
         rdf:value "più bella d’Irene" ;
-        cao:hasReadingType cao:deletion ;
-        cao:isFollowedBy d:rdg_app_XXXI_79_3 ;
-        cao:isWitnessedBy d:E_Manuscript_API10 .
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV ;
+        rtfo:inferredExSilentio true .
+
+    d:rdg_app_XXXI_79_T a cao:BaseReading ;
+        rdf:value "più bella d’Irene" ;
+        cao:isWitnessedBy d:E_Edition1950b .
 
     d:rdg_app_XXXI_7_2 a cao:Reading ;
         rdf:value "fatto" ;
@@ -225861,6 +225977,12 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_III_62_4 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
+    d:rdg_app_III_7_2 a cao:Reading ;
+        rdf:value "l’America finiva nel" ;
+        cao:hasReadingType cao:correction ;
+        cao:isFollowedBy d:rdg_app_III_7_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
     d:rdg_app_III_90_2 a cao:Reading ;
         rdf:value "Agliano Nizza" ;
         cao:isFollowedBy d:rdg_app_III_90_3 ;
@@ -225902,6 +226024,12 @@ g:apparato-grasso {
         rdf:value "Mora," ;
         cao:hasReadingType cao:deletion ;
         cao:isFollowedBy d:rdg_app_II_157_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_II_191_2 a cao:Reading ;
+        rdf:value "d’Alba?" ;
+        cao:hasReadingType cao:correction ;
+        cao:isFollowedBy d:rdg_app_II_191_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_II_209_2 a cao:Reading ;
@@ -226034,6 +226162,13 @@ g:apparato-grasso {
         cao:hasReadingType cao:correction,
             cao:transposition ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV .
+
+    d:rdg_app_IV_3_4 a cao:Reading ;
+        rdf:value "farmi visita all’Angelo" ;
+        cao:isFollowedBy d:rdg_app_IV_3_5 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_IV_3_5 ;
+        rtfo:phaseLabel "2b" .
 
     d:rdg_app_IV_42_2 a cao:Reading ;
         rdf:value "Magari è qualcosa di bello, – disse Nuto," ;
@@ -226384,6 +226519,12 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_VI_158_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
+    d:rdg_app_VI_159_2 a cao:Reading ;
+        rdf:value "dell’Angelo" ;
+        cao:hasReadingType cao:addition ;
+        cao:isFollowedBy d:rdg_app_VI_159_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
     d:rdg_app_VI_37_3 a cao:Reading ;
         rdf:value "guardato la gamba di Cinto" ;
         cao:hasReadingType cao:correction ;
@@ -226551,11 +226692,24 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XII_99_4 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
+    d:rdg_app_XIV_114_4 a cao:Reading ;
+        rdf:value "disse all’Emilia che mi trovasse una giacca per l’inverno" ;
+        cao:hasReadingType cao:correction ;
+        cao:isFollowedBy d:rdg_app_XIV_114_5 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
     d:rdg_app_XIV_116_3 a cao:Reading ;
         rdf:value "donne, Cirino," ;
         cao:hasAttributedHand d:CesarePavese ;
         cao:hasReadingType cao:correction ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV .
+
+    d:rdg_app_XIV_119_3 a cao:Reading ;
+        rdf:value "l’Emilia la chiamarono" ;
+        cao:hasReadingType cao:correction,
+            cao:transposition ;
+        cao:isFollowedBy d:rdg_app_XIV_119_4 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_XIV_23_3 a cao:Reading ;
         rdf:value "Nuto, l’unico" ;
@@ -226607,6 +226761,12 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XIX_110_4 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
+    d:rdg_app_XIX_2_2 a cao:Reading ;
+        rdf:value "all’Angelo" ;
+        cao:hasReadingType cao:addition ;
+        cao:isFollowedBy d:rdg_app_XIX_2_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
     d:rdg_app_XIX_57_5 a cao:Reading ;
         rdf:value "visto partire tutti per la festa di Cassinasco, di Agliano, attaccare il" ;
         cao:isFollowedBy d:rdg_app_XIX_57_6 ;
@@ -226632,6 +226792,12 @@ g:apparato-grasso {
         cao:hasAttributedHand d:CesarePavese ;
         cao:hasReadingType cao:correction ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV .
+
+    d:rdg_app_XIX_88_2 a cao:Reading ;
+        rdf:value "e la bambina con l’Emilia," ;
+        cao:hasReadingType cao:addition ;
+        cao:isFollowedBy d:rdg_app_XIX_88_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_XIX_sys1_3 a cao:Reading ;
         rdf:value "Silvia" ;
@@ -226882,6 +227048,12 @@ g:apparato-grasso {
         cao:hasReadingType cao:correction ;
         cao:isWitnessedBy d:E_Typescript_FE16RomanziIV .
 
+    d:rdg_app_XV_106_2 a cao:Reading ;
+        rdf:value "l’Emilia che serviva il caffè" ;
+        cao:hasReadingType cao:correction ;
+        cao:isFollowedBy d:rdg_app_XV_106_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
     d:rdg_app_XV_12_2 a cao:Reading ;
         rdf:value "Padrino" ;
         cao:hasReadingType cao:deletion ;
@@ -226893,6 +227065,12 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XV_141_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XV_141_3 .
+
+    d:rdg_app_XV_26_2 a cao:Reading ;
+        rdf:value "l’Emilia" ;
+        cao:hasReadingType cao:deletion ;
+        cao:isFollowedBy d:rdg_app_XV_26_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_XV_28_2 a cao:Reading ;
         rdf:value "Lanzone" ;
@@ -226930,6 +227108,12 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XV_92_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
+    d:rdg_app_XXIII_122_3 a cao:Reading ;
+        rdf:value "parlava soltanto d’Irene e del figlio" ;
+        cao:hasReadingType cao:correction ;
+        cao:isFollowedBy d:rdg_app_XXIII_122_4 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
     d:rdg_app_XXIII_134_2 a cao:Reading ;
         rdf:value "da Lanzone" ;
         cao:hasReadingType cao:correction ;
@@ -226960,6 +227144,19 @@ g:apparato-grasso {
         cao:isFollowedBy d:rdg_app_XXIII_48_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 ;
         cao:wasCorrectedTo d:rdg_app_XXIII_48_3 .
+
+    d:rdg_app_XXIII_49_2 a cao:Reading ;
+        rdf:value "quell’Arturo" ;
+        cao:hasReadingType cao:addition ;
+        cao:isFollowedBy d:rdg_app_XXIII_49_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_XXIII_53_2 a cao:Reading ;
+        rdf:value "all’Irene co lui" ;
+        cao:isFollowedBy d:rdg_app_XXIII_53_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 ;
+        cao:wasCorrectedTo d:rdg_app_XXIII_53_3 ;
+        rtfo:phaseLabel "2" .
 
     d:rdg_app_XXIII_60_2 a cao:Reading ;
         rdf:value "Santa" ;
@@ -227119,6 +227316,24 @@ g:apparato-grasso {
         rdf:value "Crevalcuore" ;
         cao:hasReadingType cao:deletion ;
         cao:isFollowedBy d:rdg_app_XXIV_104_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_XXIV_114_3 a cao:Reading ;
+        rdf:value "quell’Arturo" ;
+        cao:hasAttributedHand d:CesarePavese ;
+        cao:hasReadingType cao:addition ;
+        cao:isWitnessedBy d:E_Typescript_FE16RomanziIV .
+
+    d:rdg_app_XXIV_12_2 a cao:Reading ;
+        rdf:value "all’Emilia" ;
+        cao:hasReadingType cao:correction ;
+        cao:isFollowedBy d:rdg_app_XXIV_12_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_XXIV_29_2 a cao:Reading ;
+        rdf:value "all’Emilia" ;
+        cao:hasReadingType cao:correction ;
+        cao:isFollowedBy d:rdg_app_XXIV_29_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_XXIV_32_2 a cao:Reading ;
@@ -227329,6 +227544,12 @@ g:apparato-grasso {
         cao:wasCorrectedTo d:rdg_app_XXIX_128_8 ;
         rtfo:phaseLabel "2c" .
 
+    d:rdg_app_XXIX_144_2 a cao:Reading ;
+        rdf:value "l’Emilia" ;
+        cao:hasReadingType cao:correction ;
+        cao:isFollowedBy d:rdg_app_XXIX_144_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
     d:rdg_app_XXIX_155_2 a cao:Reading ;
         rdf:value "Irene" ;
         cao:hasReadingType cao:correction ;
@@ -227446,6 +227667,12 @@ g:apparato-grasso {
         rdf:value "a Genova" ;
         cao:hasReadingType cao:correction ;
         cao:isFollowedBy d:rdg_app_XXI_42_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_XXI_51_2 a cao:Reading ;
+        rdf:value "L’Emilia" ;
+        cao:hasReadingType cao:deletion ;
+        cao:isFollowedBy d:rdg_app_XXI_51_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_XXI_5_2 a cao:Reading ;
@@ -227567,6 +227794,12 @@ g:apparato-grasso {
         rdf:value "Genova" ;
         cao:hasReadingType cao:correction ;
         cao:isFollowedBy d:rdg_app_XXVIII_132_4 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_XXVIII_133_2 a cao:Reading ;
+        rdf:value "l’America" ;
+        cao:hasReadingType cao:correction ;
+        cao:isFollowedBy d:rdg_app_XXVIII_133_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_XXVIII_140_5 a cao:Reading ;
@@ -227825,6 +228058,12 @@ g:apparato-grasso {
         rdf:value "Teresa" ;
         cao:hasReadingType cao:correction ;
         cao:isFollowedBy d:rdg_app_XXVI_127_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_XXVI_148_2 a cao:Reading ;
+        rdf:value "sulle strade d’America" ;
+        cao:hasReadingType cao:correction ;
+        cao:isFollowedBy d:rdg_app_XXVI_148_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_XXVI_152_4 a cao:Reading ;
@@ -228202,6 +228441,12 @@ g:apparato-grasso {
         rdf:value "figlie del sor Matteo" ;
         cao:hasReadingType cao:correction ;
         cao:isFollowedBy d:rdg_app_XXXI_51_3 ;
+        cao:isWitnessedBy d:E_Manuscript_API10 .
+
+    d:rdg_app_XXXI_79_2 a cao:Reading ;
+        rdf:value "più bella d’Irene" ;
+        cao:hasReadingType cao:deletion ;
+        cao:isFollowedBy d:rdg_app_XXXI_79_3 ;
         cao:isWitnessedBy d:E_Manuscript_API10 .
 
     d:rdg_app_XXXI_88_2 a cao:Reading ;
@@ -230488,42 +230733,5 @@ g:apparato-grasso {
         rtfo:hasChapterTitle "XXIII" ;
         rtfo:inStage d:E_Edition1950b ;
         rtfo:isTextualPartOf d:E_Edition1950b .
-}
-
-g:meta {
-    g:menzioni a prov:Entity ;
-        rdfs:label "Mentions of entities in the texts (apparatus and avant-text)"@en,
-            "Menzioni delle entità nei testi (apparato e avantesto)"@it ;
-        prov:wasDerivedFrom g:apparato-grasso,
-            g:rtfo ;
-        prov:wasGeneratedBy d:Activity_menzioni .
-
-    d:Activity_menzioni a prov:Activity ;
-        rdfs:label "Name recognition in the texts"@en,
-            "Riconoscimento dei nomi nei testi"@it ;
-        rdfs:comment "Every apparatus reading (rdf:value) and every text of the avant-text or of the novel (rtfo:hasTextContent of notes, plans, sketches, textual units, zones, passages) that contains a name form of a fictional entity (skos:hiddenLabel, whole word, capitalised) gets rtfo:refersTo to the entity. Ambiguous forms (Santa Ana, America del Sud, Angelo, Posta, casotto di Gaminella) are excluded or restricted. It is not an interpretation: it only says that the text names the entity."@en,
-            "Ogni lezione dell'apparato (rdf:value) e ogni testo d'avantesto o del romanzo (rtfo:hasTextContent di appunti, scalette, abbozzi, unità testuali, zone, passi) che contiene una forma del nome di un'entità finzionale (skos:hiddenLabel, a parola intera e con la maiuscola) riceve rtfo:refersTo verso l'entità. Le forme ambigue (Santa Ana, America del Sud, Angelo, Posta, casotto di Gaminella) sono escluse o ristrette. Non è un'interpretazione: dice solo che il testo nomina l'entità."@it ;
-        prov:endedAtTime "2026-12-06T00:00:00"^^xsd:dateTime ;
-        prov:wasAssociatedWith d:GiuseppeArena .
-
-    g:apparato-grasso a prov:Entity ;
-        rdfs:label "Genetic apparatus of the Grasso 2020 critical edition"@en,
-            "Apparato genetico dell'edizione critica Grasso 2020"@it ;
-        dcterms:description "The apparatus entries of M. Grasso's critical edition (2020), encoded by Giuseppe Arena with the Critical Apparatus Ontology: one reading per witness and phase. The apparatus notes (crm:P3_has_note) are by M. Grasso, reproduced with her permission. Entries with rtfo:apparatusWarning have a reading order to be checked against the edition."@en,
-            "Le voci d'apparato dell'edizione critica di M. Grasso (2020), codificate da Giuseppe Arena con la Critical Apparatus Ontology: una lezione per testimone e per fase. Le note d'apparato (crm:P3_has_note) sono di M. Grasso, riprodotte con la sua autorizzazione. Le voci con rtfo:apparatusWarning hanno un ordine delle lezioni da verificare sull'edizione."@it ;
-        prov:wasAttributedTo d:GiuseppeArena ;
-        prov:wasDerivedFrom d:Grasso2020 .
-
-    g:rtfo a prov:Entity ;
-        rdfs:label "RTFO: attributions, texts, avant-text, characters and places"@en,
-            "RTFO: attribuzioni, testi, avantesto, personaggi e luoghi"@it ;
-        dcterms:creator "Giuseppe Arena"@it ;
-        dcterms:description "Giuseppe Arena's research graph on the genesis of La luna e i falò. Each attribution (crm:E13_Attribute_Assignment) states who holds it (crm:P14_carried_out_by), on which source (rtfo:hasSource) and with which criterion (hico:hasInterpretationCriterion): attributions by other scholars (Grasso, Di Silvestro, Sichera, Vaccaneo) remain in their names. Derived shortcuts are generated only from Giuseppe Arena's attributions."@en,
-            "Grafo di ricerca di Giuseppe Arena sulla genesi della Luna e i falò. Ogni attribuzione (crm:E13_Attribute_Assignment) dice chi la sostiene (crm:P14_carried_out_by), su quale fonte (rtfo:hasSource) e con quale criterio (hico:hasInterpretationCriterion): le attribuzioni di altri studiosi (Grasso, Di Silvestro, Sichera, Vaccaneo) restano a nome loro. Le scorciatoie derivate partono solo dalle attribuzioni di Giuseppe Arena."@it ;
-        prov:wasAttributedTo d:GiuseppeArena ;
-        prov:wasDerivedFrom <https://doi.org/10.3390/h14080162> .
-
-    d:GiuseppeArena a prov:Agent ;
-        rdfs:label "Giuseppe Arena"@it .
 }
 
