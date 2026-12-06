@@ -1,5 +1,5 @@
 Ontology, vocabularies, shapes, rules, queries, documentation and data (public version): Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/legalcode
-Scripts in scripts/ and tests/: MIT License (see LICENSE-CODE).
+Scripts in scripts/: MIT License (see LICENSE-CODE).
 Genetic apparatus of the critical edition (graph g:apparato-grasso): the apparatus notes are by Miryam Grasso (Edizioni Sinestesie, 2020), reproduced with her permission.
-Third-party texts in the data (testimonies, letters not by Pavese, quotations from scholarship) are shortened to brief quotations with source references (data/abbreviazioni.csv); the rights remain with their holders.
+Third-party texts in the data (testimonies, letters not by Pavese, quotations from scholarship) are shortened to brief quotations with source references; the rights remain with their holders.
 Cesare Pavese's texts (d. 1950) are in the public domain in the EU since 1 January 2021.

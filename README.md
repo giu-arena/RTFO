@@ -15,16 +15,14 @@
 | Folder | Content |
 | --- | --- |
 | `ontology/` | `rtfo.ttl` (core; also `.owl`, `.jsonld`, `.nt`), `rtfo-vocabularies.ttl`, `rtfo-cao.ttl`, `rtfo-shapes.ttl`, `alignments/`, `imports/` (CIDOC CRM 7.1.3, LRMoo 1.1.1, RiC-O 1.1 — used directly in the data for archival description and letters —, OWL declarations), `catalog-v001.xml`, `rtfo-full.ttl` (open this in Protégé) |
-| `data/` | `rtfo-data.trig` (named graphs), `rtfo-data-derived.trig` (with the rule inferences), `abbreviazioni.csv` (third-party texts shortened in the public version) |
+| `data/` | `rtfo-data.trig` (named graphs), `rtfo-data-derived.trig` (with the rule inferences); third-party texts are shortened in the public version |
 | `rtfo-popolata.ttl` | populated version for Protégé: ontology (with CIDOC CRM and LRMoo, no imports to resolve), research data and rule inferences in one file; without the apparatus |
 | `rtfo-ontologia-e-dati.ttl` | ontology and all data graphs (apparatus included) in a single Turtle file |
 | `rules/` | SPARQL Update rules R0–R6 (`rtfo-rules.ru`) |
 | `queries/` | competency questions (SPARQL), including the queries of the article (`cq_art_*`) |
-| `tests/` | SHACL validation, integrity checks, competency-question counts |
-| `scripts/` | rules, validation, release and documentation build |
+| `scripts/` | `run_rules.py` (apply the rules), `validate_shacl.py` (check the data against the SHACL shapes) |
 | `docs/` | GitHub Pages: ontology documentation made with pyLODE (`ontology/index.html`, Italian `index-it.html`, vocabularies, apparatus module), bilingual index with usage counts, SPARQL page |
 | `endpoint/` | local Fuseki SPARQL server (Docker) |
-| `w3id/` | redirect rules for w3id.org |
 | `rtfo_ontology/` | **version 1.0 (2025)**, the ontology published with the article in *Humanities*: kept unchanged for reference (also in tag `v1.0`); not used by 1.1.0 |
 
 ## Data in numbers (1.1.0)
@@ -32,9 +30,8 @@
 
 ## Use
 - Open `rtfo-popolata.ttl` in Protégé to browse classes and individuals together and run a reasoner (HermiT: consistent); open `ontology/rtfo-full.ttl` for the ontology alone (the catalogue resolves the imports offline).
-- Regenerate the documentation: `python scripts/build_docs.py` then `python scripts/build_pylode.py` (needs `pip install pylode`).
 - Regenerate the inferences: `python scripts/run_rules.py data/rtfo-data.trig rules/rtfo-rules.ru data/rtfo-data-derived.trig`
-- Run the tests: `python tests/run_tests.py data/rtfo-data-derived.trig` (requires `rdflib`, `pyshacl`).
+- Validate the data: `python scripts/validate_shacl.py data/rtfo-data-derived.trig report.txt` (requires `rdflib`, `pyshacl`).
 - Local endpoint: `cd endpoint && docker compose up`.
 
 ## Named graphs

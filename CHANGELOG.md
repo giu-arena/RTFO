@@ -16,4 +16,4 @@ Main changes from 1.0 (2025, article in *Humanities* 14:162):
 - **Story time of states.** `rtfo:holdsBefore` / `rtfo:holdsAfter` place a state or trait before or after a story event.
 - **Documentation.** Labels and definitions in Italian and English, also for every individual; HTML documentation (pyLODE); browser SPARQL page; local Fuseki configuration.
 - **Populated version.** `rtfo-popolata.ttl`: ontology, CIDOC CRM and LRMoo included without imports, research data and rule inferences in one file, for Protégé.
-- **Data.** Public version with third-party texts shortened (`data/abbreviazioni.csv`).
+- **Data.** Public version with third-party texts shortened.
