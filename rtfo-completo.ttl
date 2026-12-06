@@ -6049,8 +6049,8 @@ d:Publication_1950b a lrmoo:F30_Manifestation_Creation,
 
 d:RTF_Cinto_lame a owl:NamedIndividual,
         rtfo:RealToFictionalTransformation ;
-    rdfs:label "retention: the boy with polio — physical trait — ill in the legs → Cinto — physical trait — ill in the legs"@en,
-        "mantenimento: il ragazzo poliomielitico — aspetto — malato alle gambe → Cinto — aspetto — malato alle gambe"@it ;
+    rdfs:label "retention: the boy with polio — has the trait — ill in the legs → Cinto — has the trait — ill in the legs"@en,
+        "mantenimento: il ragazzo poliomielitico — ha l'aspetto — malato alle gambe → Cinto — ha l'aspetto — malato alle gambe"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     rtfo:carriedOutBy d:CesarePavese ;
     rtfo:hasOperationType op:retention ;
@@ -6093,8 +6093,8 @@ d:RTF_Gaminella a owl:NamedIndividual,
 
 d:RTF_Knife_agent a owl:NamedIndividual,
         rtfo:RealToFictionalTransformation ;
-    rdfs:label "retention: the knife request — agent — the boy with polio → Cinto fetches the knife — agent — Cinto"@en,
-        "mantenimento: la richiesta del coltellino — agente — il ragazzo poliomielitico → Cinto prende il coltello — agente — Cinto"@it ;
+    rdfs:label "retention: the boy with polio asks for the knife — has agent — the boy with polio → Cinto comes to fetch the knife — has agent — Cinto"@en,
+        "mantenimento: il ragazzo chiede il coltellino — ha come agente — il ragazzo poliomielitico → Cinto viene a prendere il coltello — ha come agente — Cinto"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     rtfo:carriedOutBy d:CesarePavese ;
     rtfo:hasOperationType op:retention ;
@@ -6103,8 +6103,8 @@ d:RTF_Knife_agent a owl:NamedIndividual,
 
 d:RTF_Knife_giver a owl:NamedIndividual,
         rtfo:RealToFictionalTransformation ;
-    rdfs:label "transfer: the knife request — participant — Pinolo Scaglione → Cinto fetches the knife — participant — Anguilla"@en,
-        "trasferimento: la richiesta del coltellino — partecipante — Pinolo Scaglione → Cinto prende il coltello — partecipante — Anguilla"@it ;
+    rdfs:label "transfer: the boy with polio asks for the knife — has participant — Pinolo Scaglione → Cinto comes to fetch the knife — has participant — Anguilla"@en,
+        "trasferimento: il ragazzo chiede il coltellino — ha come partecipante — Pinolo Scaglione → Cinto viene a prendere il coltello — ha come partecipante — Anguilla"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     rdfs:comment "Nella realtà il coltellino è di Pinolo; nel romanzo è il narratore a darlo a Cinto."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
@@ -6144,8 +6144,8 @@ d:RTF_Piana_Salto a owl:NamedIndividual,
 
 d:RTF_Pinolo_Piana_Orto a owl:NamedIndividual,
         rtfo:RealToFictionalTransformation ;
-    rdfs:label "alteration: Pinolo Scaglione — residence — lives at the Piana → Nuto — residence — lives at the Orto"@en,
-        "alterazione: Pinolo Scaglione — residence — vive alla Piana → Nuto — residence — vive all'Orto"@it ;
+    rdfs:label "alteration: Pinolo Scaglione — lives in — lives at the Piana of Santo Stefano Belbo → Nuto — lives in — lives at the Orto"@en,
+        "alterazione: Pinolo Scaglione — abita a — vive alla Piana di Santo Stefano Belbo → Nuto — abita a — vive all'Orto"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     rdfs:comment "Primo anello della catena realtà → A → romanzo: la Piana diventa l'Orto in A, poi il Salto nel romanzo (vedi la modifica tra stadi Orto → Salto)."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
@@ -7187,8 +7187,8 @@ d:TME_Body_Santa_retention a owl:NamedIndividual,
 
 d:TME_Body_agent a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
-    rdfs:label "transfer: the fate of the murdered woman's body (Santa) — has agent — Pinolo Scaglione → the fate of the murdered woman's body (Santa) — has agent — Baracca"@en,
-        "trasferimento: la sorte del corpo della donna uccisa (Santa) — ha come agente — Pinolo Scaglione → la sorte del corpo della donna uccisa (Santa) — ha come agente — Baracca"@it ;
+    rdfs:label "transfer: the fate of the murdered woman's body (Santa) — has agent — Nuto («Pinolo» in the notes) → the fate of the murdered woman's body (Santa) — has agent — Baracca"@en,
+        "trasferimento: la sorte del corpo della donna uccisa (Santa) — ha come agente — Nuto (negli appunti «Pinolo») → la sorte del corpo della donna uccisa (Santa) — ha come agente — Baracca"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     rdfs:comment "La decisione sul corpo passa da Pinolo, che non la dissotterra perché «ne temeva ancora il corpo», a Baracca, che la fa bruciare perché «faceva ancora gola a troppi». Il motivo resta quasi lo stesso, l'esecutore cambia."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
@@ -7299,7 +7299,7 @@ d:TME_BuonConsiglio_g11_g12 a owl:NamedIndividual,
 d:TME_BuonConsiglio_g12_g13 a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
     rdfs:label "retention: the feast of the Buon Consiglio — appears in — chapter XXVIII (manuscript A) → the feast of the Buon Consiglio — appears in — chapter XXX (manuscript A)"@en,
-        "mantenimento: la festa del Buon Consiglio — compare nel — cap. XXVIII (manoscritto A) → la festa del Buon Consiglio — compare nel — cap. XXVIII (manoscritto A)"@it ;
+        "mantenimento: la festa del Buon Consiglio — compare nel — cap. XXVIII (manoscritto A) → la festa del Buon Consiglio — compare nel — cap. XXX (manoscritto A)"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     rdfs:comment "BuonConsiglio: cap. XXVIII → cap. XXVIII."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
@@ -7366,7 +7366,7 @@ d:TME_Courtship_reversion a owl:NamedIndividual,
 d:TME_DV_Angiolina_Gisella a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
     rdfs:label "transfer: Angiolina — lives in — lives in Nizza → Gisella — lives in — lives in Nizza"@en,
-        "trasferimento: Angiolina — residence — vive a Nizza → Gisella — residence — vive a Nizza"@it ;
+        "trasferimento: Angiolina vive a Nizza (albero; appunto «Ang. va' a Nizza, battuta») → Gisella — abita a — vive a Nizza"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     rdfs:comment "La vita a Nizza passa da Angiolina (albero, «Pistone di Nizza»; appunto del 4 settembre «Ang. va' a Nizza, battuta») a Gisella (prima lezione di A, XXIX.155)."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
@@ -7734,7 +7734,7 @@ d:TME_Nido_g9_g11 a owl:NamedIndividual,
 d:TME_Nizza_Gisella_Irene a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
     rdfs:label "transfer: Gisella — lives in — lives in Nizza → Irene — lives in — lives in Nizza"@en,
-        "trasferimento: Gisella — residence — vive a Nizza → Irene — residence — vive a Nizza"@it ;
+        "trasferimento: Gisella — abita a — vive a Nizza → Irene — abita a — vive a Nizza"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     crm:P16_used_specific_object d:app_XXIX_155 ;
     rdfs:comment "In A Pavese cassa la frase su Gisella che va a vivere a Nizza con Arturo e scrive Irene: la vita a Nizza passa da Gisella (la futura Silvia) a Irene."@it ;
@@ -7792,7 +7792,7 @@ d:TME_Nuto_Anguilla_railway a owl:NamedIndividual,
 d:TME_Nuto_Orto_Salto a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
     rdfs:label "alteration: Nuto — lives in — lives at the Orto → Nuto — lives in — lives at the Salto, has never left it"@en,
-        "alterazione: Nuto — residence — vive all'Orto → Nuto — residence — vive al Salto, non se n'è mai allontanato"@it ;
+        "alterazione: Nuto — abita a — vive all'Orto → Nuto — abita a — vive al Salto, non se n'è mai allontanato"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     crm:P16_used_specific_object d:app_I_218,
         d:app_I_248 ;
@@ -7805,7 +7805,7 @@ d:TME_Nuto_Orto_Salto a owl:NamedIndividual,
 d:TME_Nuto_residence a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
     rdfs:label "alteration: Nuto — lives in — emigrated to South America → Nuto — lives in — lives at the Salto, has never left it"@en,
-        "alterazione: Nuto — residence — emigrato in America del Sud → Nuto — residence — vive al Salto, non se n'è mai allontanato"@it ;
+        "alterazione: Nuto — abita a — emigrato in America del Sud → Nuto — abita a — vive al Salto, non se n'è mai allontanato"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     rdfs:comment "Nel romanzo Nuto «non si è mai allontanato dal Salto»: perde l'emigrazione dell'albero."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
@@ -7827,7 +7827,7 @@ d:TME_Nuto_soldier a owl:NamedIndividual,
 d:TME_Orto_toponym a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
     rdfs:label "transfer: Nuto — lives in — lives at the Orto → Valino — lives in — lives at the Orto"@en,
-        "trasferimento: Nuto — residence — vive all'Orto → Valino — residence — vive all'Orto"@it ;
+        "trasferimento: Nuto — abita a — vive all'Orto → Valino — abita a — vive all'Orto"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     crm:P16_used_specific_object d:TC_VII_Orto,
         d:TC_VI_Orto ;
@@ -8092,7 +8092,7 @@ d:TME_gambler a owl:NamedIndividual,
 d:TME_provenance_Alba_Alessandria a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
     rdfs:label "alteration: Anguilla — comes from — foundling from the Alba hospital → Anguilla — comes from — foundling from the Alessandria hospital"@en,
-        "alterazione: Anguilla — provenance — bastardo dell'ospedale di Alba → Anguilla — provenance — bastardo dell'ospedale di Alessandria"@it ;
+        "alterazione: Anguilla — proviene da — bastardo dell'ospedale di Alba → Anguilla — proviene da — bastardo dell'ospedale di Alessandria"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     crm:P17_was_motivated_by d:Letter_19491214_Scaglione ;
     rdfs:comment "L'ospedale da cui viene il narratore passa da Alba (provincia di Cuneo) ad Alessandria. Il 14 dicembre 1949 Pinolo scrive che i trovatelli della zona venivano da Torino e da Alessandria e che non gli risulta ce ne fossero «provenienti da Cuneo»: la correzione nel dattiloscritto segue con ogni probabilità questa informazione."@it ;
@@ -107552,14 +107552,14 @@ d:ER_Body_burial a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the fate of the murdered woman's body (Santa) — happens in the manner — burial"@en,
         "la sorte del corpo della donna uccisa (Santa) — avviene nel modo — sepoltura"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
+    hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
     crm:P141_assigned d:Burial ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     crm:P177_assigned_property_of_type d:eventManner ;
     crm:P17_was_motivated_by d:TextualUnit_6 ;
     rtfo:assignsRelationPropertyOfType d:eventManner ;
-    rtfo:hasNote "«Perché Pinolo non la dissotterrò subito dopo il 25?» (appunto dell'8 settembre): «dissotterrare» presuppone una sepoltura. Vale per l'appunto: nel romanzo il corpo è bruciato («non si poteva coprirla di terra […] demmo fuoco», cap. XXXII)."@it ;
+    rtfo:hasNote "«Perché Pinolo non la dissotterrò subito dopo il 25?» (appunto dell'8 settembre): la carta non parla di sepoltura, ma «dissotterrare» la presuppone. Interpretazione di G. Arena. Vale per l'appunto: nel romanzo il corpo è bruciato («non si poteva coprirla di terra […] demmo fuoco», cap. XXXII)."@it ;
     rtfo:hasObject d:Burial ;
     rtfo:hasSource d:TextualUnit_6 ;
     rtfo:hasSubject d:FateOfSantaBody_fictional ;
@@ -108738,7 +108738,7 @@ d:Record_API10 a owl:NamedIndividual,
 d:RtF_Pinolo_residence a owl:NamedIndividual,
         rtfo:RealToFictionalTransformation ;
     rdfs:label "alteration: Pinolo Scaglione — lives in — lives or has lived in Turin → Nuto — lives in — emigrated to South America"@en,
-        "alterazione: Pinolo Scaglione — residence — vive o ha vissuto a Torino → Nuto — residence — emigrato in America del Sud"@it ;
+        "alterazione: Pinolo Scaglione — abita a — vive o ha vissuto a Torino → Nuto — abita a — emigrato in America del Sud"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     rdfs:comment "Pinolo «ha provato la città» (Torino) e poi è tornato; nell'albero Nuto va fino in America del Sud."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
@@ -109043,8 +109043,8 @@ d:StateRelation_6 a owl:NamedIndividual,
 
 d:TME_Visit_guide a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
-    rdfs:label "retention: the visit to Santa's place — has participant — Nuto → the visit to Santa's place — has participant — Nuto"@en,
-        "mantenimento: la visita al luogo di Santa — ha come partecipante — Nuto → la visita al luogo di Santa — ha come partecipante — Nuto"@it ;
+    rdfs:label "retention: the visit to Santa's place — has participant — Nuto («Pinolo» in the notes) → the visit to Santa's place — has participant — Nuto"@en,
+        "mantenimento: la visita al luogo di Santa — ha come partecipante — Nuto (negli appunti «Pinolo») → la visita al luogo di Santa — ha come partecipante — Nuto"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     rdfs:comment "Negli appunti la guida è chiamata «Pinolo», nome del modello reale, ma è già Nuto; nel romanzo la visita la guida ancora Nuto."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
@@ -110168,6 +110168,13 @@ d:TimeSpan_9 a crm:E52_Time-Span,
         "data: 1949-06-22"@it ;
     crm:P82a_begin_of_the_begin "1949-06-22T00:00:00"^^xsd:dateTime ;
     crm:P82b_end_of_the_end "1949-06-22T23:59:59"^^xsd:dateTime .
+
+d:TimeSpan_TU_293v a crm:E52_Time-Span,
+        owl:NamedIndividual ;
+    rdfs:label "date: by 26 October 1949"@en,
+        "data: entro il 26 ottobre 1949"@it ;
+    crm:P3_has_note "Datazione relativa: la scaletta della c. 293 numera i capitoli in modo più antico di quella del 26 ottobre 1949; nessun limite inferiore."@it ;
+    crm:P82b_end_of_the_end "1949-10-26T23:59:59"^^xsd:dateTime .
 
 d:Yuma_fictional a owl:NamedIndividual,
         rtfo:FictionalPlace ;
@@ -152473,7 +152480,7 @@ d:TME_Hearing_Cassinasco_Oakland a owl:NamedIndividual,
 d:TME_Nuto_Anguilla_emigration a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
     rdfs:label "transfer: Nuto — lives in — emigrated to South America → Anguilla — lives in — emigrated to America (California)"@en,
-        "trasferimento: Nuto — residence — emigrato in America del Sud → Anguilla — residence — emigrato in America (California)"@it ;
+        "trasferimento: Nuto — abita a — emigrato in America del Sud → Anguilla — abita a — emigrato in America (California)"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
     rtfo:carriedOutBy d:CesarePavese ;
     rtfo:hasOperationType op:transfer ;
@@ -271278,6 +271285,7 @@ d:TU_293v_bruciammo a owl:NamedIndividual,
     rtfo:evolvesTo d:Man_Chapter_32 ;
     rtfo:hasNote "A lapis, staccato dalla scaletta. Senza data: la scaletta numera i capitoli in modo più antico di quella del 26 ottobre (Nido ai capp. XXV–XXVI invece che 22–25)."@it ;
     rtfo:hasTextContent "senza sapere perché la bruciammo" ;
+    rtfo:hasWritingDate d:TimeSpan_TU_293v ;
     rtfo:inStage d:E_Appunti_API10 ;
     rtfo:isAnnotatedIn d:Page_API10293v ;
     rtfo:isAvantTextOf d:W_LaLunaEIFalo ;

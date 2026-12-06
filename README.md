@@ -23,7 +23,7 @@
 Each attribution carries the stage of the text it belongs to (`rtfo:inStage`); attributions carried into a later stage because nothing changes them there have `rtfo:inferredByPersistence true` and `prov:wasDerivedFrom` the original attribution. Derived links come only from the attributions held by G. Arena; attributions by other scholars remain queryable in their names. Third-party texts are shortened in the public version.
 
 ## Data in numbers (1.1.0)
-695 attributions (615 by G. Arena; 61 by M. Grasso; 12 by A. Di Silvestro; 4 by F. Vaccaneo; 3 by A. Sichera), each with source and interpretation criterion; 130 genetic operations (107 between stages of the text or within one stage, 17 from the real to the fictional, 1 within the fiction, 5 on the text); 322 folios and 224 page zones of the manuscript and the notes; 5,404 apparatus entries of the critical edition (5,398 variation units and 6 notes). 1,805 mentions of characters and places in the texts.
+700 attributions (620 by G. Arena; 61 by M. Grasso; 12 by A. Di Silvestro; 4 by F. Vaccaneo; 3 by A. Sichera), each with source and interpretation criterion; 136 genetic operations (113 between stages of the text or within one stage, 17 from the real to the fictional, 1 within the fiction, 5 on the text); 322 folios and 224 page zones of the manuscript and the notes; 5,404 apparatus entries of the critical edition (5,398 variation units and 6 notes). 1,805 mentions of characters and places in the texts.
 
 ## Licence
 See `LICENSE`. Ontology and public data CC BY 4.0; code MIT (`LICENSE-CODE`).
