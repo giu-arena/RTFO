@@ -3163,6 +3163,38 @@ d:ER_FateOfSantaBody_place_Gaminella a owl:NamedIndividual,
     rtfo:hasSubject d:FateOfSantaBody_fictional ;
     rtfo:inStage d:E_Edition1950b .
 
+d:ER_FestaBC_real_Pavese a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the feast of the Buon Consiglio at Santo Stefano Belbo, with Pavese — has participant — Cesare Pavese"@en,
+        "la festa del Buon Consiglio a Santo Stefano Belbo, con Pavese — ha come partecipante — Cesare Pavese"@it ;
+    hico:hasInterpretationCriterion crit:laterTestimony ;
+    crm:P140_assigned_attribute_to d:FestaBuonConsiglio_real ;
+    crm:P141_assigned d:CesarePavese ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventParticipant ;
+    crm:P17_was_motivated_by d:Testimony_DBbio_r62 ;
+    rtfo:assignsRelationPropertyOfType d:eventParticipant ;
+    rtfo:hasNote "«È stata l'unica festa a cui ha partecipato»."@it ;
+    rtfo:hasObject d:CesarePavese ;
+    rtfo:hasSource d:Testimony_DBbio_r62 ;
+    rtfo:hasSubject d:FestaBuonConsiglio_real .
+
+d:ER_FestaBC_real_place a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the feast of the Buon Consiglio at Santo Stefano Belbo, with Pavese — takes place at — Santo Stefano Belbo"@en,
+        "la festa del Buon Consiglio a Santo Stefano Belbo, con Pavese — avviene a — Santo Stefano Belbo"@it ;
+    hico:hasInterpretationCriterion crit:laterTestimony ;
+    crm:P140_assigned_attribute_to d:FestaBuonConsiglio_real ;
+    crm:P141_assigned d:SantoStefanoBelbo ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventPlace ;
+    crm:P17_was_motivated_by d:Testimony_DBbio_r62 ;
+    rtfo:assignsRelationPropertyOfType d:eventPlace ;
+    rtfo:hasNote "«qui davanti passavano in continuazione carri col bue»: la festa a Santo Stefano Belbo."@it ;
+    rtfo:hasObject d:SantoStefanoBelbo ;
+    rtfo:hasSource d:Testimony_DBbio_r62 ;
+    rtfo:hasSubject d:FestaBuonConsiglio_real .
+
 d:ER_FestaLontana_A__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — has participant — the Serafina (First edition, Einaudi, April 1950, inherited by persistence)"@en,
@@ -3349,6 +3381,38 @@ d:ER_KnifeRequest_place_AlbergoAngelo a owl:NamedIndividual,
     rtfo:hasSource d:TC_XIX_coltello ;
     rtfo:hasSubject d:KnifeRequest_fictional ;
     rtfo:inStage d:E_Edition1950b .
+
+d:ER_Lettere_Pavese a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "Pavese's letters to Nuto about foundlings (summer 1949) — has agent — Cesare Pavese"@en,
+        "le lettere di Pavese a Nuto sui trovatelli (estate 1949) — ha come agente — Cesare Pavese"@it ;
+    hico:hasInterpretationCriterion crit:laterTestimony ;
+    crm:P140_assigned_attribute_to d:LettereNuto1949_real ;
+    crm:P141_assigned d:CesarePavese ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventAgent ;
+    crm:P17_was_motivated_by d:Testimony_Lajolo_p252 ;
+    rtfo:assignsRelationPropertyOfType d:eventAgent ;
+    rtfo:hasNote "«nell'estate del '49, giungono a Nuto a Santo Stefano tante lettere da Torino»."@it ;
+    rtfo:hasObject d:CesarePavese ;
+    rtfo:hasSource d:Testimony_Lajolo_p252 ;
+    rtfo:hasSubject d:LettereNuto1949_real .
+
+d:ER_Lettere_Pinolo a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "Pavese's letters to Nuto about foundlings (summer 1949) — has participant — Pinolo Scaglione"@en,
+        "le lettere di Pavese a Nuto sui trovatelli (estate 1949) — ha come partecipante — Pinolo Scaglione"@it ;
+    hico:hasInterpretationCriterion crit:laterTestimony ;
+    crm:P140_assigned_attribute_to d:LettereNuto1949_real ;
+    crm:P141_assigned d:PinoloScaglione ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventParticipant ;
+    crm:P17_was_motivated_by d:Testimony_Lajolo_p252 ;
+    rtfo:assignsRelationPropertyOfType d:eventParticipant ;
+    rtfo:hasNote "Le lettere sono indirizzate a Nuto (Pinolo Scaglione)."@it ;
+    rtfo:hasObject d:PinoloScaglione ;
+    rtfo:hasSource d:Testimony_Lajolo_p252 ;
+    rtfo:hasSubject d:LettereNuto1949_real .
 
 d:ER_Lodging_agent a owl:NamedIndividual,
         rtfo:EventRelation ;
@@ -3578,6 +3642,30 @@ d:ER_Pig_A__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
     rtfo:inStage d:E_Typescript_FE16RomanziIV ;
     rtfo:inferredByPersistence true .
 
+d:ER_Resistenza_place a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the Resistance in the Langhe (1943–1945) — takes place at — Santo Stefano Belbo"@en,
+        "la Resistenza nelle Langhe (1943–1945) — avviene a — Santo Stefano Belbo"@it ;
+    hico:hasInterpretationCriterion crit:contemporaryDocument ;
+    crm:P140_assigned_attribute_to d:ResistenzaLanghe_real ;
+    crm:P141_assigned d:SantoStefanoBelbo ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventPlace ;
+    crm:P17_was_motivated_by d:HistoricalSource_2,
+        d:JournalEntry_19491117_ciclo,
+        d:Letter_19500515_Lajolo,
+        d:Testimony_DBbio_r63,
+        d:Testimony_DBbio_r64 ;
+    rtfo:assignsRelationPropertyOfType d:eventPlace ;
+    rtfo:hasNote "Lettera a Lajolo del 15 maggio 1950 («i temi sociali e partigiani»); diario del 17 novembre 1949 («Luna e i falò (post-resistenza)»); testimonianze di Pinolo Scaglione sulla Resistenza a Santo Stefano."@it ;
+    rtfo:hasObject d:SantoStefanoBelbo ;
+    rtfo:hasSource d:HistoricalSource_2,
+        d:JournalEntry_19491117_ciclo,
+        d:Letter_19500515_Lajolo,
+        d:Testimony_DBbio_r63,
+        d:Testimony_DBbio_r64 ;
+    rtfo:hasSubject d:ResistenzaLanghe_real .
+
 d:ER_SantaStory_place_Gaminella a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the telling of Santa's story — takes place at — Gaminella (in the novel) [source: passage «Guardai il muro rotto, nero, della c…]"@en,
@@ -3658,6 +3746,74 @@ d:ER_SeeingMora_place_Mora a owl:NamedIndividual,
     rtfo:hasSource d:TC_X_Mora ;
     rtfo:hasSubject d:SeeingMora_fictional ;
     rtfo:inStage d:E_Edition1950b .
+
+d:ER_Soggiorni_Pavese a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "Pavese's stays at Santo Stefano Belbo (1948–1950) — has agent — Cesare Pavese"@en,
+        "i soggiorni di Pavese a Santo Stefano Belbo (1948–1950) — ha come agente — Cesare Pavese"@it ;
+    hico:hasInterpretationCriterion crit:laterTestimony ;
+    crm:P140_assigned_attribute_to d:SoggiorniSantoStefano_real ;
+    crm:P141_assigned d:CesarePavese ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventAgent ;
+    crm:P17_was_motivated_by d:JournalEntry_19490208,
+        d:Testimony_Lajolo_p253 ;
+    rtfo:assignsRelationPropertyOfType d:eventAgent ;
+    rtfo:hasNote "«Nei viaggi a Santo Stefano che si sono susseguiti sempre più frequentemente tra il '48 e il '50»."@it ;
+    rtfo:hasObject d:CesarePavese ;
+    rtfo:hasSource d:JournalEntry_19490208,
+        d:Testimony_Lajolo_p253 ;
+    rtfo:hasSubject d:SoggiorniSantoStefano_real .
+
+d:ER_Soggiorni_Pinolo a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "Pavese's stays at Santo Stefano Belbo (1948–1950) — has participant — Pinolo Scaglione"@en,
+        "i soggiorni di Pavese a Santo Stefano Belbo (1948–1950) — ha come partecipante — Pinolo Scaglione"@it ;
+    hico:hasInterpretationCriterion crit:laterTestimony ;
+    crm:P140_assigned_attribute_to d:SoggiorniSantoStefano_real ;
+    crm:P141_assigned d:PinoloScaglione ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventParticipant ;
+    crm:P17_was_motivated_by d:Testimony_Lajolo_p253 ;
+    rtfo:assignsRelationPropertyOfType d:eventParticipant ;
+    rtfo:hasNote "«Pavese vuole che Nuto gli faccia conoscere tutti i parenti»."@it ;
+    rtfo:hasObject d:PinoloScaglione ;
+    rtfo:hasSource d:Testimony_Lajolo_p253 ;
+    rtfo:hasSubject d:SoggiorniSantoStefano_real .
+
+d:ER_Soggiorni_Posta a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "Pavese's stays at Santo Stefano Belbo (1948–1950) — takes place at — the Albergo della Posta, Santo Stefano Belbo"@en,
+        "i soggiorni di Pavese a Santo Stefano Belbo (1948–1950) — avviene a — l'Albergo della Posta, Santo Stefano Belbo"@it ;
+    hico:hasInterpretationCriterion crit:laterTestimony ;
+    crm:P140_assigned_attribute_to d:SoggiorniSantoStefano_real ;
+    crm:P141_assigned d:AlbergoPosta_real ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventPlace ;
+    crm:P17_was_motivated_by d:Testimony_Lajolo_p253 ;
+    rtfo:assignsRelationPropertyOfType d:eventPlace ;
+    rtfo:hasNote "«continua ad alloggiare all'Albergo della Posta che ne La luna e i falò Pavese chiamerà Albergo dell'Angelo»."@it ;
+    rtfo:hasObject d:AlbergoPosta_real ;
+    rtfo:hasSource d:Testimony_Lajolo_p253 ;
+    rtfo:hasSubject d:SoggiorniSantoStefano_real .
+
+d:ER_Soggiorni_place a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "Pavese's stays at Santo Stefano Belbo (1948–1950) — takes place at — Santo Stefano Belbo"@en,
+        "i soggiorni di Pavese a Santo Stefano Belbo (1948–1950) — avviene a — Santo Stefano Belbo"@it ;
+    hico:hasInterpretationCriterion crit:contemporaryDocument ;
+    crm:P140_assigned_attribute_to d:SoggiorniSantoStefano_real ;
+    crm:P141_assigned d:SantoStefanoBelbo ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventPlace ;
+    crm:P17_was_motivated_by d:JournalEntry_19490208,
+        d:Testimony_Lajolo_p253 ;
+    rtfo:assignsRelationPropertyOfType d:eventPlace ;
+    rtfo:hasNote "Il diario dell'8 febbraio 1949 è scritto a S. Stefano Belbo."@it ;
+    rtfo:hasObject d:SantoStefanoBelbo ;
+    rtfo:hasSource d:JournalEntry_19490208,
+        d:Testimony_Lajolo_p253 ;
+    rtfo:hasSubject d:SoggiorniSantoStefano_real .
 
 d:ER_TalkContino_final__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
@@ -5167,18 +5323,6 @@ d:Letter_19500417_Dowling a owl:NamedIndividual,
     rtfo:refersTo d:W_LaLunaEIFalo ;
     rico:hasAddressee d:ConstanceDowling .
 
-d:Letter_19500515_Lajolo a owl:NamedIndividual,
-        rtfo:Letter ;
-    rdfs:label "Letter from Pavese to Davide Lajolo, Torino, 15 maggio 1950 (Lettere 1945-1950, p. 524)"@en,
-        "Lettera di Pavese a Davide Lajolo, Torino, 15 maggio 1950 (Lettere 1945-1950, p. 524)"@it ;
-    rtfo:hasNote "Citata da Di Silvestro (Nota, pp. 187–188 e n. 40, da Mondo, Vita attraverso le lettere, p. 245) per la difficoltà dei passi «politici»."@it ;
-    rtfo:hasTextContent "le lettere come le tue sono un sorso di grappa o una giornata serena. In fondo si scrive a questo scopo: per ricevere di queste lettere. Che La luna sia il mio vero libro lo sapevo, ma fa un gran piacere sentirselo dire, specie per i temi sociali e partigiani dove è così difficile non avere tenuto il tono e fare errori, sia pure soltanto politici." ;
-    rtfo:hasWritingDate d:TS_Letter_19500515_Lajolo ;
-    rtfo:isStatedBy d:CesarePavese ;
-    rtfo:isStatedIn d:Lettere_1945_1950 ;
-    rtfo:refersTo d:W_LaLunaEIFalo ;
-    rico:hasAddressee d:DavideLajolo .
-
 d:Letter_19500530_Camerino a owl:NamedIndividual,
         rtfo:Letter ;
     rdfs:label "Letter from Pavese to Aldo Camerino (1950-05-30); Lettere 1945-1950, p. 532"@en,
@@ -6093,6 +6237,22 @@ d:SIM_Crevalcuore a owl:NamedIndividual,
     rtfo:hasSubject d:Crevalcuore_fictional ;
     rtfo:sourceLocus "Lettere 1945-1950, p. 452; Il vizio assurdo, p. 19" .
 
+d:SIM_FestaBC a owl:NamedIndividual,
+        rtfo:SimilarityRelation ;
+    rdfs:label "the feast of the Buon Consiglio — resembles (biography) — the feast of the Buon Consiglio at Santo Stefano Belbo, with Pavese"@en,
+        "la festa del Buon Consiglio — somiglia (biografia) a — la festa del Buon Consiglio a Santo Stefano Belbo, con Pavese"@it ;
+    hico:hasInterpretationCriterion crit:criticalInterpretation ;
+    crm:P140_assigned_attribute_to d:FestaBuonConsiglio_fictional ;
+    crm:P141_assigned d:FestaBuonConsiglio_real ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:biographicalSimilarity ;
+    crm:P17_was_motivated_by d:Testimony_DBbio_r62 ;
+    rtfo:assignsRelationPropertyOfType d:biographicalSimilarity ;
+    rtfo:hasNote "La festa del romanzo (cap. XXX) riprende la festa a cui Pavese partecipò: carri, coperte sull'erba, cavagni."@it ;
+    rtfo:hasObject d:FestaBuonConsiglio_real ;
+    rtfo:hasSource d:Testimony_DBbio_r62 ;
+    rtfo:hasSubject d:FestaBuonConsiglio_fictional .
+
 d:SIM_Gaminella a owl:NamedIndividual,
         rtfo:SimilarityRelation ;
     rdfs:label "Gaminella (in the novel) — resembles (place) — Gaminella"@en,
@@ -6125,6 +6285,22 @@ d:SIM_Gaminella_Robini a owl:NamedIndividual,
     rtfo:hasObject d:FrazioneRobini_real ;
     rtfo:hasSource d:Testimony_DBbio_r46 ;
     rtfo:hasSubject d:Gaminella_fictional .
+
+d:SIM_Lodging_Soggiorni a owl:NamedIndividual,
+        rtfo:SimilarityRelation ;
+    rdfs:label "the narrator lodges at the inn on the village square — resembles (biography) — Pavese's stays at Santo Stefano Belbo (1948–1950)"@en,
+        "il narratore alloggia all'albergo sulla piazza del paese — somiglia (biografia) a — i soggiorni di Pavese a Santo Stefano Belbo (1948–1950)"@it ;
+    hico:hasInterpretationCriterion crit:criticalInterpretation ;
+    crm:P140_assigned_attribute_to d:Lodging_fictional ;
+    crm:P141_assigned d:SoggiorniSantoStefano_real ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:biographicalSimilarity ;
+    crm:P17_was_motivated_by d:Testimony_Lajolo_p253 ;
+    rtfo:assignsRelationPropertyOfType d:biographicalSimilarity ;
+    rtfo:hasNote "L'alloggio all'albergo sulla piazza riprende l'alloggio di Pavese all'Albergo della Posta."@it ;
+    rtfo:hasObject d:SoggiorniSantoStefano_real ;
+    rtfo:hasSource d:Testimony_Lajolo_p253 ;
+    rtfo:hasSubject d:Lodging_fictional .
 
 d:SIM_Mentina_Roggero a owl:NamedIndividual,
         rtfo:SimilarityRelation ;
@@ -6161,6 +6337,22 @@ d:SIM_Posta_A a owl:NamedIndividual,
         d:Testimony_Pogliotti_Albergo,
         d:app_II_3 ;
     rtfo:hasSubject d:AlbergoPosta_fictional .
+
+d:SIM_Return_Soggiorni a owl:NamedIndividual,
+        rtfo:SimilarityRelation ;
+    rdfs:label "the protagonist's return to the village — resembles (biography) — Pavese's stays at Santo Stefano Belbo (1948–1950)"@en,
+        "il ritorno del protagonista al paese — somiglia (biografia) a — i soggiorni di Pavese a Santo Stefano Belbo (1948–1950)"@it ;
+    hico:hasInterpretationCriterion crit:criticalInterpretation ;
+    crm:P140_assigned_attribute_to d:Return_fictional ;
+    crm:P141_assigned d:SoggiorniSantoStefano_real ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:biographicalSimilarity ;
+    crm:P17_was_motivated_by d:Testimony_Lajolo_p253 ;
+    rtfo:assignsRelationPropertyOfType d:biographicalSimilarity ;
+    rtfo:hasNote "Il ritorno del narratore al paese e il suo alloggio all'albergo della piazza riprendono i soggiorni di Pavese a Santo Stefano."@it ;
+    rtfo:hasObject d:SoggiorniSantoStefano_real ;
+    rtfo:hasSource d:Testimony_Lajolo_p253 ;
+    rtfo:hasSubject d:Return_fictional .
 
 d:SIM_Salto_Piana a owl:NamedIndividual,
         rtfo:SimilarityRelation ;
@@ -8033,17 +8225,6 @@ d:Testimony_DBbio_r9 a owl:NamedIndividual,
     rtfo:hasTextContent "[…] il 1914 muore il papà di Cesare, e la mamma venuto il tempo di andare a Torino mi disse se sarei andato volentieri anch'io a Torino. Con loro. Così dal 1914 fino a quabdo sono stato coscritto ho visssuto a Torino. Finito il servizio militare, a Torino non sono più andato." ;
     rtfo:isStatedBy d:PinoloScaglione ;
     rtfo:isStatedIn d:FumatoriDiCarta .
-
-d:Testimony_Lajolo_p253 a owl:NamedIndividual,
-        rtfo:Testimony ;
-    rdfs:label "testimony: «Nei viaggi a Santo Stefano che si sono…» (Il vizio assurdo)"@en,
-        "testimonianza: «Nei viaggi a Santo Stefano che si sono…» (Il vizio assurdo)"@it ;
-    rtfo:hasTextContent "Nei viaggi a Santo Stefano che si sono susseguiti sempre più frequentemente tra il '48 e il '50, contrariamente al suo solito, Pavese vuole che Nuto gli faccia conoscere tutti i parenti che vivono ancora al paese: i cugini, le cugine e frequenta le loro case. Per non procurare loro disturbo continua ad alloggiare all'Albergo della Posta che ne La luna e i falò Pavese chiamerà Albergo dell'Angelo." ;
-    rtfo:hasWritingDate d:TS_Testimony_Lajolo_p253 ;
-    rtfo:isStatedBy d:DavideLajolo ;
-    rtfo:isStatedIn d:VizioAssurdo ;
-    rtfo:refersTo d:AlbergoPosta_real,
-        d:Nuto_fictional .
 
 d:Testimony_Lajolo_p258 a owl:NamedIndividual,
         rtfo:Testimony ;
@@ -100457,8 +100638,8 @@ d:socialRelation a owl:NamedIndividual,
 
 <https://w3id.org/rtfo/graph/derivato/R0> a owl:NamedIndividual,
         prov:Entity ;
-    dcterms:description "Triples inferred by rules R0 (2434 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R0 (2434 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R0 (2488 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R0 (2488 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
@@ -100497,8 +100678,8 @@ d:socialRelation a owl:NamedIndividual,
 
 <https://w3id.org/rtfo/graph/derivato/R3a> a owl:NamedIndividual,
         prov:Entity ;
-    dcterms:description "Triples inferred by rules R3a (28 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R3a (28 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R3a (34 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R3a (34 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
@@ -100513,8 +100694,8 @@ d:socialRelation a owl:NamedIndividual,
 
 <https://w3id.org/rtfo/graph/derivato/R6> a owl:NamedIndividual,
         prov:Entity ;
-    dcterms:description "Triples inferred by rules R6 (631 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R6 (631 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R6 (657 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R6 (657 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
@@ -100553,8 +100734,8 @@ g:menzioni a owl:NamedIndividual,
 
 g:mondo-reale a owl:NamedIndividual,
         prov:Entity ;
-    dcterms:description "Triples inferred by rules R4/R5 (45 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (45 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R4/R5 (81 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R4/R5 (81 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
@@ -106351,17 +106532,17 @@ d:ER_Body_agent_Baracca a owl:NamedIndividual,
 
 d:ER_Body_agent_Pinolo a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — has agent — Pinolo Scaglione"@en,
-        "la sorte del corpo della donna uccisa (Santa) — ha come agente — Pinolo Scaglione"@it ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has agent — Nuto («Pinolo» in the notes)"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come agente — Nuto (negli appunti «Pinolo»)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
-    crm:P141_assigned d:PinoloScaglione ;
+    crm:P141_assigned d:Nuto_fictional ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     crm:P177_assigned_property_of_type d:eventAgent ;
     crm:P17_was_motivated_by d:TextualUnit_6 ;
     rtfo:assignsRelationPropertyOfType d:eventAgent ;
-    rtfo:hasNote "Negli appunti Pavese scrive il nome reale, Pinolo, per il futuro Nuto."@it ;
-    rtfo:hasObject d:PinoloScaglione ;
+    rtfo:hasNote "Negli appunti il personaggio è chiamato col nome reale, Pinolo: è il futuro Nuto."@it ;
+    rtfo:hasObject d:Nuto_fictional ;
     rtfo:hasSource d:TextualUnit_6 ;
     rtfo:hasSubject d:FateOfSantaBody_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
@@ -107172,16 +107353,17 @@ d:ER_Visit_guide_final a owl:NamedIndividual,
 
 d:ER_Visit_guide_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the visit to Santa's place — has participant — Pinolo Scaglione"@en,
-        "la visita al luogo di Santa — ha come partecipante — Pinolo Scaglione"@it ;
+    rdfs:label "the visit to Santa's place — has participant — Nuto («Pinolo» in the notes)"@en,
+        "la visita al luogo di Santa — ha come partecipante — Nuto (negli appunti «Pinolo»)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:VisitToSantaPlace_fictional ;
-    crm:P141_assigned d:PinoloScaglione ;
+    crm:P141_assigned d:Nuto_fictional ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     crm:P177_assigned_property_of_type d:eventParticipant ;
     crm:P17_was_motivated_by d:TextualUnit_5 ;
     rtfo:assignsRelationPropertyOfType d:eventParticipant ;
-    rtfo:hasObject d:PinoloScaglione ;
+    rtfo:hasNote "Negli appunti il personaggio è chiamato col nome reale, Pinolo: è il futuro Nuto."@it ;
+    rtfo:hasObject d:Nuto_fictional ;
     rtfo:hasSource d:TextualUnit_5 ;
     rtfo:hasSubject d:VisitToSantaPlace_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
@@ -108479,6 +108661,13 @@ d:TS_Letter_19500530_Lajolo a crm:E52_Time-Span,
     crm:P82a_begin_of_the_begin "1950-05-30T00:00:00"^^xsd:dateTime ;
     crm:P82b_end_of_the_end "1950-05-30T23:59:59"^^xsd:dateTime .
 
+d:TS_LettereNuto1949 a crm:E52_Time-Span,
+        owl:NamedIndividual ;
+    rdfs:label "date: 1949-06-01 – 1949-09-30"@en,
+        "data: 1949-06-01 – 1949-09-30"@it ;
+    crm:P82a_begin_of_the_begin "1949-06-01T00:00:00"^^xsd:dateTime ;
+    crm:P82b_end_of_the_end "1949-09-30T23:59:59"^^xsd:dateTime .
+
 d:TS_Man_Chapter_2 a crm:E52_Time-Span,
         owl:NamedIndividual ;
     rdfs:label "date: 1949-09-20"@en,
@@ -108513,6 +108702,20 @@ d:TS_Passage_FumatoriDiCarta_scartafaccio a crm:E52_Time-Span,
         "data: 1932-08-01 – 1932-09-30"@it ;
     crm:P82a_begin_of_the_begin "1932-08-01T00:00:00"^^xsd:dateTime ;
     crm:P82b_end_of_the_end "1932-09-30T23:59:59"^^xsd:dateTime .
+
+d:TS_ResistenzaLanghe a crm:E52_Time-Span,
+        owl:NamedIndividual ;
+    rdfs:label "date: 1943-09-08 – 1945-04-25"@en,
+        "data: 1943-09-08 – 1945-04-25"@it ;
+    crm:P82a_begin_of_the_begin "1943-09-08T00:00:00"^^xsd:dateTime ;
+    crm:P82b_end_of_the_end "1945-04-25T23:59:59"^^xsd:dateTime .
+
+d:TS_SoggiorniSantoStefano a crm:E52_Time-Span,
+        owl:NamedIndividual ;
+    rdfs:label "date: 1948-01-01 – 1950-12-31"@en,
+        "data: 1948-01-01 – 1950-12-31"@it ;
+    crm:P82a_begin_of_the_begin "1948-01-01T00:00:00"^^xsd:dateTime ;
+    crm:P82b_end_of_the_end "1950-12-31T23:59:59"^^xsd:dateTime .
 
 d:TS_TU_287_altura a crm:E52_Time-Span,
         owl:NamedIndividual ;
@@ -148737,16 +148940,6 @@ rtfo:Archive a owl:Class ;
     skos:definition "Institution that holds archival fonds, e.g. the Centro Studi Gozzano-Pavese."@en,
         "Istituzione che conserva fondi archivistici, ad esempio il Centro Studi Gozzano-Pavese."@it .
 
-rtfo:BiographicalEvent a owl:Class ;
-    rdfs:label "Biographical event"@en,
-        "Evento biografico"@it ;
-    rdfs:comment "Event in the author's life or in the genesis of the work."@en,
-        "Evento della vita dell'autore o della genesi dell'opera."@it ;
-    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
-    rdfs:subClassOf rtfo:RealEvent ;
-    skos:definition "Event in the author's life or in the genesis of the work."@en,
-        "Evento della vita dell'autore o della genesi dell'opera."@it .
-
 rtfo:Diary a owl:Class ;
     rdfs:label "Diary"@en,
         "Diario"@it ;
@@ -150526,20 +150719,6 @@ d:JournalEntry_19490128 a owl:NamedIndividual,
     rtfo:isStatedIn d:IlMestiereDiVivere ;
     rtfo:isTextualPartOf d:E_IlMestiereDiVivere .
 
-d:JournalEntry_19490208 a owl:NamedIndividual,
-        rtfo:JournalEntry ;
-    rdfs:label "Il mestiere di vivere, 8 febbraio 1949 (S. Stefano Belbo)"@en,
-        "Il mestiere di vivere, 8 febbraio 1949 (S. Stefano Belbo)"@it ;
-    rdfs:comment "Testo dal Mestiere di vivere (grafia normalizzata: più per piú, così per cosí)."@it ;
-    rtfo:hasNote "Il mestiere di vivere, ed. Guglielminetti–Nay, p. 363."@it,
-        "Scritta a Santo Stefano Belbo («(S. Stef. Belbo)» sotto la data). Grasso, nota 13, la data «8 febbraio 1948»: nel testo dice «febbraio del ’49», e a p. 363 la voce è del 1949."@it ;
-    rtfo:hasTextContent "Perché la gloria venga gradita devono resuscitare morti, ringiovanire vecchi, tornare lontani. Noi l'abbiamo sognata in un piccolo ambiente, tra facce familiari che per noi erano il mondo e vorremmo vedere, ora che siamo cresciuti, il riflesso delle nostre imprese e parole in quell'ambiente, su quelle facce. Sono sparite, sono disperse, sono morte. Non torneranno mai più. E allora cerchiamo intorno disperati, cerchiamo di rifare l'ambiente, il piccolo mondo che c'ignorava ma voleva bene e doveva essere stupefatto di noi. Ma non c'è più." ;
-    rtfo:hasWritingDate d:TS_JournalEntry_19490208 ;
-    rtfo:isStatedBy d:CesarePavese ;
-    rtfo:isStatedIn d:IlMestiereDiVivere ;
-    rtfo:isTextualPartOf d:E_IlMestiereDiVivere ;
-    rtfo:refersTo d:SantoStefanoBelbo .
-
 d:JournalEntry_19490213 a owl:NamedIndividual,
         rtfo:JournalEntry ;
     rdfs:label "Il mestiere di vivere, 13 febbraio 1949: il distacco dal paese"@en,
@@ -150644,22 +150823,6 @@ d:JournalEntry_19491016_b a owl:NamedIndividual,
     rtfo:isStatedIn d:IlMestiereDiVivere ;
     rtfo:isTextualPartOf d:E_IlMestiereDiVivere .
 
-d:JournalEntry_19491117_ciclo a owl:NamedIndividual,
-        rtfo:JournalEntry ;
-    rdfs:label "Il mestiere di vivere, 17 novembre 1949: il «ciclo storico»"@en,
-        "Il mestiere di vivere, 17 novembre 1949: il «ciclo storico»"@it ;
-    rdfs:comment "Testo dal Mestiere di vivere (grafia normalizzata: più per piú, così per cosí)."@it ;
-    rtfo:hasNote "Il mestiere di vivere, ed. Guglielminetti–Nay, p. 375."@it,
-        "Seconda parte della voce del 17 novembre (la prima è JournalEntry_2). Per i curatori i «due quarantenni» sono Corrado e Anguilla (nota 40)."@it ;
-    rtfo:hasTextContent "Hai concluso il ciclo storico del tuo tempo: Carcere (antifascismo confinario), Compagno (antifascismo clandestino), Casa in collina (resistenza), Luna e i falò (post-resistenza). Fatti laterali: guerra '15-18, guerra di Spagna, guerra di Libia. La saga è completa. Due giovani (Carcere e Compagno) due quarantenni (Casa in coll. e Luna e falò). Due popolani (Compagno e Luna e falò) due intellettuali (Carcere e Casa in collina)." ;
-    rtfo:hasWritingDate d:TS_JournalEntry_19491117_ciclo ;
-    rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
-    rtfo:isStatedBy d:CesarePavese ;
-    rtfo:isStatedIn d:IlMestiereDiVivere ;
-    rtfo:isTextualPartOf d:E_IlMestiereDiVivere ;
-    rtfo:refersTo d:W_CasaCollina,
-        d:W_LaLunaEIFalo .
-
 d:JournalEntry_19491126_tabella a owl:NamedIndividual,
         rtfo:JournalEntry ;
     rdfs:label "Il mestiere di vivere, 26 novembre 1949: tabella delle opere"@en,
@@ -150703,6 +150866,20 @@ d:JournalEntry_Op23_19490730 a owl:NamedIndividual,
     rtfo:isStatedIn d:IlMestiereDiVivere ;
     rtfo:isTextualPartOf d:E_IlMestiereDiVivere ;
     rtfo:refersTo d:W_FumatoriDiCarta_1932 .
+
+d:Letter_19500515_Lajolo a owl:NamedIndividual,
+        rtfo:Letter ;
+    rdfs:label "Letter from Pavese to Davide Lajolo, Torino, 15 maggio 1950 (Lettere 1945-1950, p. 524)"@en,
+        "Lettera di Pavese a Davide Lajolo, Torino, 15 maggio 1950 (Lettere 1945-1950, p. 524)"@it ;
+    rtfo:hasNote "Citata da Di Silvestro (Nota, pp. 187–188 e n. 40, da Mondo, Vita attraverso le lettere, p. 245) per la difficoltà dei passi «politici»."@it ;
+    rtfo:hasTextContent "le lettere come le tue sono un sorso di grappa o una giornata serena. In fondo si scrive a questo scopo: per ricevere di queste lettere. Che La luna sia il mio vero libro lo sapevo, ma fa un gran piacere sentirselo dire, specie per i temi sociali e partigiani dove è così difficile non avere tenuto il tono e fare errori, sia pure soltanto politici." ;
+    rtfo:hasWritingDate d:TS_Letter_19500515_Lajolo ;
+    rtfo:isStatedBy d:CesarePavese ;
+    rtfo:isStatedIn d:Lettere_1945_1950 ;
+    rtfo:refersTo d:ResistenzaLanghe_real,
+        d:SantoStefanoBelbo,
+        d:W_LaLunaEIFalo ;
+    rico:hasAddressee d:DavideLajolo .
 
 d:Letter_19500530_Lajolo a owl:NamedIndividual,
         rtfo:Letter ;
@@ -151982,40 +152159,6 @@ d:Testimony_DBbio_r61 a owl:NamedIndividual,
     rtfo:hasNote "Fonte: Il mio amico Cesare…"@it,
         "Intervista a Pinolo Scaglione trasmessa su Radio Due in quattordici puntate (1981)"@it ;
     rtfo:hasTextContent "Quando Pavese da ragazzo tornava a S. Stefano per le vacanze, come passavate le giornate insieme?-. - Allora io avevo ventun'anni, Pavese ne aveva appena tredici. Allora non si giocava più come quando aveva quattro, cinque, sei anni: non eravamo più distruttori di uccellini: andavamo ancora nel Belbo a pescare, ma ad esempio, come da ragazzini un nido di uccellini lo si guastava, allora avevo già ventuno anni: queste cose non le lasciavo più fare. Si chiacchierava, e poi mangiavamo piuttosto bene, sempre a casa mia, [...] e le giornate le passavamo anche qui coi miei garzoni, non dico lavorando, ma incuriosito, guardava questi lavori come andavano fatti. [...] Il bagno lo facevamo ogni due o tre giorni, non tutti i giorni: Pavese amava tanto nuotare, però mi diceva che non era ben fatto andare tutti i giorni (io non so il perché mi ha detto che non era ben fatto), [...] poi si andava a pescare. A pescare si andava con la cesta perché io non avevo nessun attrezzo: con la cesta si metteva davanti alla grottina che c'è nel Belbo dove si infilano i pesci, poi con un bastone li facevamo uscire e tiravamo su. E poi lo facevamo anche con le mani, ma con le mani Pavese l'ha fatto una volta sola, e poi le è venuta in mano una biscia - una biscia d'acqua - e si è preoccupato: ha mai più messo le mani nella grottina -" ;
-    rtfo:isStatedBy d:PinoloScaglione ;
-    rtfo:isStatedIn d:FumatoriDiCarta .
-
-d:Testimony_DBbio_r62 a owl:NamedIndividual,
-        rtfo:Testimony ;
-    rdfs:label "testimony: «Cesare Pavese è mai stato ad una festa…» (F)"@en,
-        "testimonianza: «Cesare Pavese è mai stato ad una festa…» (F)"@it ;
-    rtfo:hasNote "Fonte: Il mio amico Cesare…"@it,
-        "Fumatori di carta. Nuto e Pavese, Omega, Torino 2000, p. 273."@it,
-        "Intervista a Pinolo Scaglione trasmessa su Radio Due in quattordici puntate (1981)"@it ;
-    rtfo:hasTextContent "Cesare Pavese è mai stato ad una festa come quella del Buon Consiglio?. È stata l'unica festa a cui ha partecipato. E la descrizione che fa è proprio che cosa succedeva a quei tempi durante 'sta manifestazione della festa. A quell'epoca qui davanti passavano in continuazione carri col bue, carri con l'asinello, carri con due buoi, a seconda che questa famiglia di contadini aveva gli attrezzi, si portavano nella festa. Sul carro avevano messo una coperta per sedersi sopra: allora 'sta coperta la mettevano poi sull'erba, e sulla coperta mettevano poi giù un cavagno come lo chiama già Pavese - e dal cavagno tiravano fuori polli arrosto, le bottiglie, il salame, e li intorno intorno si mangiava, poi si andava alla processione e poi si mangiava di nuovo e poi si andava a ballare e poi si continuava a mangiare, perché la gran festa era poi quella del gran mangiare e bere.. - E Cesare Pavese come si comportò quella volta, in quell'occasione: era allegro, ballava per esempio?. - No, non ballava. Allegro... ben, allegro ета... ріù o meno eravamo allegri insieme, ma io notavo che Pavese cercava di capire qualche cosa, perché assisteva a tutto, guardova di qua, di là...; noi suonavamo in un palco un po' alto, di tanto in tanto veniva a fare quattro parole, e io gli offrivo da bere...." ;
-    rtfo:isStatedBy d:PinoloScaglione ;
-    rtfo:isStatedIn d:FumatoriDiCarta .
-
-d:Testimony_DBbio_r63 a owl:NamedIndividual,
-        rtfo:Testimony ;
-    rdfs:label "testimony: «Nuto: da che parte stava al tempo della…» (F)"@en,
-        "testimonianza: «Nuto: da che parte stava al tempo della…» (F)"@it ;
-    rtfo:hasNote "Fonte: Il mio amico Cesare…"@it,
-        "Fumatori di carta. Nuto e Pavese, Omega, Torino 2000, p. 275."@it,
-        "Intervista a Pinolo Scaglione trasmessa su Radio Due in quattordici puntate (1981)"@it ;
-    rtfo:hasTextContent "Nuto: da che parte stava al tempo della Resistenza? -. - lo al tempo della Resistenza ero dalla parte di quelli che resistevano, d'accordo, però non ho mai partecipato con le armi in mano alle azioni che erano costretti a partecipare i partigiani; perché io non sono un uomo da prendere le armi in mano -" ;
-    rtfo:isStatedBy d:PinoloScaglione ;
-    rtfo:isStatedIn d:FumatoriDiCarta ;
-    rtfo:refersTo d:Nuto_fictional .
-
-d:Testimony_DBbio_r64 a owl:NamedIndividual,
-        rtfo:Testimony ;
-    rdfs:label "testimony: «Ma se nessuno avesse imbracciato un'arma, come si…» (F)"@en,
-        "testimonianza: «Ma se nessuno avesse imbracciato un'arma, come si…» (F)"@it ;
-    rtfo:hasNote "Fonte: Il mio amico Cesare…"@it,
-        "Fumatori di carta. Nuto e Pavese, Omega, Torino 2000, p. 276 circa."@it,
-        "Intervista a Pinolo Scaglione trasmessa su Radio Due in quattordici puntate (1981)"@it ;
-    rtfo:hasTextContent "Ma se nessuno avesse imbracciato un'arma, come si poteva rovesciare il Fascismo? -. - Ma ci sono... beh, prima di tutto, se nessuno avesse imbracciato un'arma, il Fascismo non metteva piede, prima di tutto; e poi ci sarà sempre quelli che sono capaci a impugnare le armi: io e Pavese non eravamo capaci: io le cito - non so se il tempo lo permette - Quando Pavese è venuto come già ho detto, appena laureato alla stazione, che io gli ho trovato il posto, è arrivato con due valigie. Io ho detto: Oh, stavolta si ferma tanto davvero! Però, io le ho prese per due valigie, ma una era un grammofono: siamo andati di sopra (l'ho portato nella camera), e allora mi ha subito fatto sentive: evano i primi dischi di quei jazz di quei tempi, che io non conesceve: là ha portati appunto per farli conoscere a me che sapeva amante della musicae io sono stato proprio stupite sentire quella musica di quei tempi. Nel mentre che si parlara cost e si ascoltava, un topolino - dietro la tendina c'era un topolino (un sfurialòtl... Di', Cesare, guarda guarda: cosa dobbiamo fare adesso? - Ma lasslo n' po' sté, lasslo n' pò sté'.... E poi si abbiam messi a parlare di topi, la malattia dei topi, sa... e intanto il topolino è sparito... Questo è un episodio tanto per dire se Pavese prendeva un'arma in mano, lo da ragazzino - da ragazzino, sono stato distruttore di uccelli, di nidi, può capire; mio padre mi ha detto: guai se porti a casa un usignolo! Siccome mio padre era anche ha musicante, e l'usignolo... tutti sapete....: guai a toccargli l'usignolo, Ma una volta tornato da Torino, che mi son messo qui, avevo poi tanti topi: c'erano queste trappole con quei denti..: io non ho avuto il coraggio di metterne una perché dicevo: ma povera bestia: se poi non si prende proprio nel collo... Allora io avevo fatto una cassetta come questa, con la parte davanti che si rimbalza, col congegno dentro e un pezzettino di formaggio, per modo che quando il topo toccava il formaggio, tac! si chiudeva. Qui sopra avevo fatto un ovale col vetro e vedevo cosa c'è dentro: una volta che il topo era dentro, io lo prendevo, non lo ammazzavo, il topolino io non ero capace di ammazzare il topo io lo prendevo e lo portavo su nel ruscello distante distante di qua, e gli davo libertà. Come può uno cosi abbracciare un mitra?" ;
     rtfo:isStatedBy d:PinoloScaglione ;
     rtfo:isStatedIn d:FumatoriDiCarta .
 
@@ -212668,16 +212811,6 @@ rtfo:HistoricalDocument a owl:Class ;
     skos:definition "Source about historical events."@en,
         "Fonte su eventi storici."@it .
 
-rtfo:HistoricalEvent a owl:Class ;
-    rdfs:label "Historical event"@en,
-        "Evento storico"@it ;
-    rdfs:comment "Historical event."@en,
-        "Evento storico."@it ;
-    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
-    rdfs:subClassOf rtfo:RealEvent ;
-    skos:definition "Historical event."@en,
-        "Evento storico."@it .
-
 rtfo:NarrativeModificationType a owl:Class ;
     rdfs:label "Narrative modification type"@en,
         "Tipo di modifica narrativa"@it ;
@@ -265430,6 +265563,16 @@ rtfo:GeneticWork a owl:Class ;
     skos:definition "Writing project: the work, in the sense of LRMoo F1, realised by the avant-text of a book, finished or not; one per project, not per fragment or phase. The finished work derives from it (lrmoo:R2_is_derivative_of, as a signed rtfo:DerivationAssignment)."@en,
         "Progetto di scrittura: l'opera, nel senso di F1 di LRMoo, realizzata dall'avantesto di un libro, compiuto o no; una per progetto, non per frammento o per fase. L'opera compiuta ne deriva (lrmoo:R2_is_derivative_of, come rtfo:DerivationAssignment firmata)."@it .
 
+rtfo:HistoricalEvent a owl:Class ;
+    rdfs:label "Historical event"@en,
+        "Evento storico"@it ;
+    rdfs:comment "Historical event."@en,
+        "Evento storico."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:RealEvent ;
+    skos:definition "Historical event."@en,
+        "Evento storico."@it .
+
 rtfo:RealEvent a owl:Class ;
     rdfs:label "Real event"@en,
         "Evento reale"@it ;
@@ -265716,6 +265859,24 @@ d:Gaminella_real a owl:NamedIndividual,
         "Gaminella"@it ;
     rtfo:isRealAnalogOf d:Gaminella_fictional .
 
+d:JournalEntry_19491117_ciclo a owl:NamedIndividual,
+        rtfo:JournalEntry ;
+    rdfs:label "Il mestiere di vivere, 17 novembre 1949: il «ciclo storico»"@en,
+        "Il mestiere di vivere, 17 novembre 1949: il «ciclo storico»"@it ;
+    rdfs:comment "Testo dal Mestiere di vivere (grafia normalizzata: più per piú, così per cosí)."@it ;
+    rtfo:hasNote "Il mestiere di vivere, ed. Guglielminetti–Nay, p. 375."@it,
+        "Seconda parte della voce del 17 novembre (la prima è JournalEntry_2). Per i curatori i «due quarantenni» sono Corrado e Anguilla (nota 40)."@it ;
+    rtfo:hasTextContent "Hai concluso il ciclo storico del tuo tempo: Carcere (antifascismo confinario), Compagno (antifascismo clandestino), Casa in collina (resistenza), Luna e i falò (post-resistenza). Fatti laterali: guerra '15-18, guerra di Spagna, guerra di Libia. La saga è completa. Due giovani (Carcere e Compagno) due quarantenni (Casa in coll. e Luna e falò). Due popolani (Compagno e Luna e falò) due intellettuali (Carcere e Casa in collina)." ;
+    rtfo:hasWritingDate d:TS_JournalEntry_19491117_ciclo ;
+    rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
+    rtfo:isStatedBy d:CesarePavese ;
+    rtfo:isStatedIn d:IlMestiereDiVivere ;
+    rtfo:isTextualPartOf d:E_IlMestiereDiVivere ;
+    rtfo:refersTo d:ResistenzaLanghe_real,
+        d:SantoStefanoBelbo,
+        d:W_CasaCollina,
+        d:W_LaLunaEIFalo .
+
 d:JournalEntry_19491126_postilla a owl:NamedIndividual,
         rtfo:JournalEntry ;
     rdfs:label "Il mestiere di vivere: postilla del 26 novembre 1949 alla voce del 13 maggio 1948"@en,
@@ -265987,6 +266148,33 @@ d:Testimony_DBbio_r45 a owl:NamedIndividual,
         d:PinoloScaglione,
         d:Salto_fictional .
 
+d:Testimony_DBbio_r63 a owl:NamedIndividual,
+        rtfo:Testimony ;
+    rdfs:label "testimony: «Nuto: da che parte stava al tempo della…» (F)"@en,
+        "testimonianza: «Nuto: da che parte stava al tempo della…» (F)"@it ;
+    rtfo:hasNote "Fonte: Il mio amico Cesare…"@it,
+        "Fumatori di carta. Nuto e Pavese, Omega, Torino 2000, p. 275."@it,
+        "Intervista a Pinolo Scaglione trasmessa su Radio Due in quattordici puntate (1981)"@it ;
+    rtfo:hasTextContent "Nuto: da che parte stava al tempo della Resistenza? -. - lo al tempo della Resistenza ero dalla parte di quelli che resistevano, d'accordo, però non ho mai partecipato con le armi in mano alle azioni che erano costretti a partecipare i partigiani; perché io non sono un uomo da prendere le armi in mano -" ;
+    rtfo:isStatedBy d:PinoloScaglione ;
+    rtfo:isStatedIn d:FumatoriDiCarta ;
+    rtfo:refersTo d:Nuto_fictional,
+        d:ResistenzaLanghe_real,
+        d:SantoStefanoBelbo .
+
+d:Testimony_DBbio_r64 a owl:NamedIndividual,
+        rtfo:Testimony ;
+    rdfs:label "testimony: «Ma se nessuno avesse imbracciato un'arma, come si…» (F)"@en,
+        "testimonianza: «Ma se nessuno avesse imbracciato un'arma, come si…» (F)"@it ;
+    rtfo:hasNote "Fonte: Il mio amico Cesare…"@it,
+        "Fumatori di carta. Nuto e Pavese, Omega, Torino 2000, p. 276 circa."@it,
+        "Intervista a Pinolo Scaglione trasmessa su Radio Due in quattordici puntate (1981)"@it ;
+    rtfo:hasTextContent "Ma se nessuno avesse imbracciato un'arma, come si poteva rovesciare il Fascismo? -. - Ma ci sono... beh, prima di tutto, se nessuno avesse imbracciato un'arma, il Fascismo non metteva piede, prima di tutto; e poi ci sarà sempre quelli che sono capaci a impugnare le armi: io e Pavese non eravamo capaci: io le cito - non so se il tempo lo permette - Quando Pavese è venuto come già ho detto, appena laureato alla stazione, che io gli ho trovato il posto, è arrivato con due valigie. Io ho detto: Oh, stavolta si ferma tanto davvero! Però, io le ho prese per due valigie, ma una era un grammofono: siamo andati di sopra (l'ho portato nella camera), e allora mi ha subito fatto sentive: evano i primi dischi di quei jazz di quei tempi, che io non conesceve: là ha portati appunto per farli conoscere a me che sapeva amante della musicae io sono stato proprio stupite sentire quella musica di quei tempi. Nel mentre che si parlara cost e si ascoltava, un topolino - dietro la tendina c'era un topolino (un sfurialòtl... Di', Cesare, guarda guarda: cosa dobbiamo fare adesso? - Ma lasslo n' po' sté, lasslo n' pò sté'.... E poi si abbiam messi a parlare di topi, la malattia dei topi, sa... e intanto il topolino è sparito... Questo è un episodio tanto per dire se Pavese prendeva un'arma in mano, lo da ragazzino - da ragazzino, sono stato distruttore di uccelli, di nidi, può capire; mio padre mi ha detto: guai se porti a casa un usignolo! Siccome mio padre era anche ha musicante, e l'usignolo... tutti sapete....: guai a toccargli l'usignolo, Ma una volta tornato da Torino, che mi son messo qui, avevo poi tanti topi: c'erano queste trappole con quei denti..: io non ho avuto il coraggio di metterne una perché dicevo: ma povera bestia: se poi non si prende proprio nel collo... Allora io avevo fatto una cassetta come questa, con la parte davanti che si rimbalza, col congegno dentro e un pezzettino di formaggio, per modo che quando il topo toccava il formaggio, tac! si chiudeva. Qui sopra avevo fatto un ovale col vetro e vedevo cosa c'è dentro: una volta che il topo era dentro, io lo prendevo, non lo ammazzavo, il topolino io non ero capace di ammazzare il topo io lo prendevo e lo portavo su nel ruscello distante distante di qua, e gli davo libertà. Come può uno cosi abbracciare un mitra?" ;
+    rtfo:isStatedBy d:PinoloScaglione ;
+    rtfo:isStatedIn d:FumatoriDiCarta ;
+    rtfo:refersTo d:ResistenzaLanghe_real,
+        d:SantoStefanoBelbo .
+
 d:Testimony_DelMito a owl:NamedIndividual,
         rtfo:ContextualMaterial ;
     rdfs:label "Pavese's essay «Del mito, del simbolo e d'altro» (1943-44; Feria d'agosto, pp. 209–218)"@en,
@@ -266245,6 +266433,16 @@ d:provenance_Alessandria a owl:NamedIndividual,
     rdfs:label "foundling from the Alessandria hospital"@en,
         "bastardo dell'ospedale di Alessandria"@it ;
     crm:P127_has_broader_term d:provenance .
+
+rtfo:BiographicalEvent a owl:Class ;
+    rdfs:label "Biographical event"@en,
+        "Evento biografico"@it ;
+    rdfs:comment "Event in the author's life or in the genesis of the work."@en,
+        "Evento della vita dell'autore o della genesi dell'opera."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf rtfo:RealEvent ;
+    skos:definition "Event in the author's life or in the genesis of the work."@en,
+        "Evento della vita dell'autore o della genesi dell'opera."@it .
 
 rtfo:BiographicalRelation a owl:Class ;
     rdfs:label "Biographical attribution"@en,
@@ -266550,6 +266748,14 @@ d:Cossano_fictional a owl:NamedIndividual,
     skos:hiddenLabel "Cossano"@it ;
     rtfo:hasNote "Luogo in cui Padrino va dopo la morte di Virgilia e la vendità del podere di Gaminella."@it,
         "Romanzo, cap. I: «se n'era andato con le figlie a Cossano»."@it .
+
+d:LettereNuto1949_real a owl:NamedIndividual,
+        rtfo:BiographicalEvent ;
+    rdfs:label "Pavese's letters to Nuto about foundlings (summer 1949)"@en,
+        "le lettere di Pavese a Nuto sui trovatelli (estate 1949)"@it ;
+    crm:P4_has_time-span d:TS_LettereNuto1949 ;
+    rdfs:comment "In the summer of 1949 Pavese writes to Nuto from Turin and asks why many families requested a foundling from the municipality: Anguilla's origin."@en,
+        "Nell'estate del 1949 Pavese scrive a Nuto da Torino e gli chiede perché molte famiglie chiedessero al Comune un trovatello: è la provenienza di Anguilla."@it .
 
 d:Man_Chapter_16 a owl:NamedIndividual,
         rtfo:Chapter ;
@@ -266920,6 +267126,22 @@ d:JournalEntry_1 a owl:NamedIndividual,
     rtfo:isStatedIn d:IlMestiereDiVivere ;
     rtfo:isTextualPartOf d:E_IlMestiereDiVivere ;
     rtfo:refersTo d:W_LaLunaEIFalo .
+
+d:JournalEntry_19490208 a owl:NamedIndividual,
+        rtfo:JournalEntry ;
+    rdfs:label "Il mestiere di vivere, 8 febbraio 1949 (S. Stefano Belbo)"@en,
+        "Il mestiere di vivere, 8 febbraio 1949 (S. Stefano Belbo)"@it ;
+    rdfs:comment "Testo dal Mestiere di vivere (grafia normalizzata: più per piú, così per cosí)."@it ;
+    rtfo:hasNote "Il mestiere di vivere, ed. Guglielminetti–Nay, p. 363."@it,
+        "Scritta a Santo Stefano Belbo («(S. Stef. Belbo)» sotto la data). Grasso, nota 13, la data «8 febbraio 1948»: nel testo dice «febbraio del ’49», e a p. 363 la voce è del 1949."@it ;
+    rtfo:hasTextContent "Perché la gloria venga gradita devono resuscitare morti, ringiovanire vecchi, tornare lontani. Noi l'abbiamo sognata in un piccolo ambiente, tra facce familiari che per noi erano il mondo e vorremmo vedere, ora che siamo cresciuti, il riflesso delle nostre imprese e parole in quell'ambiente, su quelle facce. Sono sparite, sono disperse, sono morte. Non torneranno mai più. E allora cerchiamo intorno disperati, cerchiamo di rifare l'ambiente, il piccolo mondo che c'ignorava ma voleva bene e doveva essere stupefatto di noi. Ma non c'è più." ;
+    rtfo:hasWritingDate d:TS_JournalEntry_19490208 ;
+    rtfo:isStatedBy d:CesarePavese ;
+    rtfo:isStatedIn d:IlMestiereDiVivere ;
+    rtfo:isTextualPartOf d:E_IlMestiereDiVivere ;
+    rtfo:refersTo d:CesarePavese,
+        d:SantoStefanoBelbo,
+        d:SoggiorniSantoStefano_real .
 
 d:JournalEntry_2 a owl:NamedIndividual,
         rtfo:JournalEntry ;
@@ -267544,6 +267766,14 @@ d:PianaSantoStefano_real a owl:NamedIndividual,
         "la Piana di Santo Stefano Belbo, sulla strada per Canelli (falegnameria Scaglione)"@it ;
     rtfo:isRealAnalogOf d:Salto_fictional .
 
+d:ResistenzaLanghe_real a owl:NamedIndividual,
+        rtfo:HistoricalEvent ;
+    rdfs:label "the Resistance in the Langhe (1943–1945)"@en,
+        "la Resistenza nelle Langhe (1943–1945)"@it ;
+    crm:P4_has_time-span d:TS_ResistenzaLanghe ;
+    rdfs:comment "The partisan war in the hills of Santo Stefano Belbo: the historical background of the novel, which Pavese calls a novel of the «post-resistance». The bodies found after the Liberation date from those years."@en,
+        "La guerra partigiana nelle colline di Santo Stefano Belbo: fondo storico del romanzo, che Pavese chiama della «post-resistenza». I cadaveri ritrovati dopo la Liberazione sono di quegli anni («nel '44, massimo '45»)."@it .
+
 d:SantoStefano_fictional a owl:NamedIndividual,
         rtfo:FictionalCity ;
     rdfs:label "Santo Stefano (in the novel)"@en,
@@ -267888,6 +268118,14 @@ d:F28_Man_Chapter_10 a lrmoo:F28_Expression_Creation,
     rtfo:isGuidedBy d:CP_10ott,
         d:CP_9ott .
 
+d:FestaBuonConsiglio_real a owl:NamedIndividual,
+        rtfo:BiographicalEvent ;
+    rdfs:label "the feast of the Buon Consiglio at Santo Stefano Belbo, with Pavese"@en,
+        "la festa del Buon Consiglio a Santo Stefano Belbo, con Pavese"@it ;
+    rdfs:comment "According to Pinolo Scaglione, the only feast Pavese ever attended; the novel's description matches how it took place."@en,
+        "Secondo Pinolo Scaglione è l'unica festa a cui Pavese abbia partecipato; la descrizione del romanzo corrisponde a come si svolgeva."@it ;
+    rtfo:isRealAnalogOf d:FestaBuonConsiglio_fictional .
+
 d:Gianni_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "Gianni"@en,
@@ -268043,12 +268281,6 @@ d:RepublicanSpies_fictional a owl:NamedIndividual,
     rdfs:label "the two Republican spies (ch. X)"@en,
         "le due spie repubblichine (cap. X)"@it .
 
-d:SantoStefanoBelbo a owl:NamedIndividual,
-        rtfo:RealCity ;
-    rdfs:label "Santo Stefano Belbo"@en,
-        "Santo Stefano Belbo"@it ;
-    rtfo:isRealAnalogOf d:SantoStefano_fictional .
-
 d:TC_II_Angelo a owl:NamedIndividual,
         rtfo:TextChunk ;
     rdfs:label "passage «Quest’estate sono sceso all’albergo dell’Angelo, sulla piazza del…» (ch. II)"@en,
@@ -268128,6 +268360,21 @@ d:TU_A_XII_calce a owl:NamedIndividual,
     rtfo:isAnnotatedIn d:Page_API10116 ;
     rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
     rtfo:refersTo d:Nuto_fictional .
+
+d:Testimony_DBbio_r62 a owl:NamedIndividual,
+        rtfo:Testimony ;
+    rdfs:label "testimony: «Cesare Pavese è mai stato ad una festa…» (F)"@en,
+        "testimonianza: «Cesare Pavese è mai stato ad una festa…» (F)"@it ;
+    rtfo:hasNote "Fonte: Il mio amico Cesare…"@it,
+        "Fumatori di carta. Nuto e Pavese, Omega, Torino 2000, p. 273."@it,
+        "Intervista a Pinolo Scaglione trasmessa su Radio Due in quattordici puntate (1981)"@it ;
+    rtfo:hasTextContent "Cesare Pavese è mai stato ad una festa come quella del Buon Consiglio?. È stata l'unica festa a cui ha partecipato. E la descrizione che fa è proprio che cosa succedeva a quei tempi durante 'sta manifestazione della festa. A quell'epoca qui davanti passavano in continuazione carri col bue, carri con l'asinello, carri con due buoi, a seconda che questa famiglia di contadini aveva gli attrezzi, si portavano nella festa. Sul carro avevano messo una coperta per sedersi sopra: allora 'sta coperta la mettevano poi sull'erba, e sulla coperta mettevano poi giù un cavagno come lo chiama già Pavese - e dal cavagno tiravano fuori polli arrosto, le bottiglie, il salame, e li intorno intorno si mangiava, poi si andava alla processione e poi si mangiava di nuovo e poi si andava a ballare e poi si continuava a mangiare, perché la gran festa era poi quella del gran mangiare e bere.. - E Cesare Pavese come si comportò quella volta, in quell'occasione: era allegro, ballava per esempio?. - No, non ballava. Allegro... ben, allegro ета... ріù o meno eravamo allegri insieme, ma io notavo che Pavese cercava di capire qualche cosa, perché assisteva a tutto, guardova di qua, di là...; noi suonavamo in un palco un po' alto, di tanto in tanto veniva a fare quattro parole, e io gli offrivo da bere...." ;
+    rtfo:isStatedBy d:PinoloScaglione ;
+    rtfo:isStatedIn d:FumatoriDiCarta ;
+    rtfo:refersTo d:CesarePavese,
+        d:FestaBuonConsiglio_fictional,
+        d:FestaBuonConsiglio_real,
+        d:SantoStefanoBelbo .
 
 d:Testimony_Pogliotti_Albergo a owl:NamedIndividual,
         rtfo:Testimony ;
@@ -268500,29 +268747,6 @@ d:Draft_8 a owl:NamedIndividual,
     rtfo:isAnnotatedIn d:Page_API10284 ;
     rtfo:isPassageOf d:Man_Chapter_32 .
 
-d:HistoricalSource_2 a owl:NamedIndividual,
-        rtfo:Testimony ;
-    rdfs:label "testimony: «E fino a quando si sono rinvenuti i…» (F)"@en,
-        "testimonianza: «E fino a quando si sono rinvenuti i…» (F)"@it ;
-    rtfo:hasNote "Fumatori di carta. Nuto e Pavese, Omega, Torino 2000, p. 268 circa."@it,
-        "Il mio amico Cesare… Intervista a Pinolo Scaglione trasmessa su Radio Due in quattordici puntate (1981)"@it ;
-    rtfo:hasTextContent "E fino a quando si sono rinvenuti i cadaveri nelle rive, così, nelle colline qui intorno-. - Subito dopo la Liberazione, qualche mese dopo. [...] Viene giù da Valdivilla uno a dirmi: \"ma prendete provvedimenti perché si vedono la punta dei piedil..\" - Ma negli anni Cinquanta, quando Pavese scrive il libro non si trovavano più?-. -Ma no..: tutte cose che son successe nel '44, massimo '45." ;
-    rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
-    rtfo:isStatedBy d:PinoloScaglione ;
-    rtfo:isStatedIn d:FumatoriDiCarta ;
-    rtfo:refersTo d:DiscoveryCorpses_real,
-        d:PinoloScaglione,
-        d:SantoStefanoBelbo .
-
-d:Lodging_fictional a owl:NamedIndividual,
-        rtfo:FictionalEvent ;
-    rdfs:label "the narrator lodges at the inn on the village square"@en,
-        "il narratore alloggia all'albergo sulla piazza del paese"@it ;
-    rtfo:fictionallyTookPlaceIn d:AlbergoAngelo_fictional,
-        d:AlbergoPosta_fictional ;
-    rtfo:hasFictionalParticipant d:Anguilla_fictional ;
-    rtfo:hasStoryTime d:TS_story_Lodging .
-
 d:Nora_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "Nora, the woman in Oakland (ch. III)"@en,
@@ -268662,11 +268886,6 @@ d:ValinoViolence_fictional a owl:NamedIndividual,
     rdfs:label "Valino whips the women and Cinto"@en,
         "il Valino frusta le donne e Cinto"@it ;
     rtfo:hasFictionalParticipant d:Valino_fictional .
-
-d:biographicalSimilarity a owl:NamedIndividual,
-        rtfo:SimilarityRelationType ;
-    rdfs:label "biographical similarity"@en,
-        "somiglianza biografica"@it .
 
 d:mfn_emphasis a crm:E55_Type,
         owl:NamedIndividual ;
@@ -268903,14 +269122,6 @@ d:PigKilling_fictional a owl:NamedIndividual,
         d:Santina_fictional ;
     rtfo:hasStoryTime d:TS_story_PigKilling .
 
-d:Return_fictional a owl:NamedIndividual,
-        rtfo:FictionalEvent ;
-    rdfs:label "the protagonist's return to the village"@en,
-        "il ritorno del protagonista al paese"@it ;
-    rtfo:hasFictionalParticipant d:Anguilla_fictional,
-        d:Gianni_fictional ;
-    rtfo:hasStoryTime d:TS_story_Return .
-
 d:TC_XIX_festa a owl:NamedIndividual,
         rtfo:TextChunk ;
     rdfs:label "passage «quel pomeriggio d’agosto che tutti erano andati in…» (ch. XIX)"@en,
@@ -269143,6 +269354,21 @@ d:Draft_I_incipitII a owl:NamedIndividual,
         d:AlbergoPosta_real,
         d:Lodging_fictional .
 
+d:HistoricalSource_2 a owl:NamedIndividual,
+        rtfo:Testimony ;
+    rdfs:label "testimony: «E fino a quando si sono rinvenuti i…» (F)"@en,
+        "testimonianza: «E fino a quando si sono rinvenuti i…» (F)"@it ;
+    rtfo:hasNote "Fumatori di carta. Nuto e Pavese, Omega, Torino 2000, p. 268 circa."@it,
+        "Il mio amico Cesare… Intervista a Pinolo Scaglione trasmessa su Radio Due in quattordici puntate (1981)"@it ;
+    rtfo:hasTextContent "E fino a quando si sono rinvenuti i cadaveri nelle rive, così, nelle colline qui intorno-. - Subito dopo la Liberazione, qualche mese dopo. [...] Viene giù da Valdivilla uno a dirmi: \"ma prendete provvedimenti perché si vedono la punta dei piedil..\" - Ma negli anni Cinquanta, quando Pavese scrive il libro non si trovavano più?-. -Ma no..: tutte cose che son successe nel '44, massimo '45." ;
+    rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
+    rtfo:isStatedBy d:PinoloScaglione ;
+    rtfo:isStatedIn d:FumatoriDiCarta ;
+    rtfo:refersTo d:DiscoveryCorpses_real,
+        d:PinoloScaglione,
+        d:ResistenzaLanghe_real,
+        d:SantoStefanoBelbo .
+
 d:Letter_19420627_Pivano a owl:NamedIndividual,
         rtfo:Letter ;
     rdfs:label "Letter from Pavese to Fernanda Pivano (1942-06-27); Lettere 1924-1944, pp. 639–640"@en,
@@ -269308,6 +269534,23 @@ d:TC_XXXII_salita a owl:NamedIndividual,
         d:Gaminella_fictional,
         d:Nuto_fictional .
 
+d:Testimony_Lajolo_p253 a owl:NamedIndividual,
+        rtfo:Testimony ;
+    rdfs:label "testimony: «Nei viaggi a Santo Stefano che si sono…» (Il vizio assurdo)"@en,
+        "testimonianza: «Nei viaggi a Santo Stefano che si sono…» (Il vizio assurdo)"@it ;
+    rtfo:hasTextContent "Nei viaggi a Santo Stefano che si sono susseguiti sempre più frequentemente tra il '48 e il '50, contrariamente al suo solito, Pavese vuole che Nuto gli faccia conoscere tutti i parenti che vivono ancora al paese: i cugini, le cugine e frequenta le loro case. Per non procurare loro disturbo continua ad alloggiare all'Albergo della Posta che ne La luna e i falò Pavese chiamerà Albergo dell'Angelo." ;
+    rtfo:hasWritingDate d:TS_Testimony_Lajolo_p253 ;
+    rtfo:isStatedBy d:DavideLajolo ;
+    rtfo:isStatedIn d:VizioAssurdo ;
+    rtfo:refersTo d:AlbergoPosta_real,
+        d:CesarePavese,
+        d:Lodging_fictional,
+        d:Nuto_fictional,
+        d:PinoloScaglione,
+        d:Return_fictional,
+        d:SantoStefanoBelbo,
+        d:SoggiorniSantoStefano_real .
+
 d:Theme_Altura a owl:NamedIndividual,
         rtfo:Theme ;
     rdfs:label "climbing the height: ascent as return to the archetype"@en,
@@ -269330,13 +269573,6 @@ d:app_XXIX_155 a owl:NamedIndividual,
     rtfo:isOnPage d:Page_API10257 ;
     rtfo:isWithin d:Pub_Chapter_29 ;
     rtfo:lemma "Irene" .
-
-d:AlbergoPosta_real a owl:NamedIndividual,
-        rtfo:RealBuilding ;
-    rdfs:label "the Albergo della Posta, Santo Stefano Belbo"@en,
-        "l'Albergo della Posta, Santo Stefano Belbo"@it ;
-    rtfo:isRealAnalogOf d:AlbergoAngelo_fictional,
-        d:AlbergoPosta_fictional .
 
 d:Cassinasco_fictional a owl:NamedIndividual,
         rtfo:FictionalCity ;
@@ -269564,6 +269800,16 @@ d:Lettere_1945_1950 a owl:NamedIndividual,
     rtfo:hasNote "A cura di I. Calvino, Einaudi, Torino 1966."@it ;
     rtfo:hasTitle "Lettere 1945-1950" .
 
+d:Lodging_fictional a owl:NamedIndividual,
+        rtfo:FictionalEvent ;
+    rdfs:label "the narrator lodges at the inn on the village square"@en,
+        "il narratore alloggia all'albergo sulla piazza del paese"@it ;
+    rtfo:fictionallyTookPlaceIn d:AlbergoAngelo_fictional,
+        d:AlbergoPosta_fictional ;
+    rtfo:hasFictionalParticipant d:Anguilla_fictional ;
+    rtfo:hasStoryTime d:TS_story_Lodging ;
+    rtfo:isFictionalAnalogOf d:SoggiorniSantoStefano_real .
+
 d:Page_API10100 a owl:NamedIndividual,
         rtfo:Page ;
     rdfs:label "manuscript A, f. 100 (= XI.3 in Grasso's edition)"@en,
@@ -269759,24 +270005,6 @@ d:Teresa_fictional a owl:NamedIndividual,
         "Teresa"@it ;
     skos:hiddenLabel "Teresa"@it .
 
-d:Testimony_Lajolo_p252 a owl:NamedIndividual,
-        rtfo:Testimony ;
-    rdfs:label "Testimony of Davide Lajolo (1960); Il vizio assurdo, pp. 252–255"@en,
-        "Testimonianza di Davide Lajolo (1960); Il vizio assurdo, pp. 252–255"@it ;
-    rtfo:hasNote "Il vizio assurdo, pp. 252–255. La cronologia è approssimativa: la lettera sui trovatelli è del dicembre 1949, non dell'estate."@it ;
-    rtfo:hasTextContent "nell’estate del ’49, giungono a Nuto a Santo Stefano tante lettere da Torino […] Nell’ultima lettera, Pavese chiede a Nuto le origini e le ragioni per cui avveniva […] che in quei paesi, molte famiglie chiedevano al Comune un trovatello […] Quasi tutte le notti le passano seduti al piccolo tavolino che sta sotto un pergolato di glicine, accanto alla falegnameria […] Il centro della vicenda sarà proprio la Piana di Santo Stefano, dove il Nuto lavora […] Nel romanzo la località muterà nome e diventerà la collina del Salto. Le colline d’attorno di Moncucco, di Crevalcuore, della Bauda con la Gaminella serviranno da sfondo. […] continua ad alloggiare all’Albergo della Posta che ne La luna e i falò Pavese chiamerà Albergo dell’Angelo […] “Voglio proprio scrivere questo romanzo su Santo Stefano. Ce l’ho dentro da tanto tempo. Se mi riesce ti manderò un dattiloscritto da leggere” […]" ;
-    rtfo:hasWritingDate d:TS_Testimony_Lajolo_p252 ;
-    rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
-    rtfo:isStatedBy d:DavideLajolo ;
-    rtfo:isStatedIn d:VizioAssurdo ;
-    rtfo:refersTo d:AlbergoAngelo_fictional,
-        d:AlbergoPosta_real,
-        d:Crevalcuore_fictional,
-        d:Gaminella_fictional,
-        d:Nuto_fictional,
-        d:PianaSantoStefano_real,
-        d:Salto_fictional .
-
 rtfo:ContextualMaterial a owl:Class ;
     rdfs:label "Contextual document"@en,
         "Documento di contesto"@it ;
@@ -269823,6 +270051,13 @@ role:biographical a crm:E55_Type,
     skos:inScheme role: ;
     skos:prefLabel "biographical avant-text"@en,
         "avantesto biografico"@it .
+
+d:AlbergoPosta_real a owl:NamedIndividual,
+        rtfo:RealBuilding ;
+    rdfs:label "the Albergo della Posta, Santo Stefano Belbo"@en,
+        "l'Albergo della Posta, Santo Stefano Belbo"@it ;
+    rtfo:isRealAnalogOf d:AlbergoAngelo_fictional,
+        d:AlbergoPosta_fictional .
 
 d:CP_293v_2 a owl:NamedIndividual,
         rtfo:ChapterPlan ;
@@ -269929,6 +270164,15 @@ d:Page_API1043 a owl:NamedIndividual,
     rtfo:hasPageNumber "43" ;
     rtfo:hasSignature "API10,43" ;
     rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
+
+d:Return_fictional a owl:NamedIndividual,
+        rtfo:FictionalEvent ;
+    rdfs:label "the protagonist's return to the village"@en,
+        "il ritorno del protagonista al paese"@it ;
+    rtfo:hasFictionalParticipant d:Anguilla_fictional,
+        d:Gianni_fictional ;
+    rtfo:hasStoryTime d:TS_story_Return ;
+    rtfo:isFictionalAnalogOf d:SoggiorniSantoStefano_real .
 
 d:TextChunk_10 a owl:NamedIndividual,
         rtfo:TextChunk ;
@@ -270183,6 +270427,16 @@ d:SeeingMora_fictional a owl:NamedIndividual,
     rtfo:hasFictionalParticipant d:Anguilla_fictional ;
     rtfo:hasStoryTime d:TS_story_SeeingMora .
 
+d:SoggiorniSantoStefano_real a owl:NamedIndividual,
+        rtfo:BiographicalEvent ;
+    rdfs:label "Pavese's stays at Santo Stefano Belbo (1948–1950)"@en,
+        "i soggiorni di Pavese a Santo Stefano Belbo (1948–1950)"@it ;
+    crm:P4_has_time-span d:TS_SoggiorniSantoStefano ;
+    rdfs:comment "Increasingly frequent journeys between 1948 and 1950; Nuto introduces him to his relatives; Pavese stays at the Albergo della Posta."@en,
+        "Viaggi sempre più frequenti tra il 1948 e il 1950; Nuto gli fa conoscere i parenti; Pavese alloggia all'Albergo della Posta."@it ;
+    rtfo:isRealAnalogOf d:Lodging_fictional,
+        d:Return_fictional .
+
 d:TextualUnit_2 a owl:NamedIndividual,
         rtfo:TextualUnit ;
     rdfs:label "note «'Non è mai uscito da questi paesi' =…» (f. 287)"@en,
@@ -270203,12 +270457,17 @@ d:VaccaneoVitaColline a owl:NamedIndividual,
     rtfo:hasAuthor d:FrancoVaccaneo ;
     rtfo:hasTitle "Cesare Pavese. Vita colline libri" .
 
+d:biographicalSimilarity a owl:NamedIndividual,
+        rtfo:SimilarityRelationType ;
+    rdfs:label "biographical similarity"@en,
+        "somiglianza biografica"@it .
+
 d:derivazione a owl:NamedIndividual,
         prov:Activity ;
     rdfs:label "Application of the RTFO derivation rules"@en,
         "Applicazione delle regole di derivazione RTFO"@it ;
-    prov:endedAtTime "2026-12-06T15:27:33+00:00"^^xsd:dateTime ;
-    prov:startedAtTime "2026-12-06T15:24:17+00:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-06T15:45:52+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-06T15:41:28+00:00"^^xsd:dateTime ;
     prov:used g:apparato-grasso,
         g:rtfo,
         <https://w3id.org/rtfo/rules/rtfo-rules.ru> ;
@@ -270612,6 +270871,27 @@ d:TU_297v_eppure a owl:NamedIndividual,
     rtfo:isAnnotatedIn d:Page_API10297v ;
     rtfo:isAvantTextOf d:W_LaLunaEIFalo .
 
+d:Testimony_Lajolo_p252 a owl:NamedIndividual,
+        rtfo:Testimony ;
+    rdfs:label "Testimony of Davide Lajolo (1960); Il vizio assurdo, pp. 252–255"@en,
+        "Testimonianza di Davide Lajolo (1960); Il vizio assurdo, pp. 252–255"@it ;
+    rtfo:hasNote "Il vizio assurdo, pp. 252–255. La cronologia è approssimativa: la lettera sui trovatelli è del dicembre 1949, non dell'estate."@it ;
+    rtfo:hasTextContent "nell’estate del ’49, giungono a Nuto a Santo Stefano tante lettere da Torino […] Nell’ultima lettera, Pavese chiede a Nuto le origini e le ragioni per cui avveniva […] che in quei paesi, molte famiglie chiedevano al Comune un trovatello […] Quasi tutte le notti le passano seduti al piccolo tavolino che sta sotto un pergolato di glicine, accanto alla falegnameria […] Il centro della vicenda sarà proprio la Piana di Santo Stefano, dove il Nuto lavora […] Nel romanzo la località muterà nome e diventerà la collina del Salto. Le colline d’attorno di Moncucco, di Crevalcuore, della Bauda con la Gaminella serviranno da sfondo. […] continua ad alloggiare all’Albergo della Posta che ne La luna e i falò Pavese chiamerà Albergo dell’Angelo […] “Voglio proprio scrivere questo romanzo su Santo Stefano. Ce l’ho dentro da tanto tempo. Se mi riesce ti manderò un dattiloscritto da leggere” […]" ;
+    rtfo:hasWritingDate d:TS_Testimony_Lajolo_p252 ;
+    rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
+    rtfo:isStatedBy d:DavideLajolo ;
+    rtfo:isStatedIn d:VizioAssurdo ;
+    rtfo:refersTo d:AlbergoAngelo_fictional,
+        d:AlbergoPosta_real,
+        d:CesarePavese,
+        d:Crevalcuore_fictional,
+        d:Gaminella_fictional,
+        d:LettereNuto1949_real,
+        d:Nuto_fictional,
+        d:PianaSantoStefano_real,
+        d:PinoloScaglione,
+        d:Salto_fictional .
+
 d:TextualUnit_8 a owl:NamedIndividual,
         rtfo:TextualUnit ;
     rdfs:label "note «Di Nuto musicante sentii parlare a Oakland» (f. 22)"@en,
@@ -270914,23 +271194,6 @@ d:TextualUnit_6 a owl:NamedIndividual,
         d:PinoloScaglione,
         d:Santina_fictional .
 
-rtfo:SimilarityRelation a owl:Class ;
-    rdfs:label "Similarity attribution"@en,
-        "Attribuzione di somiglianza"@it ;
-    rdfs:comment "States that a fictional entity is modelled on a real entity."@en,
-        "Afferma che un'entità finzionale ha per modello un'entità reale."@it ;
-    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
-    rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom [ a owl:Class ;
-                    owl:unionOf ( crm:E21_Person crm:E53_Place crm:E5_Event ) ] ;
-            owl:onProperty rtfo:hasObject ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom rtfo:FictionalEntity ;
-            owl:onProperty rtfo:hasSubject ],
-        rtfo:InterpretativeRelation ;
-    skos:definition "States that a fictional entity is modelled on a real entity."@en,
-        "Afferma che un'entità finzionale ha per modello un'entità reale."@it .
-
 d:CP_20ott a owl:NamedIndividual,
         rtfo:ChapterPlan ;
     rdfs:label "chapter plan «20 ott. f XIV – Santa era poppante…» (f. 295)"@en,
@@ -271112,6 +271375,12 @@ d:SantaStory_fictional a owl:NamedIndividual,
     rtfo:hasFictionalParticipant d:Anguilla_fictional,
         d:Nuto_fictional ;
     rtfo:hasStoryTime d:TS_story_SantaStory .
+
+d:SantoStefanoBelbo a owl:NamedIndividual,
+        rtfo:RealCity ;
+    rdfs:label "Santo Stefano Belbo"@en,
+        "Santo Stefano Belbo"@it ;
+    rtfo:isRealAnalogOf d:SantoStefano_fictional .
 
 d:TU_299r_vigna a owl:NamedIndividual,
         rtfo:Sketch,
@@ -271560,6 +271829,23 @@ rtfo:Edition a owl:Class ;
     skos:definition "Published manifestation of one or more expressions."@en,
         "Manifestazione pubblicata di una o più espressioni."@it .
 
+rtfo:SimilarityRelation a owl:Class ;
+    rdfs:label "Similarity attribution"@en,
+        "Attribuzione di somiglianza"@it ;
+    rdfs:comment "States that a fictional entity is modelled on a real entity."@en,
+        "Afferma che un'entità finzionale ha per modello un'entità reale."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( crm:E21_Person crm:E53_Place crm:E5_Event ) ] ;
+            owl:onProperty rtfo:hasObject ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom rtfo:FictionalEntity ;
+            owl:onProperty rtfo:hasSubject ],
+        rtfo:InterpretativeRelation ;
+    skos:definition "States that a fictional entity is modelled on a real entity."@en,
+        "Afferma che un'entità finzionale ha per modello un'entità reale."@it .
+
 d:Departure_fictional a owl:NamedIndividual,
         rtfo:FictionalEvent ;
     rdfs:label "the narrator's departure and farewell to Nuto"@en,
@@ -271860,16 +272146,6 @@ d:Serafina_fictional a owl:NamedIndividual,
     rdfs:label "the Serafina"@en,
         "la Serafina"@it ;
     skos:hiddenLabel "Serafina"@it .
-
-crit:laterTestimony a hico:InterpretationCriterion,
-        skos:Concept,
-        rtfo:InterpretationCriterion ;
-    skos:definition "The attribution rests on a testimony given after 1950 (memoirs, interviews, biographies)."@en,
-        "L'attribuzione si fonda su una testimonianza resa dopo il 1950 (ricordi, interviste, biografie)."@it ;
-    skos:inScheme crit: ;
-    skos:prefLabel "later testimony"@en,
-        "testimonianza posteriore"@it ;
-    skos:topConceptOf crit: .
 
 d:Cavaliere_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
@@ -272453,6 +272729,16 @@ d:eventVictim a owl:NamedIndividual,
     rdfs:label "event victim"@en,
         "vittima dell'evento"@it .
 
+crit:laterTestimony a hico:InterpretationCriterion,
+        skos:Concept,
+        rtfo:InterpretationCriterion ;
+    skos:definition "The attribution rests on a testimony given after 1950 (memoirs, interviews, biographies)."@en,
+        "L'attribuzione si fonda su una testimonianza resa dopo il 1950 (ricordi, interviste, biografie)."@it ;
+    skos:inScheme crit: ;
+    skos:prefLabel "later testimony"@en,
+        "testimonianza posteriore"@it ;
+    skos:topConceptOf crit: .
+
 d:DiscoveryCorpses_fictional a owl:NamedIndividual,
         rtfo:FictionalEvent ;
     rdfs:label "the discovery of the corpses on the hill"@en,
@@ -272653,16 +272939,6 @@ d:FateOfSantaBody_fictional a owl:NamedIndividual,
         d:Santina_fictional ;
     rtfo:hasStoryTime d:TS_story_FateOfSantaBody .
 
-d:FestaBuonConsiglio_fictional a owl:NamedIndividual,
-        rtfo:FictionalEvent ;
-    rdfs:label "the feast of the Buon Consiglio"@en,
-        "la festa del Buon Consiglio"@it ;
-    rtfo:fictionallyTookPlaceIn d:Santuario_BuonConsiglio_fictional ;
-    rtfo:hasFictionalParticipant d:Gisella_fictional,
-        d:Irene_fictional,
-        d:Silvia_fictional ;
-    rtfo:hasStoryTime d:TS_story_FestaBuonConsiglio .
-
 rtfo:TextualUnit a owl:Class ;
     rdfs:label "Textual unit"@en,
         "Unità testuale"@it ;
@@ -272712,6 +272988,17 @@ d:Cirino_fictional a owl:NamedIndividual,
     skos:hiddenLabel "Cirino"@it ;
     rtfo:hasNote "Romanzo, cap. XIV: «Chi mi accolse alla Mora fu Cirino il servitore»."@it .
 
+d:FestaBuonConsiglio_fictional a owl:NamedIndividual,
+        rtfo:FictionalEvent ;
+    rdfs:label "the feast of the Buon Consiglio"@en,
+        "la festa del Buon Consiglio"@it ;
+    rtfo:fictionallyTookPlaceIn d:Santuario_BuonConsiglio_fictional ;
+    rtfo:hasFictionalParticipant d:Gisella_fictional,
+        d:Irene_fictional,
+        d:Silvia_fictional ;
+    rtfo:hasStoryTime d:TS_story_FestaBuonConsiglio ;
+    rtfo:isFictionalAnalogOf d:FestaBuonConsiglio_real .
+
 d:Crevalcuore_fictional a owl:NamedIndividual,
         rtfo:FictionalPlace ;
     rdfs:label "Crevalcuore"@en,
@@ -272747,16 +273034,6 @@ d:Nido_fictional a owl:NamedIndividual,
         "il Nido, la palazzina dei signori sopra Canelli"@it ;
     skos:hiddenLabel "Nido"@it .
 
-crit:contemporaryDocument a hico:InterpretationCriterion,
-        skos:Concept,
-        rtfo:InterpretationCriterion ;
-    skos:definition "The attribution rests on a document from the time of writing (1949–1950) that documents it without stating it verbatim."@en,
-        "L'attribuzione si fonda su un documento del tempo della stesura (1949–1950) che non la dichiara alla lettera ma la documenta."@it ;
-    skos:inScheme crit: ;
-    skos:prefLabel "contemporary document"@en,
-        "documento coevo"@it ;
-    skos:topConceptOf crit: .
-
 op:alteration a crm:E55_Type,
         skos:Concept ;
     skos:definition "Same bearer, different value: the subject stays, the object changes (a trait, a state, a kinship, the chapter in which an event is told)."@en,
@@ -272777,17 +273054,22 @@ d:Angiolina_fictional a owl:NamedIndividual,
     rtfo:hasTrait d:Trait_languid,
         d:wishToEscape .
 
+crit:contemporaryDocument a hico:InterpretationCriterion,
+        skos:Concept,
+        rtfo:InterpretationCriterion ;
+    skos:definition "The attribution rests on a document from the time of writing (1949–1950) that documents it without stating it verbatim."@en,
+        "L'attribuzione si fonda su un documento del tempo della stesura (1949–1950) che non la dichiara alla lettera ma la documenta."@it ;
+    skos:inScheme crit: ;
+    skos:prefLabel "contemporary document"@en,
+        "documento coevo"@it ;
+    skos:topConceptOf crit: .
+
 d:Matteo_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "sor Matteo"@en,
         "il sor Matteo"@it ;
     skos:hiddenLabel "Matteo"@it,
         "sor Matteo"@it .
-
-d:eventAgent a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event agent"@en,
-        "autore dell'evento"@it .
 
 rtfo:isGuidedBy a owl:ObjectProperty ;
     rdfs:label "is guided by"@en,
@@ -272856,6 +273138,11 @@ d:ThematicAssignment a owl:NamedIndividual,
         rtfo:ThemeType ;
     rdfs:label "thematic assignment"@en,
         "attribuzione di tema"@it .
+
+d:eventAgent a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event agent"@en,
+        "autore dell'evento"@it .
 
 rtfo:FictionalCharacter a owl:Class ;
     rdfs:label "Fictional character"@en,
@@ -272994,11 +273281,6 @@ d:Arena2025 a owl:NamedIndividual,
         "Arena 2025, Avant-Texts, Characters and Factoids, Humanities 14: 162"@it ;
     rdfs:seeAlso <https://doi.org/10.3390/h14080162> .
 
-d:eventPlace a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event place"@en,
-        "luogo dell'evento"@it .
-
 rtfo:GeneticRoleAssignment a owl:Class ;
     rdfs:label "Genetic role assignment"@en,
         "Attribuzione di ruolo genetico"@it ;
@@ -273057,6 +273339,11 @@ d:Gaminella_fictional a owl:NamedIndividual,
     rtfo:isFictionalAnalogOf d:FrazioneRobini_real,
         d:Gaminella_real .
 
+d:eventPlace a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event place"@en,
+        "luogo dell'evento"@it .
+
 rdg:alternative a skos:Concept,
         cao:ReadingType ;
     skos:definition "Co-present alternative reading: the author writes two readings without cancelling either."@en,
@@ -273106,11 +273393,6 @@ d:Santina_fictional a owl:NamedIndividual,
         "Santina"@it ;
     rtfo:hasTrait d:Trait_cagnetta .
 
-d:eventParticipant a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event participant"@en,
-        "partecipante all'evento"@it .
-
 d:Cinto_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "Cinto"@en,
@@ -273118,6 +273400,11 @@ d:Cinto_fictional a owl:NamedIndividual,
     skos:hiddenLabel "Cinto"@it ;
     rtfo:hasTrait d:Trait_lameLegs ;
     rtfo:isFictionalAnalogOf d:CintoReale .
+
+d:eventParticipant a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event participant"@en,
+        "partecipante all'evento"@it .
 
 cao:transposition a cao:ReadingType ;
     rdfs:label "transposition"@en,
@@ -273221,20 +273508,6 @@ d:Pub_Chapter_5 a owl:NamedIndividual,
         d:Nuto_fictional,
         d:SuoceraValino_fictional,
         d:Valino_fictional .
-
-rtfo:EventRelation a owl:Class ;
-    rdfs:label "Event attribution"@en,
-        "Attribuzione di evento"@it ;
-    rdfs:comment "Assigns participants, place, agent, victim or motive to an event."@en,
-        "Assegna partecipanti o luogo a un evento."@it ;
-    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
-    rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom [ a owl:Class ;
-                    owl:unionOf ( rtfo:FictionalEvent rtfo:RealEvent ) ] ;
-            owl:onProperty rtfo:hasSubject ],
-        rtfo:InterpretativeRelation ;
-    skos:definition "Assigns participants, place, agent, victim or motive to an event."@en,
-        "Assegna partecipanti o luogo a un evento."@it .
 
 d:Pub_Chapter_15 a owl:NamedIndividual,
         rtfo:Chapter ;
@@ -273356,11 +273629,25 @@ d:E_Appunti_API10 a owl:NamedIndividual,
         d:TextualUnit_6,
         d:TextualUnit_7,
         d:TextualUnit_8 ;
-    dcterms:description "Triples inferred by rules R4/R5 (561 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (561 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
+    dcterms:description "Triples inferred by rules R4/R5 (563 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
+        "Triple dedotte dalle regole R4/R5 (563 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
     prov:wasAttributedTo d:GiuseppeArena ;
     prov:wasDerivedFrom g:rtfo ;
     prov:wasGeneratedBy d:derivazione .
+
+rtfo:EventRelation a owl:Class ;
+    rdfs:label "Event attribution"@en,
+        "Attribuzione di evento"@it ;
+    rdfs:comment "Assigns participants, place, agent, victim or motive to an event."@en,
+        "Assegna partecipanti o luogo a un evento."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( rtfo:FictionalEvent rtfo:RealEvent ) ] ;
+            owl:onProperty rtfo:hasSubject ],
+        rtfo:InterpretativeRelation ;
+    skos:definition "Assigns participants, place, agent, victim or motive to an event."@en,
+        "Assegna partecipanti o luogo a un evento."@it .
 
 d:Pub_Chapter_22 a owl:NamedIndividual,
         rtfo:Chapter ;
@@ -273722,7 +274009,8 @@ d:Nuto_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "Nuto"@en,
         "Nuto"@it ;
-    skos:hiddenLabel "Nuto"@it ;
+    skos:hiddenLabel "Nuto"@it,
+        "Pinolo"@it ;
     rtfo:hasState d:carpenter,
         d:clarinetPlayer,
         d:residence_Orto,
