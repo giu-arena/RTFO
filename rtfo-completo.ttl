@@ -3815,24 +3815,9 @@ d:ER_SantaStory_voice_dA__E_Edition1950a a owl:NamedIndividual,
     rtfo:assignsRelationPropertyOfType d:eventAgent ;
     rtfo:hasObject d:Anguilla_fictional ;
     rtfo:hasSource d:TC_XXXII_rogo,
-        d:app_XXXII_160 ;
+        d:Ts_Chapter_32 ;
     rtfo:hasSubject d:SantaStory_fictional ;
     rtfo:inStage d:E_Edition1950a ;
-    rtfo:inferredByPersistence true .
-
-d:ER_SantaStory_voice_dA__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the telling of Santa's story — has agent — Anguilla (inherited)"@en,
-        "il racconto della storia di Santa — ha come agente — Anguilla (ereditata)"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    prov:wasDerivedFrom d:ER_SantaStory_voice_dA ;
-    rtfo:assignsRelationPropertyOfType d:eventAgent ;
-    rtfo:hasObject d:Anguilla_fictional ;
-    rtfo:hasSource d:TC_XXXII_rogo,
-        d:app_XXXII_160 ;
-    rtfo:hasSubject d:SantaStory_fictional ;
-    rtfo:inStage d:E_Typescript_FE16RomanziIV ;
     rtfo:inferredByPersistence true .
 
 d:ER_SeeingMora_agent_Anguilla a owl:NamedIndividual,
@@ -6572,25 +6557,6 @@ d:SR_Anguilla_prov_dA__E_Edition1950a a owl:NamedIndividual,
     rtfo:inStage d:E_Edition1950a ;
     rtfo:inferredByPersistence true .
 
-d:SR_Anguilla_railway a owl:NamedIndividual,
-        rtfo:StateRelation ;
-    rdfs:label "Anguilla — works as — railway worker"@en,
-        "Anguilla — fa il mestiere di — lavoratore della ferrovia"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:Anguilla_fictional ;
-    crm:P141_assigned d:railwayWorker ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:occupation ;
-    crm:P17_was_motivated_by d:TextChunk_10 ;
-    rtfo:assignsRelationPropertyOfType d:occupation ;
-    rtfo:hasNote "Tempo della storia: «avevo mollato la squadra ferrovieri»: il lavoro sulla ferrovia appartiene agli anni americani."@it,
-        "«avevo mollato la squadra ferrovieri e di stazione in stazione ero arrivato in California»."@it ;
-    rtfo:hasObject d:railwayWorker ;
-    rtfo:hasSource d:TextChunk_10 ;
-    rtfo:hasSubject d:Anguilla_fictional ;
-    rtfo:holdsBefore d:Return_fictional ;
-    rtfo:inStage d:E_Edition1950b .
-
 d:SR_BubbioMan_Bubbio__E_Edition1950a a owl:NamedIndividual,
         rtfo:StateRelation ;
     rdfs:label "the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Bubbio (inherited)"@en,
@@ -7809,6 +7775,19 @@ d:TME_NutoSoldato_g15_fin a owl:NamedIndividual,
     rtfo:hasOperationType op:retention ;
     rtfo:modifiesAttribution d:CR_NutoSoldato_fin ;
     rtfo:overridesAttribution d:CR_NutoSoldato_g15 .
+
+d:TME_Nuto_Anguilla_railway a owl:NamedIndividual,
+        rtfo:TextModificationEvent ;
+    rdfs:label "transfer: Nuto — works as — waiter → Anguilla — works as — railway worker"@en,
+        "trasferimento: Nuto — fa il mestiere di — cameriere → Anguilla — fa il mestiere di — lavoratore della ferrovia"@it ;
+    hico:hasInterpretationCriterion crit:criticalInterpretation ;
+    crm:P14_carried_out_by d:CesarePavese,
+        d:GiuseppeArena ;
+    rdfs:comment "Negli appunti è Nuto a lavorare sul treno («Nuto fa il cameriere sul treno», c. 289r); nel romanzo il lavoro sulla ferrovia passa all'Anguilla, che negli anni americani sta nella «squadra ferrovieri». Come per l'emigrazione (TME_Nuto_Anguilla_emigration), un tratto di Nuto passa all'Anguilla. Interpretazione di G. Arena."@it ;
+    rtfo:carriedOutBy d:CesarePavese ;
+    rtfo:hasOperationType op:transfer ;
+    rtfo:modifiesAttribution d:SR_Anguilla_railway ;
+    rtfo:overridesAttribution d:StateRelation_2 .
 
 d:TME_Nuto_Orto_Salto a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
@@ -84850,6 +84829,26 @@ d:app_XXXII_16 a owl:NamedIndividual,
     rtfo:isWithin d:Pub_Chapter_32 ;
     rtfo:lemma "faccia" .
 
+d:app_XXXII_160 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus XXXII.160: «disse Nuto»"@en,
+        "Apparato XXXII.160: «disse Nuto»"@it,
+        "Apparato, cap. XXXII: chi dice «Sarà perché gliele fai buone»"@it ;
+    crm:P3_has_note "disse Nuto] gli dissi io in interl. sotto con la bocca storta cass. A su gli dissi io dA" ;
+    cao:hasBaseReading d:rdg_app_XXXII_160_T ;
+    cao:hasReading d:rdg_app_XXXII_160_1,
+        d:rdg_app_XXXII_160_2,
+        d:rdg_app_XXXII_160_3,
+        d:rdg_app_XXXII_160_4,
+        d:rdg_app_XXXII_160_T ;
+    rtfo:hasTextContent "gli dissi io [A] → disse Nuto [dA]" ;
+    rtfo:inStage d:E_Manuscript_API10,
+        d:E_Typescript_FE16RomanziIV ;
+    rtfo:isOnPage d:Page_API10282 ;
+    rtfo:isWithin d:Pub_Chapter_32 ;
+    rtfo:lemma "disse Nuto" .
+
 d:app_XXXII_161 a owl:NamedIndividual,
         cao:VariationUnit,
         rtfo:ApparatusEntry ;
@@ -108807,6 +108806,25 @@ d:SR_Anguilla_prov_A a owl:NamedIndividual,
     rtfo:hasSubject d:Anguilla_fictional ;
     rtfo:inStage d:E_Typescript_FE16RomanziIV ;
     rtfo:sourceLocus "Grasso 2020, apparato II.191, X.54, XI.113 (lezioni di A)" .
+
+d:SR_Anguilla_railway a owl:NamedIndividual,
+        rtfo:StateRelation ;
+    rdfs:label "Anguilla — works as — railway worker"@en,
+        "Anguilla — fa il mestiere di — lavoratore della ferrovia"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:Anguilla_fictional ;
+    crm:P141_assigned d:railwayWorker ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:occupation ;
+    crm:P17_was_motivated_by d:TextChunk_10 ;
+    rtfo:assignsRelationPropertyOfType d:occupation ;
+    rtfo:hasNote "Tempo della storia: «avevo mollato la squadra ferrovieri»: il lavoro sulla ferrovia appartiene agli anni americani."@it,
+        "«avevo mollato la squadra ferrovieri e di stazione in stazione ero arrivato in California»."@it ;
+    rtfo:hasObject d:railwayWorker ;
+    rtfo:hasSource d:TextChunk_10 ;
+    rtfo:hasSubject d:Anguilla_fictional ;
+    rtfo:holdsBefore d:Return_fictional ;
+    rtfo:inStage d:E_Edition1950b .
 
 d:SR_Anguilla_wealthy a owl:NamedIndividual,
         rtfo:StateRelation ;
@@ -151544,6 +151562,26 @@ d:ER_Festa_Gisella a owl:NamedIndividual,
     rtfo:hasSubject d:FestaBuonConsiglio_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
 
+d:ER_SantaStory_voice_dA a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the telling of Santa's story — has agent — Anguilla"@en,
+        "il racconto della storia di Santa — ha come agente — Anguilla"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:SantaStory_fictional ;
+    crm:P141_assigned d:Anguilla_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventAgent ;
+    crm:P17_was_motivated_by d:TC_XXXII_rogo,
+        d:Ts_Chapter_32 ;
+    rtfo:assignsRelationPropertyOfType d:eventAgent ;
+    rtfo:hasNote "Nel dattiloscritto (dA) quei passi passano al narratore che riferisce in terza persona: «Mi disse» diventa «Disse a Nuto» (app. XXXII.155), «– Qui era» diventa «Nuto aveva visto» (XXXII.137), «gli dissi io» diventa «disse Nuto» (XXXII.160). La battuta «Sarà perché gliele fai buone», del narratore in A, passa a Nuto. Così resta nell'edizione 1950."@it ;
+    rtfo:hasObject d:Anguilla_fictional ;
+    rtfo:hasSource d:TC_XXXII_rogo,
+        d:Ts_Chapter_32 ;
+    rtfo:hasSubject d:SantaStory_fictional ;
+    rtfo:inStage d:E_Edition1950b,
+        d:E_Typescript_FE16RomanziIV .
+
 d:ER_Valino_victim_final a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "Valino's tragedy — has victim — Rosina, Valino's sister-in-law"@en,
@@ -152242,23 +152280,6 @@ d:SorelleArossa a crm:E74_Group,
         owl:NamedIndividual ;
     rdfs:label "Candida and Colomba Arossa, owners of the Albergo della Posta in Santo Stefano Belbo"@en,
         "Candida e Colomba Arossa, proprietarie dell'Albergo della Posta di Santo Stefano Belbo"@it .
-
-d:StateRelation_2 a owl:NamedIndividual,
-        rtfo:StateRelation ;
-    rdfs:label "Nuto — works as — waiter"@en,
-        "Nuto — fa il mestiere di — cameriere"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:Nuto_fictional ;
-    crm:P141_assigned d:waiter ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:occupation ;
-    crm:P17_was_motivated_by d:ListOfCharacters_1 ;
-    rtfo:assignsRelationPropertyOfType d:occupation ;
-    rtfo:hasObject d:waiter ;
-    rtfo:hasSource d:ListOfCharacters_1 ;
-    rtfo:hasSubject d:Nuto_fictional ;
-    rtfo:inStage d:E_Appunti_API10 ;
-    rtfo:sourceLocus "c. 289r, l_289r_54: «Nuto fa il cameriere sul treno»" .
 
 d:StateRelation_4 a owl:NamedIndividual,
         rtfo:StateRelation ;
@@ -214476,26 +214497,6 @@ d:ER_Pig_A a owl:NamedIndividual,
     rtfo:hasSubject d:PigKilling_fictional ;
     rtfo:inStage d:E_Manuscript_API10 .
 
-d:ER_SantaStory_voice_dA a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the telling of Santa's story — has agent — Anguilla"@en,
-        "il racconto della storia di Santa — ha come agente — Anguilla"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:SantaStory_fictional ;
-    crm:P141_assigned d:Anguilla_fictional ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:eventAgent ;
-    crm:P17_was_motivated_by d:TC_XXXII_rogo,
-        d:app_XXXII_160 ;
-    rtfo:assignsRelationPropertyOfType d:eventAgent ;
-    rtfo:hasNote "Nel dattiloscritto quei passi passano al narratore che riferisce in terza persona («Disse a Nuto», «Nuto aveva visto»); la battuta «Sarà perché gliele fai buone», del narratore in A, passa a Nuto."@it ;
-    rtfo:hasObject d:Anguilla_fictional ;
-    rtfo:hasSource d:TC_XXXII_rogo,
-        d:app_XXXII_160 ;
-    rtfo:hasSubject d:SantaStory_fictional ;
-    rtfo:inStage d:E_Edition1950b,
-        d:E_Manuscript_API10 .
-
 d:ER_TalkContino_final a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "under the magnolia one sister defends the young count («la contessa ci tiene molto…») — has agent — Irene"@en,
@@ -215065,6 +215066,23 @@ d:Salto_real a owl:NamedIndividual,
         "la collina del Salto, di fronte a Gaminella, lungo la strada per Canelli"@it ;
     rtfo:hasNote "Vaccaneo, p. 88."@it .
 
+d:StateRelation_2 a owl:NamedIndividual,
+        rtfo:StateRelation ;
+    rdfs:label "Nuto — works as — waiter"@en,
+        "Nuto — fa il mestiere di — cameriere"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:Nuto_fictional ;
+    crm:P141_assigned d:waiter ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:occupation ;
+    crm:P17_was_motivated_by d:ListOfCharacters_1 ;
+    rtfo:assignsRelationPropertyOfType d:occupation ;
+    rtfo:hasObject d:waiter ;
+    rtfo:hasSource d:ListOfCharacters_1 ;
+    rtfo:hasSubject d:Nuto_fictional ;
+    rtfo:inStage d:E_Appunti_API10 ;
+    rtfo:sourceLocus "c. 289r, l_289r_54: «Nuto fa il cameriere sul treno»" .
+
 d:TC_II_ospedale a owl:NamedIndividual,
         rtfo:TextChunk ;
     rdfs:label "passage «– Non hai fornito l’ospedale di Alessandria? –…» (ch. II)"@en,
@@ -215175,6 +215193,16 @@ d:TextChunk_8 a owl:NamedIndividual,
     rtfo:isPassageOf d:Pub_Chapter_12 ;
     rtfo:refersTo d:Alba_fictional,
         d:Parroco_fictional .
+
+d:Ts_Chapter_32 a owl:NamedIndividual,
+        rtfo:Chapter ;
+    rdfs:label "chapter XXXII (typescript)"@en,
+        "cap. XXXII (dattiloscritto)"@it ;
+    rtfo:hasChapterTitle "XXXII" ;
+    rtfo:inStage d:E_Typescript_FE16RomanziIV ;
+    rtfo:isTextualPartOf d:E_Typescript_FE16RomanziIV ;
+    rtfo:refersTo d:Anguilla_fictional,
+        d:SantaStory_fictional .
 
 d:Varino_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
@@ -267839,26 +267867,6 @@ d:app_XXXII_133 a owl:NamedIndividual,
     rtfo:isWithin d:Pub_Chapter_32 ;
     rtfo:lemma "Baracca volesse" .
 
-d:app_XXXII_160 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus XXXII.160: «disse Nuto»"@en,
-        "Apparato XXXII.160: «disse Nuto»"@it,
-        "Apparato, cap. XXXII: chi dice «Sarà perché gliele fai buone»"@it ;
-    crm:P3_has_note "disse Nuto] gli dissi io in interl. sotto con la bocca storta cass. A su gli dissi io dA" ;
-    cao:hasBaseReading d:rdg_app_XXXII_160_T ;
-    cao:hasReading d:rdg_app_XXXII_160_1,
-        d:rdg_app_XXXII_160_2,
-        d:rdg_app_XXXII_160_3,
-        d:rdg_app_XXXII_160_4,
-        d:rdg_app_XXXII_160_T ;
-    rtfo:hasTextContent "gli dissi io [A] → disse Nuto [dA]" ;
-    rtfo:inStage d:E_Manuscript_API10,
-        d:E_Typescript_FE16RomanziIV ;
-    rtfo:isOnPage d:Page_API10282 ;
-    rtfo:isWithin d:Pub_Chapter_32 ;
-    rtfo:lemma "disse Nuto" .
-
 d:app_XXXII_201 a owl:NamedIndividual,
         cao:VariationUnit,
         rtfo:ApparatusEntry ;
@@ -272191,6 +272199,19 @@ d:Page_API1094 a owl:NamedIndividual,
     rtfo:hasSignature "API10,94" ;
     rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
 
+d:TC_XXXII_rogo a owl:NamedIndividual,
+        rtfo:TextChunk ;
+    rdfs:label "passage «Ci pensò Baracca. Fece tagliare tanto sarmento nella…» (ch. XXXII)"@en,
+        "passo «Ci pensò Baracca. Fece tagliare tanto sarmento nella…» (cap. XXXII)"@it ;
+    rtfo:hasTextContent "Ci pensò Baracca. Fece tagliare tanto sarmento nella vigna e la coprimmo fin che bastò. Poi ci versammo la benzina e demmo fuoco. A mezzogiorno era tutta cenere. L’altr’anno c’era ancora il segno, come il letto di un falò" ;
+    rtfo:inStage d:E_Edition1950b ;
+    rtfo:isPassageOf d:Pub_Chapter_32 ;
+    rtfo:refersTo d:Anguilla_fictional,
+        d:Baracca_fictional,
+        d:FateOfSantaBody_fictional,
+        d:Nuto_fictional,
+        d:SantaStory_fictional .
+
 d:TU_297c2_looks a owl:NamedIndividual,
         rtfo:TextualUnit ;
     rdfs:label "note «your looks you know are your banking account» (f. 297)"@en,
@@ -272447,19 +272468,6 @@ d:Page_API1089 a owl:NamedIndividual,
     rtfo:hasPageNumber "89" ;
     rtfo:hasSignature "API10,89" ;
     rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
-
-d:TC_XXXII_rogo a owl:NamedIndividual,
-        rtfo:TextChunk ;
-    rdfs:label "passage «Ci pensò Baracca. Fece tagliare tanto sarmento nella…» (ch. XXXII)"@en,
-        "passo «Ci pensò Baracca. Fece tagliare tanto sarmento nella…» (cap. XXXII)"@it ;
-    rtfo:hasTextContent "Ci pensò Baracca. Fece tagliare tanto sarmento nella vigna e la coprimmo fin che bastò. Poi ci versammo la benzina e demmo fuoco. A mezzogiorno era tutta cenere. L’altr’anno c’era ancora il segno, come il letto di un falò" ;
-    rtfo:inStage d:E_Edition1950b ;
-    rtfo:isPassageOf d:Pub_Chapter_32 ;
-    rtfo:refersTo d:Anguilla_fictional,
-        d:Baracca_fictional,
-        d:FateOfSantaBody_fictional,
-        d:Nuto_fictional,
-        d:SantaStory_fictional .
 
 d:TU_297v_eppure a owl:NamedIndividual,
         rtfo:TextualUnit ;
@@ -274764,6 +274772,11 @@ op:retention a crm:E55_Type,
         "mantenimento"@it ;
     skos:topConceptOf op:fictional .
 
+d:eventAgent a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event agent"@en,
+        "autore dell'evento"@it .
+
 op:transfer a crm:E55_Type,
         skos:Concept ;
     skos:definition "The same value, or the same role in a scene (a character as participant in an event), passes from one subject to another."@en,
@@ -274779,11 +274792,6 @@ d:IntertextualReference a owl:NamedIndividual,
         rtfo:IntertextualityType ;
     rdfs:label "intertextual reference"@en,
         "riferimento intertestuale"@it .
-
-d:eventAgent a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event agent"@en,
-        "autore dell'evento"@it .
 
 d:Emilia_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
@@ -275372,18 +275380,6 @@ d:Pub_Chapter_13 a owl:NamedIndividual,
         d:Santina_fictional,
         d:Silvia_fictional .
 
-d:Pub_Chapter_7 a owl:NamedIndividual,
-        rtfo:Chapter ;
-    rdfs:label "chapter VII (1950 edition)"@en,
-        "cap. VII (edizione 1950)"@it ;
-    rtfo:hasChapterTitle "VII" ;
-    rtfo:inStage d:E_Edition1950b ;
-    rtfo:isTextualPartOf d:E_Edition1950b ;
-    rtfo:refersTo d:Cinto_fictional,
-        d:Maurino_fictional,
-        d:Nizza_fictional,
-        d:Valino_fictional .
-
 rtfo:EventRelation a owl:Class ;
     rdfs:label "Event attribution"@en,
         "Attribuzione di evento"@it ;
@@ -275397,6 +275393,18 @@ rtfo:EventRelation a owl:Class ;
         rtfo:InterpretativeRelation ;
     skos:definition "Assigns participants, place, agent, victim or motive to an event."@en,
         "Assegna partecipanti o luogo a un evento."@it .
+
+d:Pub_Chapter_7 a owl:NamedIndividual,
+        rtfo:Chapter ;
+    rdfs:label "chapter VII (1950 edition)"@en,
+        "cap. VII (edizione 1950)"@it ;
+    rtfo:hasChapterTitle "VII" ;
+    rtfo:inStage d:E_Edition1950b ;
+    rtfo:isTextualPartOf d:E_Edition1950b ;
+    rtfo:refersTo d:Cinto_fictional,
+        d:Maurino_fictional,
+        d:Nizza_fictional,
+        d:Valino_fictional .
 
 d:Pub_Chapter_21 a owl:NamedIndividual,
         rtfo:Chapter ;
