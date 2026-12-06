@@ -6,7 +6,7 @@
 
 *RTFO è un'ontologia OWL 2 e un grafo di conoscenza per la genesi delle opere letterarie: avantesto testuale e biografico, apparato genetico, trasposizione di persone, luoghi ed eventi reali nella finzione. Ogni interpretazione è un'attribuzione firmata: dice chi la sostiene, su quale fonte e con quale criterio. Caso di studio: Cesare Pavese, La luna e i falò.*
 
-- Ontology IRI: `https://w3id.org/rtfo/ontology` — version 1.1.1 (`https://w3id.org/rtfo/ontology/1.1.1`)
+- Ontology IRI: `https://w3id.org/rtfo/ontology` — version 1.1.0 (`https://w3id.org/rtfo/ontology/1.1.0`)
 - Documentation: https://giu-arena.github.io/RTFO/ontology/
 - SPARQL in the browser: https://giu-arena.github.io/RTFO/sparql.html
 - Article: Arena, G. (2025). *Humanities* 14(8), 162. https://doi.org/10.3390/h14080162
@@ -29,8 +29,8 @@
 | `endpoint/` | local Fuseki SPARQL server (Docker) |
 | `rtfo_ontology/` | **version 1.0 (2025)**, the ontology published with the article in *Humanities*: kept unchanged for reference (also in tag `v1.0`); not used by 1.1 |
 
-## Data in numbers (1.1.1)
-547 attributions (467 by G. Arena; 61 by M. Grasso; 12 by A. Di Silvestro; 4 by F. Vaccaneo; 3 by A. Sichera), each with source and interpretation criterion; 129 genetic operations (106 between stages of the text, 16 from the real to the fictional, 2 within the fiction, 5 on the text); 322 folios and 224 page zones of the manuscript and the notes; 5,404 apparatus entries of the critical edition (5,398 variation units and 6 notes). 1,661 mentions of characters and places in the texts.
+## Data in numbers (1.1.0)
+588 attributions (508 by G. Arena; 61 by M. Grasso; 12 by A. Di Silvestro; 4 by F. Vaccaneo; 3 by A. Sichera), each with source and interpretation criterion; 129 genetic operations (106 between stages of the text, 16 from the real to the fictional, 2 within the fiction, 5 on the text); 322 folios and 224 page zones of the manuscript and the notes; 5,404 apparatus entries of the critical edition (5,398 variation units and 6 notes). 1,701 mentions of characters and places in the texts.
 
 ## Use
 - Open `rtfo-completo.ttl` in Protégé to browse classes and individuals together and run a reasoner (HermiT: consistent); open `rtfo-struttura.owl` for the structure alone.
@@ -42,7 +42,7 @@
 - `g:rtfo`: the research graph (attributions, texts, avant-text, characters, places, operations).
 - `g:apparato-grasso`: the genetic apparatus of M. Grasso's critical edition (2020), encoded with the Critical Apparatus Ontology.
 - `g:menzioni`: the texts that name a character or a place (`rtfo:refersTo` from an apparatus reading or from a text of the notes or of the novel to the entity). The match uses the name forms of each entity (`skos:hiddenLabel`); it is not an interpretation.
-- `g:derivato/R0` … `g:derivato/R3b` and `g:derivato/R6`: rule inferences, one graph per rule.
+- `g:derivato/R0` … `g:derivato/R3b` (with `R1b`, plans that guided the writing of a chapter, and `R1c`, the genetic work of the novel) and `g:derivato/R6`: rule inferences, one graph per rule.
 - `g:derivato/R7/<stage>`: attributions inherited by persistence (see below).
 - One graph per genetic stage with the attributions and mentions it attests (rules R4, R4b and R5: `d:E_Appunti_API10`, `d:E_Manuscript_API10`, `d:E_Typescript_FE16RomanziIV`, `d:E_Edition1950b`) and `g:mondo-reale` (the real world as told by the testimonies).
 - `g:meta`: provenance (PROV-O).
@@ -55,4 +55,4 @@ Shortcuts (`rtfo:evolvesTo`, `rtfo:isAvantTextOf`, `rtfo:isFictionalAnalogOf`, `
 See `LICENSE`. Ontology and public data CC BY 4.0; code MIT.
 
 ## Versions
-1.0 (2025): `rtfo_ontology/rtfo_v1.0_abox.owl`, kept unchanged in this folder and in tag `v1.0` (release *RTFO 1.0 (2025)*). 1.1.0 and 1.1.1: see `CHANGELOG.md` and the releases *RTFO 1.1.0* and *RTFO 1.1.1*.
+1.0 (2025): `rtfo_ontology/rtfo_v1.0_abox.owl`, kept unchanged in this folder and in tag `v1.0` (release *RTFO 1.0 (2025)*). 1.1.0: see `CHANGELOG.md` and the release *RTFO 1.1.0*.

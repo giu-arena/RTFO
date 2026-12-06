@@ -139,8 +139,8 @@ rtfo:phaseLabel a owl:DatatypeProperty ;
     rdfs:seeAlso <https://fgiovannetti.github.io/cao/> ;
     owl:imports <https://w3id.org/rtfo/ontology>,
         <https://w3id.org/rtfo/vocab> ;
-    owl:versionIRI <https://w3id.org/rtfo/ontology/cao/1.1.1> ;
-    owl:versionInfo "1.1.1" .
+    owl:versionIRI <https://w3id.org/rtfo/ontology/cao/1.1.0> ;
+    owl:versionInfo "1.1.0" .
 
 cao:BaseReading a owl:Class ;
     rdfs:label "base reading"@en,

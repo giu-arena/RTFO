@@ -36,7 +36,8 @@ rtfo:ChapterPlan a owl:Class ;
     rdfs:comment "Plan of chapters or of narrative sequences."@en,
         "Piano di capitoli o di sequenze."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
-    rdfs:subClassOf rtfo:LiteraryProjectMaterial ;
+    rdfs:subClassOf crm:E29_Design_or_Procedure,
+        rtfo:LiteraryProjectMaterial ;
     skos:definition "Plan of chapters or of narrative sequences."@en,
         "Piano di capitoli o di sequenze."@it .
 
@@ -230,7 +231,8 @@ rtfo:ListOfCharacters a owl:Class ;
     rdfs:comment "List or diagram of characters."@en,
         "Elenco o schema di personaggi."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
-    rdfs:subClassOf rtfo:LiteraryProjectMaterial ;
+    rdfs:subClassOf crm:E29_Design_or_Procedure,
+        rtfo:LiteraryProjectMaterial ;
     skos:definition "List or diagram of characters."@en,
         "Elenco o schema di personaggi."@it .
 
@@ -1012,34 +1014,34 @@ hico:hasInterpretationCriterion a owl:ObjectProperty ;
 rtfo:DatingAssignment a owl:Class ;
     rdfs:label "Dating assignment"@en,
         "Attribuzione di datazione"@it ;
-    rdfs:comment "Assigns a writing time-span to an expression, possibly inferred from a genetic link."@en,
-        "Assegna un intervallo di stesura a un'espressione, anche per deduzione da un legame genetico."@it ;
+    rdfs:comment "Assigns a time-span to an expression (its writing) or to an event such as the creation of a work (lrmoo:F27_Work_Creation), possibly inferred from a genetic link."@en,
+        "Assegna un intervallo di tempo a un'espressione (la sua stesura) o a un evento come la creazione di un'opera (lrmoo:F27_Work_Creation), anche per deduzione da un legame genetico."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom crm:E73_Information_Object ;
+            owl:allValuesFrom [ a owl:Class ; owl:unionOf ( crm:E73_Information_Object crm:E5_Event ) ] ;
             owl:onProperty rtfo:hasSubject ],
         [ a owl:Restriction ;
             owl:allValuesFrom crm:E52_Time-Span ;
             owl:onProperty rtfo:hasObject ],
         rtfo:Attribution ;
-    skos:definition "Assigns a writing time-span to an expression, possibly inferred from a genetic link."@en,
-        "Assegna un intervallo di stesura a un'espressione, anche per deduzione da un legame genetico."@it .
+    skos:definition "Assigns a time-span to an expression (its writing) or to an event such as the creation of a work (lrmoo:F27_Work_Creation), possibly inferred from a genetic link."@en,
+        "Assegna un intervallo di tempo a un'espressione (la sua stesura) o a un evento come la creazione di un'opera (lrmoo:F27_Work_Creation), anche per deduzione da un legame genetico."@it .
 
 rtfo:DerivationAssignment a owl:Class ;
     rdfs:label "Derivation assignment"@en,
         "Attribuzione di derivazione"@it ;
-    rdfs:comment "States that one expression derives from another: rtfo:hasSubject = target expression, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = lrmoo:R76_is_derivative_of (subproperties of P140, P141, P177). Rule R1 generates rtfo:evolvesTo from the derivations signed by Giuseppe Arena."@en,
-        "Afferma che un'espressione deriva da un'altra: rtfo:hasSubject = espressione d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = lrmoo:R76_is_derivative_of (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo."@it ;
+    rdfs:comment "States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena rule R1 generates rtfo:evolvesTo between expressions and rule R1c rtfo:isGeneticPartOf between works."@en,
+        "Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo fra espressioni e la regola R1c rtfo:isGeneticPartOf fra opere."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom lrmoo:F2_Expression ;
+            owl:allValuesFrom [ a owl:Class ; owl:unionOf ( lrmoo:F1_Work lrmoo:F2_Expression ) ] ;
             owl:onProperty rtfo:hasObject ],
         [ a owl:Restriction ;
-            owl:allValuesFrom lrmoo:F2_Expression ;
+            owl:allValuesFrom [ a owl:Class ; owl:unionOf ( lrmoo:F1_Work lrmoo:F2_Expression ) ] ;
             owl:onProperty rtfo:hasSubject ],
         rtfo:Attribution ;
-    skos:definition "States that one expression derives from another: rtfo:hasSubject = target expression, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = lrmoo:R76_is_derivative_of (subproperties of P140, P141, P177). Rule R1 generates rtfo:evolvesTo from the derivations signed by Giuseppe Arena."@en,
-        "Afferma che un'espressione deriva da un'altra: rtfo:hasSubject = espressione d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = lrmoo:R76_is_derivative_of (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo."@it .
+    skos:definition "States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena rule R1 generates rtfo:evolvesTo between expressions and rule R1c rtfo:isGeneticPartOf between works."@en,
+        "Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo fra espressioni e la regola R1c rtfo:isGeneticPartOf fra opere."@it .
 
 rtfo:FictionalEntityCreation a owl:Class ;
     rdfs:label "Fictional entity creation"@en,
@@ -1411,13 +1413,14 @@ rtfo:isFictionalAnalogOf a owl:AsymmetricProperty,
 rtfo:isGeneticPartOf a owl:ObjectProperty ;
     rdfs:label "is genetic part of"@en,
         "è parte genetica di"@it ;
-    rdfs:comment "The genetic work contributes to the formation of the work."@en,
-        "L'opera genetica concorre alla formazione dell'opera."@it ;
+    rdfs:comment "The finished work derives from the genetic work (inverse of lrmoo:R2_is_derivative_of). Derived by rule R1c only from the derivations signed by Giuseppe Arena."@en,
+        "L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata dalla regola R1c solo dalle derivazioni firmate da Giuseppe Arena."@it ;
     rdfs:domain rtfo:GeneticWork ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range lrmoo:F1_Work ;
-    skos:definition "The genetic work contributes to the formation of the work."@en,
-        "L'opera genetica concorre alla formazione dell'opera."@it .
+    rdfs:subPropertyOf lrmoo:R2i_has_derivative ;
+    skos:definition "The finished work derives from the genetic work (inverse of lrmoo:R2_is_derivative_of). Derived by rule R1c only from the derivations signed by Giuseppe Arena."@en,
+        "L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata dalla regola R1c solo dalle derivazioni firmate da Giuseppe Arena."@it .
 
 rtfo:isGeneticWorkOf a owl:ObjectProperty ;
     rdfs:label "is realised in genetic expression"@en,
@@ -1554,8 +1557,8 @@ rtfo:GeneticRoleAssignment a owl:Class ;
 rtfo:GeneticWork a owl:Class ;
     rdfs:label "Genetic work"@en,
         "Opera genetica"@it ;
-    rdfs:comment "Writing project in progress: the set of fragments that the scholar relates to a work, finished or not."@en,
-        "Progetto di scrittura in formazione: insieme dei frammenti che il critico riconduce a un'opera, compiuta o no."@it ;
+    rdfs:comment "Writing project: the work, in the sense of LRMoo F1, realised by the avant-text of a book, finished or not; one per project, not per fragment or phase. The finished work derives from it (lrmoo:R2_is_derivative_of, as a signed rtfo:DerivationAssignment)."@en,
+        "Progetto di scrittura: l'opera, nel senso di F1 di LRMoo, realizzata dall'avantesto di un libro, compiuto o no; una per progetto, non per frammento o per fase. L'opera compiuta ne deriva (lrmoo:R2_is_derivative_of, come rtfo:DerivationAssignment firmata)."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf lrmoo:F1_Work ;
     owl:disjointWith rtfo:Chapter,
@@ -1565,8 +1568,8 @@ rtfo:GeneticWork a owl:Class ;
         rtfo:GeneticExpression,
         rtfo:PhysicalSupport,
         rtfo:TextChunk ;
-    skos:definition "Writing project in progress: the set of fragments that the scholar relates to a work, finished or not."@en,
-        "Progetto di scrittura in formazione: insieme dei frammenti che il critico riconduce a un'opera, compiuta o no."@it .
+    skos:definition "Writing project: the work, in the sense of LRMoo F1, realised by the avant-text of a book, finished or not; one per project, not per fragment or phase. The finished work derives from it (lrmoo:R2_is_derivative_of, as a signed rtfo:DerivationAssignment)."@en,
+        "Progetto di scrittura: l'opera, nel senso di F1 di LRMoo, realizzata dall'avantesto di un libro, compiuto o no; una per progetto, non per frammento o per fase. L'opera compiuta ne deriva (lrmoo:R2_is_derivative_of, come rtfo:DerivationAssignment firmata)."@it .
 
 rtfo:Organization a owl:Class ;
     rdfs:label "Organisation"@en,
@@ -1842,14 +1845,14 @@ rtfo:Attribution a owl:Class ;
 rtfo:GeneticExpression a owl:Class ;
     rdfs:label "Genetic expression"@en,
         "Espressione genetica"@it ;
-    rdfs:comment "Intermediate, provisional expression produced during the genesis (note, sketch, chapter plan). Subclass of F2, since LRMoo admits incomplete expressions; being avant-text is not a class but an attribution (rtfo:GeneticRoleAssignment)."@en,
-        "Espressione intermedia e provvisoria prodotta durante la genesi (appunto, abbozzo, scaletta). Sottoclasse di F2: LRMoo ammette espressioni incomplete; lo statuto di avantesto non è una classe ma un'attribuzione (rtfo:GeneticRoleAssignment)."@it ;
+    rdfs:comment "Intermediate, provisional expression produced during the genesis (note, sketch, chapter plan). It is an F2 Expression because it realises a genetic work (rtfo:GeneticWork), an unfinished work in the sense of LRMoo F1, whose expressions may be partial; it is not an expression of the finished work, which derives from the genetic work (lrmoo:R2_is_derivative_of). Being avant-text is not a class but an attribution (rtfo:GeneticRoleAssignment)."@en,
+        "Espressione intermedia e provvisoria prodotta durante la genesi (appunto, abbozzo, scaletta). È un'espressione (F2) perché realizza un'opera genetica (rtfo:GeneticWork), cioè un'opera non finita nel senso di F1 di LRMoo, le cui espressioni possono essere parziali; non è un'espressione dell'opera compiuta, che deriva dall'opera genetica (lrmoo:R2_is_derivative_of). Lo statuto di avantesto non è una classe ma un'attribuzione (rtfo:GeneticRoleAssignment)."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf lrmoo:F2_Expression ;
     owl:disjointWith rtfo:Edition,
         rtfo:PhysicalSupport ;
-    skos:definition "Intermediate, provisional expression produced during the genesis (note, sketch, chapter plan). Subclass of F2, since LRMoo admits incomplete expressions; being avant-text is not a class but an attribution (rtfo:GeneticRoleAssignment)."@en,
-        "Espressione intermedia e provvisoria prodotta durante la genesi (appunto, abbozzo, scaletta). Sottoclasse di F2: LRMoo ammette espressioni incomplete; lo statuto di avantesto non è una classe ma un'attribuzione (rtfo:GeneticRoleAssignment)."@it .
+    skos:definition "Intermediate, provisional expression produced during the genesis (note, sketch, chapter plan). It is an F2 Expression because it realises a genetic work (rtfo:GeneticWork), an unfinished work in the sense of LRMoo F1, whose expressions may be partial; it is not an expression of the finished work, which derives from the genetic work (lrmoo:R2_is_derivative_of). Being avant-text is not a class but an attribution (rtfo:GeneticRoleAssignment)."@en,
+        "Espressione intermedia e provvisoria prodotta durante la genesi (appunto, abbozzo, scaletta). È un'espressione (F2) perché realizza un'opera genetica (rtfo:GeneticWork), cioè un'opera non finita nel senso di F1 di LRMoo, le cui espressioni possono essere parziali; non è un'espressione dell'opera compiuta, che deriva dall'opera genetica (lrmoo:R2_is_derivative_of). Lo statuto di avantesto non è una classe ma un'attribuzione (rtfo:GeneticRoleAssignment)."@it .
 
 rtfo:LiteraryProjectMaterial a owl:Class ;
     rdfs:label "Planning material"@en,
@@ -2036,9 +2039,9 @@ rtfo:hasSubject a owl:FunctionalProperty,
     rdfs:seeAlso <https://github.com/giu-arena/RTFO> ;
     owl:imports lrmoo:,
         crm: ;
-    owl:priorVersion <https://w3id.org/rtfo/ontology/1.1.0> ;
-    owl:versionIRI <https://w3id.org/rtfo/ontology/1.1.1> ;
-    owl:versionInfo "1.1.1" ;
+    owl:priorVersion <https://w3id.org/rtfo/ontology/1.0> ;
+    owl:versionIRI <https://w3id.org/rtfo/ontology/1.1.0> ;
+    owl:versionInfo "1.1.0" ;
     skos:editorialNote "The OWL axioms (restrictions, disjointness, functional and transitive properties) describe the model and let a reasoner find inconsistencies; data completeness is checked with the SHACL shapes (rtfo-shapes.ttl), because in OWL missing data is not an error (open-world assumption). RTFO adds no axiom to imported terms: the separation of the LRMoo levels (work, expression, manifestation, item) is expressed by disjointness between RTFO classes and checked on the data by the shapes rs:WEMI_F1, rs:WEMI_F2 and rs:WEMI_F3."@en,
         "Gli assiomi OWL (restrizioni, disgiunzioni, proprietà funzionali e transitive) descrivono il modello e permettono al reasoner di trovare incoerenze; la completezza dei dati si controlla con le forme SHACL (rtfo-shapes.ttl), perché in OWL un dato mancante non è un errore (ipotesi del mondo aperto). RTFO non aggiunge assiomi ai termini importati: la separazione dei livelli di LRMoo (opera, espressione, manifestazione, item) è espressa da disgiunzioni fra classi RTFO e controllata sui dati dalle forme rs:WEMI_F1, rs:WEMI_F2 e rs:WEMI_F3."@it ;
     skos:historyNote "Version 1.0 (2025) had the provisional Protégé IRI http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology; the file is rtfo_ontology/rtfo_v1.0_abox.owl in tag v1.0 of the repository."@en,
@@ -2051,5 +2054,33 @@ rtfo:hasSubject a owl:FunctionalProperty,
     owl:members ( rtfo:HumanRelation rtfo:StateRelation rtfo:TraitRelation ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( rtfo:DatingAssignment rtfo:DerivationAssignment rtfo:GeneticRoleAssignment rtfo:BiographicalRelation rtfo:InterpretativeRelation ) .
+    owl:members ( rtfo:DatingAssignment rtfo:DerivationAssignment rtfo:GuidanceAssignment rtfo:GeneticRoleAssignment rtfo:BiographicalRelation rtfo:InterpretativeRelation ) .
 
+
+rtfo:isGuidedBy a owl:ObjectProperty ;
+    rdfs:label "is guided by"@en,
+        "è guidata da"@it ;
+    rdfs:comment "The writing of an expression (F28) followed a plan (chapter plan, list of characters) without the text of the plan passing into it. A plan may be carried out in part or not at all, as crm:P15_was_influenced_by allows; a textual passage is a derivation (lrmoo:R76_is_derivative_of). Derived by rule R1b from the guidance assignments signed by Giuseppe Arena."@en,
+        "La stesura di un'espressione (F28) ha seguito un piano (scaletta, elenco di personaggi) senza che il testo del piano vi passasse. Un piano può essere eseguito in parte o non esserlo affatto, come ammette crm:P15_was_influenced_by; un passaggio di testo è invece una derivazione (lrmoo:R76_is_derivative_of). Ricavata dalla regola R1b dalle attribuzioni di guida firmate da Giuseppe Arena."@it ;
+    rdfs:domain lrmoo:F28_Expression_Creation ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:range crm:E29_Design_or_Procedure ;
+    rdfs:subPropertyOf crm:P15_was_influenced_by ;
+    skos:definition "The writing of an expression (F28) followed a plan without the text of the plan passing into it."@en,
+        "La stesura di un'espressione (F28) ha seguito un piano senza che il testo del piano vi passasse."@it .
+
+rtfo:GuidanceAssignment a owl:Class ;
+    rdfs:label "Guidance assignment"@en,
+        "Attribuzione di guida"@it ;
+    rdfs:comment "States that the writing of an expression (lrmoo:F28_Expression_Creation, for example the writing of a chapter of the manuscript) followed a plan (crm:E29_Design_or_Procedure: chapter plan, list of characters): rtfo:hasSubject = the writing, rtfo:hasObject = the plan, rtfo:assignsRelationPropertyOfType = rtfo:isGuidedBy. Not a textual derivation: where text of the plan passes into the chapter, the link is an rtfo:DerivationAssignment."@en,
+        "Afferma che la stesura di un'espressione (lrmoo:F28_Expression_Creation, per esempio la stesura di un capitolo del manoscritto) ha seguito un piano (crm:E29_Design_or_Procedure: scaletta, elenco di personaggi): rtfo:hasSubject = la stesura, rtfo:hasObject = il piano, rtfo:assignsRelationPropertyOfType = rtfo:isGuidedBy. Non è una derivazione testuale: dove il testo del piano passa nel capitolo, il legame è una rtfo:DerivationAssignment."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom lrmoo:F28_Expression_Creation ;
+            owl:onProperty rtfo:hasSubject ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom crm:E29_Design_or_Procedure ;
+            owl:onProperty rtfo:hasObject ],
+        rtfo:Attribution ;
+    skos:definition "States that the writing of an expression followed a plan."@en,
+        "Afferma che la stesura di un'espressione ha seguito un piano."@it .

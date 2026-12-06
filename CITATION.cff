@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use RTFO, please cite the article and the release."
 title: "RTFO — Real-To-Fictional Ontology"
-version: "1.1.1"
+version: "1.1.0"
 date-released: "2026-12-06"
 license: CC-BY-4.0
 repository-code: "https://github.com/giu-arena/RTFO"

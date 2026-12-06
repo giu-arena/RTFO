@@ -30,7 +30,7 @@ rtfo:StoryTimeShape a sh:NodeShape ;
     dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:title "RTFO SHACL shapes"@en,
         "RTFO — forme SHACL"@it ;
-    owl:versionInfo "1.1.1" .
+    owl:versionInfo "1.1.0" .
 
 rs:AttributionShape a sh:NodeShape ;
     sh:property [ sh:maxCount 1 ;
@@ -87,19 +87,47 @@ rs:ChapterWholeShape a sh:NodeShape ;
     sh:targetClass rtfo:Chapter .
 
 rs:DerivationShape a sh:NodeShape ;
-    sh:property [ sh:class lrmoo:F2_Expression ;
-            sh:message "Il punto d'arrivo di una derivazione è un'espressione."@it ;
+    sh:property [ sh:or ( [ sh:class lrmoo:F2_Expression ] [ sh:class lrmoo:F1_Work ] ) ;
+            sh:message "Il punto d'arrivo di una derivazione è un'espressione (R76) o un'opera (R2)."@it ;
             sh:path rtfo:hasSubject ;
             sh:severity sh:Violation ],
-        [ sh:class lrmoo:F2_Expression ;
-            sh:message "La fonte di una derivazione è un'espressione."@it ;
+        [ sh:or ( [ sh:class lrmoo:F2_Expression ] [ sh:class lrmoo:F1_Work ] ) ;
+            sh:message "La fonte di una derivazione è un'espressione (R76) o un'opera (R2)."@it ;
             sh:path rtfo:hasObject ;
             sh:severity sh:Violation ],
-        [ sh:maxCount 0 ;
-            sh:message "La proprietà assegnata (lrmoo:R76_is_derivative_of) è implicita nella classe DerivationAssignment."@it ;
+        [ sh:in ( lrmoo:R76_is_derivative_of lrmoo:R2_is_derivative_of ) ;
+            sh:maxCount 1 ;
+            sh:message "La proprietà assegnata è lrmoo:R76_is_derivative_of (default, fra espressioni) o lrmoo:R2_is_derivative_of (fra opere)."@it ;
             sh:path rtfo:assignsRelationPropertyOfType ;
-            sh:severity sh:Warning ] ;
+            sh:severity sh:Violation ] ;
+    sh:sparql [ sh:message "Una derivazione R2 collega due opere; una derivazione R76 (o senza proprietà) collega due espressioni."@it ;
+            sh:prefixes rs:prefixes ;
+            sh:select """SELECT $this ?value WHERE {
+            $this rtfo:hasSubject ?s ; rtfo:hasObject ?o .
+            OPTIONAL { $this rtfo:assignsRelationPropertyOfType ?p }
+            BIND(COALESCE(?p, lrmoo:R76_is_derivative_of) AS ?pp)
+            FILTER( (?pp = lrmoo:R2_is_derivative_of && !(EXISTS { ?s a/rdfs:subClassOf* lrmoo:F1_Work } && EXISTS { ?o a/rdfs:subClassOf* lrmoo:F1_Work }))
+                 || (?pp = lrmoo:R76_is_derivative_of && !(EXISTS { ?s a/rdfs:subClassOf* lrmoo:F2_Expression } && EXISTS { ?o a/rdfs:subClassOf* lrmoo:F2_Expression })) )
+            BIND(?pp AS ?value) }""" ;
+            sh:severity sh:Violation ] ;
     sh:targetClass rtfo:DerivationAssignment .
+
+rs:GuidanceShape a sh:NodeShape ;
+    sh:property [ sh:class lrmoo:F28_Expression_Creation ;
+            sh:minCount 1 ;
+            sh:message "Un'attribuzione di guida ha per soggetto la stesura di un'espressione (F28)."@it ;
+            sh:path rtfo:hasSubject ;
+            sh:severity sh:Violation ],
+        [ sh:class crm:E29_Design_or_Procedure ;
+            sh:minCount 1 ;
+            sh:message "Un'attribuzione di guida ha per oggetto un piano (E29: scaletta, elenco di personaggi)."@it ;
+            sh:path rtfo:hasObject ;
+            sh:severity sh:Violation ],
+        [ sh:hasValue rtfo:isGuidedBy ;
+            sh:message "La proprietà assegnata da un'attribuzione di guida è rtfo:isGuidedBy."@it ;
+            sh:path rtfo:assignsRelationPropertyOfType ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass rtfo:GuidanceAssignment .
 
 rs:FictionalNameShape a sh:NodeShape ;
     sh:class rtfo:FictionalEntity ;
@@ -319,5 +347,15 @@ rs:prefixes sh:declare [ sh:namespace "https://w3id.org/rtfo/ontology#"^^xsd:any
         [ sh:namespace "http://iflastandards.info/ns/lrm/lrmoo/"^^xsd:anyURI ;
             sh:prefix "lrmoo" ],
         [ sh:namespace "http://www.w3.org/1999/02/22-rdf-syntax-ns#"^^xsd:anyURI ;
-            sh:prefix "rdf" ] .
+            sh:prefix "rdf" ],
+        [ sh:namespace "http://www.w3.org/2000/01/rdf-schema#"^^xsd:anyURI ;
+            sh:prefix "rdfs" ] .
 
+
+rs:R3OneWorkShape a sh:NodeShape ;
+    sh:sparql [ sh:message "Un'espressione realizza una sola opera (LRMoo R3, 1:1)."@it ;
+            sh:prefixes rs:prefixes ;
+            sh:select """SELECT $this (COUNT(DISTINCT ?w) AS ?value) WHERE {
+            ?w lrmoo:R3_is_realised_in|rtfo:isGeneticWorkOf $this } GROUP BY $this HAVING (COUNT(DISTINCT ?w) > 1)""" ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass lrmoo:F2_Expression .

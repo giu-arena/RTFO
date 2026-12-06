@@ -496,21 +496,21 @@
               <a class="hover_property" href="http://www.w3.org/2002/07/owl#versionIRI" title="The property that identifies the version IRI of an ontology. Defined in The OWL 2 Schema vocabulary (OWL 2)">Version Iri</a>
             </dt>
             <dd>
-              <a href="https://w3id.org/rtfo/ontology/1.1.1">https://w3id.org/rtfo/ontology/1.1.1</a>
+              <a href="https://w3id.org/rtfo/ontology/1.1.0">https://w3id.org/rtfo/ontology/1.1.0</a>
             </dd>
           </div>
           <div>
             <dt>
               <a class="hover_property" href="http://www.w3.org/2002/07/owl#versionInfo" title="The annotation property that provides version information for an ontology or another OWL construct. Defined in The OWL 2 Schema vocabulary (OWL 2)">Version Info</a>
             </dt>
-            <dd><p>1.1.1</p></dd>
+            <dd><p>1.1.0</p></dd>
           </div>
           <div>
             <dt>
               <a class="hover_property" href="http://www.w3.org/2002/07/owl#priorVersion" title="The annotation property that indicates the predecessor ontology of a given ontology. Defined in The OWL 2 Schema vocabulary (OWL 2)">Prior Version</a>
             </dt>
             <dd>
-              <a href="https://w3id.org/rtfo/ontology/1.1.0">https://w3id.org/rtfo/ontology/1.1.0</a>
+              <a href="https://w3id.org/rtfo/ontology/1.0">https://w3id.org/rtfo/ontology/1.0</a>
             </dd>
           </div>
           <div>
@@ -672,6 +672,9 @@
                 </li>
                 <li>
                   <a href="#GeneticRoleAssignment">Genetic role assignment</a>
+                </li>
+                <li>
+                  <a href="#GuidanceAssignment">Guidance assignment</a>
                 </li>
                 <li>
                   <a href="#InterpretativeRelation">Interpretive attribution</a>
@@ -1174,6 +1177,12 @@
                   </li>
                   <li>
                     <span>
+                      <a href="#GuidanceAssignment">Guidance assignment</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
                       <a href="#InterpretativeRelation">Interpretive attribution</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
@@ -1565,10 +1574,17 @@
                 <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
               </th>
               <td>
-                <span>
-                  <a href="#LiteraryProjectMaterial">Planning material</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
+                <ul class="pylodelitlist">
+                  <li>
+                    <a href="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure">crm:E29_Design_or_Procedure</a>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#LiteraryProjectMaterial">Planning material</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                </ul>
               </td>
             </tr>
           </table>
@@ -1986,7 +2002,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Assigns a writing time-span to an expression, possibly inferred from a genetic link.</p></td>
+              <td><p>Assigns a time-span to an expression (its writing) or to an event such as the creation of a work (lrmoo:F27_Work_Creation), possibly inferred from a genetic link.</p></td>
             </tr>
             <tr>
               <th>
@@ -2016,7 +2032,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object">crm:E73_Information_Object</a>
+                              <a href="ned273c1b876649a5b3f8d76c6d1b15b1b15">ned273c1b876649a5b3f8d76c6d1b15b1b15</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -2071,7 +2087,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>States that one expression derives from another: rtfo:hasSubject = target expression, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = lrmoo:R76_is_derivative_of (subproperties of P140, P141, P177). Rule R1 generates rtfo:evolvesTo from the derivations signed by Giuseppe Arena.</p></td>
+              <td><p>States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena rule R1 generates rtfo:evolvesTo between expressions and rule R1c rtfo:isGeneticPartOf between works.</p></td>
             </tr>
             <tr>
               <th>
@@ -2101,7 +2117,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression">lrmoo:F2_Expression</a>
+                              <a href="ned273c1b876649a5b3f8d76c6d1b15b1b20">ned273c1b876649a5b3f8d76c6d1b15b1b20</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -2120,7 +2136,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression">lrmoo:F2_Expression</a>
+                              <a href="ned273c1b876649a5b3f8d76c6d1b15b1b24">ned273c1b876649a5b3f8d76c6d1b15b1b24</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -2400,7 +2416,7 @@
                       <span class="cardinality">only</span>
                       <span>
                         <span>
-                          <a href="nb954e566872c42c88b002ec5ade4f093b50">nb954e566872c42c88b002ec5ade4f093b50</a>
+                          <a href="ned273c1b876649a5b3f8d76c6d1b15b1b61">ned273c1b876649a5b3f8d76c6d1b15b1b61</a>
                           <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                         </span>
                       </span>
@@ -3062,7 +3078,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Intermediate, provisional expression produced during the genesis (note, sketch, chapter plan). Subclass of F2, since LRMoo admits incomplete expressions; being avant-text is not a class but an attribution (rtfo:GeneticRoleAssignment).</p></td>
+              <td><p>Intermediate, provisional expression produced during the genesis (note, sketch, chapter plan). It is an F2 Expression because it realises a genetic work (rtfo:GeneticWork), an unfinished work in the sense of LRMoo F1, whose expressions may be partial; it is not an expression of the finished work, which derives from the genetic work (lrmoo:R2_is_derivative_of). Being avant-text is not a class but an attribution (rtfo:GeneticRoleAssignment).</p></td>
             </tr>
             <tr>
               <th>
@@ -3377,7 +3393,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Writing project in progress: the set of fragments that the scholar relates to a work, finished or not.</p></td>
+              <td><p>Writing project: the work, in the sense of LRMoo F1, realised by the avant-text of a book, finished or not; one per project, not per fragment or phase. The finished work derives from it (lrmoo:R2_is_derivative_of, as a signed rtfo:DerivationAssignment).</p></td>
             </tr>
             <tr>
               <th>
@@ -3454,6 +3470,96 @@
                     <span>
                       <a href="#TextChunk">Text passage</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="GuidanceAssignment">
+          <h3>Guidance assignment
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/rtfo/ontology#GuidanceAssignment</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/rtfo/ontology">Real-To-Fictional Ontology (RTFO)</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>States that the writing of an expression (lrmoo:F28_Expression_Creation, for example the writing of a chapter of the manuscript) followed a plan (crm:E29_Design_or_Procedure: chapter plan, list of characters): rtfo:hasSubject = the writing, rtfo:hasObject = the plan, rtfo:assignsRelationPropertyOfType = rtfo:isGuidedBy. Not a textual derivation: where text of the plan passes into the chapter, the link is an rtfo:DerivationAssignment.</p></li>
+                  <li><p>States that the writing of an expression followed a plan.</p></li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Attribution">Attribution</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li>
+                    <span>
+                      <span>
+                        <span>
+                          <a href="#hasSubject">has subject</a>
+                          <sup class="sup-op" title="OWL Object Property">op</sup>
+                        </span>
+                        <span>
+                          <span class="cardinality">only</span>
+                          <span>
+                            <span>
+                              <a href="http://iflastandards.info/ns/lrm/lrmoo/F28_Expression_Creation">lrmoo:F28_Expression_Creation</a>
+                              <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                            </span>
+                          </span>
+                        </span><br>
+                      </span>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <span>
+                        <span>
+                          <a href="#hasObject">has object</a>
+                          <sup class="sup-op" title="OWL Object Property">op</sup>
+                        </span>
+                        <span>
+                          <span class="cardinality">only</span>
+                          <span>
+                            <span>
+                              <a href="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure">crm:E29_Design_or_Procedure</a>
+                              <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                            </span>
+                          </span>
+                        </span><br>
+                      </span>
                     </span>
                   </li>
                 </ul>
@@ -3590,7 +3696,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="nb954e566872c42c88b002ec5ade4f093b19">nb954e566872c42c88b002ec5ade4f093b19</a>
+                              <a href="ned273c1b876649a5b3f8d76c6d1b15b1b30">ned273c1b876649a5b3f8d76c6d1b15b1b30</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -3609,7 +3715,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="nb954e566872c42c88b002ec5ade4f093b23">nb954e566872c42c88b002ec5ade4f093b23</a>
+                              <a href="ned273c1b876649a5b3f8d76c6d1b15b1b34">ned273c1b876649a5b3f8d76c6d1b15b1b34</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -4055,10 +4161,17 @@
                 <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
               </th>
               <td>
-                <span>
-                  <a href="#LiteraryProjectMaterial">Planning material</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
+                <ul class="pylodelitlist">
+                  <li>
+                    <a href="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure">crm:E29_Design_or_Procedure</a>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#LiteraryProjectMaterial">Planning material</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                </ul>
               </td>
             </tr>
           </table>
@@ -4804,7 +4917,7 @@
                       <span class="cardinality">some</span>
                       <span>
                         <span>
-                          <a href="nb954e566872c42c88b002ec5ade4f093b31">nb954e566872c42c88b002ec5ade4f093b31</a>
+                          <a href="ned273c1b876649a5b3f8d76c6d1b15b1b42">ned273c1b876649a5b3f8d76c6d1b15b1b42</a>
                           <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                         </span>
                       </span>
@@ -5480,7 +5593,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="nb954e566872c42c88b002ec5ade4f093b35">nb954e566872c42c88b002ec5ade4f093b35</a>
+                              <a href="ned273c1b876649a5b3f8d76c6d1b15b1b46">ned273c1b876649a5b3f8d76c6d1b15b1b46</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -5717,7 +5830,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="nb954e566872c42c88b002ec5ade4f093b42">nb954e566872c42c88b002ec5ade4f093b42</a>
+                              <a href="ned273c1b876649a5b3f8d76c6d1b15b1b53">ned273c1b876649a5b3f8d76c6d1b15b1b53</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -6539,7 +6652,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="nb954e566872c42c88b002ec5ade4f093b58">nb954e566872c42c88b002ec5ade4f093b58</a>
+                              <a href="ned273c1b876649a5b3f8d76c6d1b15b1b69">ned273c1b876649a5b3f8d76c6d1b15b1b69</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -6815,6 +6928,9 @@
             </li>
             <li>
               <a href="#isGeneticPartOf">is genetic part of</a>
+            </li>
+            <li>
+              <a href="#isGuidedBy">is guided by</a>
             </li>
             <li>
               <a href="#isInfluencedBy">is influenced by</a>
@@ -8575,7 +8691,15 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>The genetic work contributes to the formation of the work.</p></td>
+              <td><p>The finished work derives from the genetic work (inverse of lrmoo:R2_is_derivative_of). Derived by rule R1c only from the derivations signed by Giuseppe Arena.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
+              </th>
+              <td>
+                <a href="http://iflastandards.info/ns/lrm/lrmoo/R2i_has_derivative">lrmoo:R2i_has_derivative</a>
+              </td>
             </tr>
             <tr>
               <th>
@@ -8651,6 +8775,62 @@
                   <a href="#GeneticExpression">Genetic expression</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="isGuidedBy">
+          <h3>is guided by
+            <sup class="sup-op" title="OWL Object Property">op</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/rtfo/ontology#isGuidedBy</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="https://w3id.org/rtfo/ontology">Real-To-Fictional Ontology (RTFO)</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>The writing of an expression (F28) followed a plan (chapter plan, list of characters) without the text of the plan passing into it. A plan may be carried out in part or not at all, as crm:P15_was_influenced_by allows; a textual passage is a derivation (lrmoo:R76_is_derivative_of). Derived by rule R1b from the guidance assignments signed by Giuseppe Arena.</p></li>
+                  <li><p>The writing of an expression (F28) followed a plan without the text of the plan passing into it.</p></li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
+              </th>
+              <td>
+                <a href="http://www.cidoc-crm.org/cidoc-crm/P15_was_influenced_by">crm:P15_was_influenced_by</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
+              </th>
+              <td>
+                <a href="http://iflastandards.info/ns/lrm/lrmoo/F28_Expression_Creation">lrmoo:F28_Expression_Creation</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
+              </th>
+              <td>
+                <a href="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure">crm:E29_Design_or_Procedure</a>
               </td>
             </tr>
           </table>
@@ -10935,6 +11115,9 @@
               <a href="#GeneticWork">Genetic work</a>
             </li>
             <li style="margin-left:10px;">
+              <a href="#GuidanceAssignment">Guidance assignment</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#HistoricalDocument">Historical document</a>
             </li>
             <li style="margin-left:10px;">
@@ -11255,6 +11438,9 @@
             </li>
             <li style="margin-left:10px;">
               <a href="#isGeneticWorkOf">is realised in genetic expression</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#isGuidedBy">is guided by</a>
             </li>
             <li style="margin-left:10px;">
               <a href="#isInfluencedBy">is influenced by</a>

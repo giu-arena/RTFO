@@ -12,7 +12,7 @@ SELECT ?classe ?soggetto ?oggetto (COUNT(DISTINCT ?agente) AS ?nAgenti)
        (GROUP_CONCAT(DISTINCT CONCAT(STRAFTER(STR(?agente),STR(d:)),' (',STRAFTER(STR(?crit),'criterion/'),')'); separator='; ') AS ?chi)
 WHERE {
   GRAPH g:rtfo { ?a a ?classe ; rtfo:hasSubject ?soggetto ; rtfo:hasObject ?oggetto ; crm:P14_carried_out_by ?agente ; hico:hasInterpretationCriterion ?crit . }
-  FILTER(?classe IN (rtfo:DerivationAssignment, rtfo:DatingAssignment, rtfo:IntertextualRelation, rtfo:ThematicRelation, rtfo:SymbolicRelation, rtfo:InterpretativeRelation, crm:E13_Attribute_Assignment, rtfo:SimilarityRelation, rtfo:MarkFunctionAssignment, rtfo:NarratologicalClassification))
+  FILTER(?classe IN (rtfo:DerivationAssignment, rtfo:GuidanceAssignment, rtfo:DatingAssignment, rtfo:IntertextualRelation, rtfo:ThematicRelation, rtfo:SymbolicRelation, rtfo:InterpretativeRelation, crm:E13_Attribute_Assignment, rtfo:SimilarityRelation, rtfo:MarkFunctionAssignment, rtfo:NarratologicalClassification))
 }
 GROUP BY ?classe ?soggetto ?oggetto
 ORDER BY DESC(?nAgenti) ?classe ?soggetto

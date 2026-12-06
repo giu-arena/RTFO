@@ -14,7 +14,7 @@
     dcterms:references <https://gen-o.github.io/> ;
     dcterms:title "RTFO — GENO alignment"@en,
         "RTFO — allineamento a GENO"@it ;
-    owl:versionInfo "1.1.1" .
+    owl:versionInfo "1.1.0" .
 
 rtfo:AuthorialPreparatoryMaterial skos:closeMatch geno:Avant-textualWitness .
 

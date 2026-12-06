@@ -182,8 +182,8 @@ op:transmotivation a crm:E55_Type,
     dcterms:modified "2026-12-06"^^xsd:date ;
     dcterms:title "RTFO controlled vocabularies"@en,
         "RTFO — vocabolari controllati"@it ;
-    owl:versionIRI <https://w3id.org/rtfo/vocab/1.1.1> ;
-    owl:versionInfo "1.1.1" .
+    owl:versionIRI <https://w3id.org/rtfo/vocab/1.1.0> ;
+    owl:versionInfo "1.1.0" .
 
 op:transfer a crm:E55_Type,
         skos:Concept ;

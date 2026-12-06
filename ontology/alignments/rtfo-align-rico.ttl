@@ -18,7 +18,7 @@ crm:E78_Curated_Holding skos:closeMatch rico:RecordSet .
         "RTFO — allineamento a RiC-O"@it ;
     owl:imports <https://w3id.org/rtfo/ontology>,
         <https://www.ica.org/standards/RiC/ontology> ;
-    owl:versionInfo "1.1.1" .
+    owl:versionInfo "1.1.0" .
 
 rtfo:Archive rdfs:subClassOf rico:CorporateBody .
 

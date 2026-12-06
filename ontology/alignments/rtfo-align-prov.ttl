@@ -14,7 +14,7 @@
         "RTFO — allineamento a PROV-O"@it ;
     owl:imports <http://www.w3.org/ns/prov-o>,
         <https://w3id.org/rtfo/ontology> ;
-    owl:versionInfo "1.1.1" .
+    owl:versionInfo "1.1.0" .
 
 rtfo:DatingAssignment rdfs:subClassOf prov:Activity .
 

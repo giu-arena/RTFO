@@ -15,6 +15,7 @@ PREFIX prov: <http://www.w3.org/ns/prov#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
 PREFIX hico: <http://purl.org/emmedi/hico/>
+PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
 
 # R0 — le attribuzioni anche in CIDOC CRM puro: le proprietà RTFO sono sottoproprietà di P140, P141, P17, P14, P177;
 #      qui le si materializza per chi interroga in CIDOC CRM senza ragionatore.
@@ -31,7 +32,17 @@ WHERE  { GRAPH g:rtfo { ?a rtfo:assignsRelationPropertyOfType ?o } } ;
 
 # R1 — evolvesTo dalle derivazioni sostenute da Giuseppe Arena
 INSERT { GRAPH <https://w3id.org/rtfo/graph/derivato/R1> { ?src rtfo:evolvesTo ?tgt . ?tgt rtfo:evolvesFrom ?src } }
-WHERE  { GRAPH g:rtfo { ?a a rtfo:DerivationAssignment ; rtfo:hasSubject ?tgt ; rtfo:hasObject ?src ; crm:P14_carried_out_by d:GiuseppeArena } } ;
+WHERE  { GRAPH g:rtfo { ?a a rtfo:DerivationAssignment ; rtfo:hasSubject ?tgt ; rtfo:hasObject ?src ; crm:P14_carried_out_by d:GiuseppeArena
+                        FILTER NOT EXISTS { ?a rtfo:assignsRelationPropertyOfType lrmoo:R2_is_derivative_of } } } ;
+
+# R1b — isGuidedBy (stesura → piano) dalle attribuzioni di guida sostenute da Giuseppe Arena
+INSERT { GRAPH <https://w3id.org/rtfo/graph/derivato/R1b> { ?f28 rtfo:isGuidedBy ?plan } }
+WHERE  { GRAPH g:rtfo { ?a a rtfo:GuidanceAssignment ; rtfo:hasSubject ?f28 ; rtfo:hasObject ?plan ; crm:P14_carried_out_by d:GiuseppeArena } } ;
+
+# R1c — isGeneticPartOf (opera genetica → opera compiuta) dalle derivazioni R2 sostenute da Giuseppe Arena
+INSERT { GRAPH <https://w3id.org/rtfo/graph/derivato/R1c> { ?gw rtfo:isGeneticPartOf ?w } }
+WHERE  { GRAPH g:rtfo { ?a a rtfo:DerivationAssignment ; rtfo:assignsRelationPropertyOfType lrmoo:R2_is_derivative_of ;
+                        rtfo:hasSubject ?w ; rtfo:hasObject ?gw ; crm:P14_carried_out_by d:GiuseppeArena } } ;
 
 # R2 — isAvantTextOf dai ruoli genetici sostenuti da Giuseppe Arena
 INSERT { GRAPH <https://w3id.org/rtfo/graph/derivato/R2> { ?doc rtfo:isAvantTextOf ?w } }
