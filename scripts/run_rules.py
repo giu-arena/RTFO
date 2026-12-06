@@ -103,33 +103,15 @@ def persistenza():
             out.add((a2,R.inStage,n)); out.add((a2,CRM.P14_carried_out_by,URIRef(Dn+'GiuseppeArena')))
             out.add((a2,PROV.wasDerivedFrom,a0)); out.add((a2,R.inferredByPersistence,Literal(True)))
             li=next((l for l in rt.objects(a0,RDFS.label) if l.language=='it'),str(a0)); le=next((l for l in rt.objects(a0,RDFS.label) if l.language=='en'),str(a0))
-            out.add((a2,RDFS.label,Literal(f'{li} ({ni}, ereditata per persistenza)',lang='it')))
-            out.add((a2,RDFS.label,Literal(f'{le} ({ne}, inherited by persistence)',lang='en')))
+            out.add((a2,RDFS.label,Literal(f'{li} (ereditata)',lang='it')))
+            out.add((a2,RDFS.label,Literal(f'{le} (inherited)',lang='en')))
             valide[n].add(a0); n_tot+=1
         print(f'  R7 {str(p)[len(Dn):]} -> {nk}: {len(out)} triple',file=sys.stderr)
 esegui(open(sys.argv[2],encoding='utf8').read())
 persistenza()
 end=datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
-meta=ds.graph(URIRef(G+'meta'))
-act=D.derivazione; ga=D.GiuseppeArena; rules=URIRef('https://w3id.org/rtfo/rules/rtfo-rules.ru')
-meta.add((act,RDF.type,PROV.Activity))
-meta.add((act,RDFS.label,Literal('Applicazione delle regole di derivazione RTFO',lang='it'))); meta.add((act,RDFS.label,Literal('Application of the RTFO derivation rules',lang='en')))
-meta.add((act,PROV.startedAtTime,Literal(start.isoformat(),datatype=XSD.dateTime))); meta.add((act,PROV.endedAtTime,Literal(end.isoformat(),datatype=XSD.dateTime)))
-meta.add((act,PROV.wasAssociatedWith,ga)); meta.add((act,PROV.used,rules))
-meta.add((rules,RDF.type,PROV.Plan)); meta.add((rules,RDFS.label,Literal('Regole di derivazione RTFO (SPARQL 1.1 Update)',lang='it')))
-for c in FONTI: meta.add((act,PROV.used,c))
 for g in ds.graphs():
-    n=len(g); b=before.get(str(g.identifier),0); gid=g.identifier
-    if n: print(f'{str(gid):60s} {b:6d} -> {n:6d}')
-    if n and n!=b and gid not in FONTI and str(gid)!=G+'meta':
-        meta.add((gid,RDF.type,PROV.Entity)); meta.add((gid,PROV.wasGeneratedBy,act)); meta.add((gid,PROV.wasAttributedTo,ga))
-        meta.add((gid,PROV.wasDerivedFrom,URIRef(G+'rtfo')))
-        rule=str(gid).split('/derivato/')[-1] if '/derivato/' in str(gid) else 'R4/R5'
-        if rule.startswith('R7'):
-            meta.add((gid,DCTERMS.description,Literal(f'Attribuzioni di Giuseppe Arena ereditate per persistenza (regola R7, inferenza rivedibile a mondo chiuso): {n} triple.',lang='it')))
-            meta.add((gid,DCTERMS.description,Literal(f'Attributions by Giuseppe Arena inherited by persistence (rule R7, defeasible closed-world inference): {n} triples.',lang='en')))
-        else:
-            meta.add((gid,DCTERMS.description,Literal(f'Triple dedotte dalle regole {rule} ({n} triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni).',lang='it')))
-            meta.add((gid,DCTERMS.description,Literal(f'Triples inferred by rules {rule} ({n} triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni).',lang='en')))
+    n=len(g); b=before.get(str(g.identifier),0)
+    if n: print(f'{str(g.identifier):60s} {b:6d} -> {n:6d}')
 ds.bind('cao','https://w3id.org/cao/'); ds.bind('hico','http://purl.org/emmedi/hico/'); ds.bind('crit','https://w3id.org/rtfo/vocab/criterion/')
 ds.serialize(sys.argv[3],format='trig')

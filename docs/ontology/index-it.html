@@ -413,7 +413,7 @@
       },
       {
         "@language": "it",
-        "@value": "Due file sono i punti d'ingresso: rtfo-struttura.owl (solo la struttura: classi, proprietà, assiomi, vocabolari, modulo dell'apparato, con CIDOC CRM e LRMoo inclusi) e rtfo-completo.ttl (la struttura e tutto il popolamento: dati, apparato, menzioni e inferenze delle regole R0–R7)."
+        "@value": "Due file sono i punti d'ingresso: rtfo-struttura.owl (solo la struttura: classi, proprietà, assiomi, vocabolari, modulo dell'apparato, con CIDOC CRM e LRMoo inclusi) e rtfo-completo.ttl (la struttura e tutto il popolamento: dati, apparato, menzioni e collegamenti dedotti)."
       },
       {
         "@language": "it",
@@ -548,7 +548,7 @@
             <dd>
               <ul class="pylodelitlist">
                 <li><p>Ontologia per la genesi delle opere letterarie: avantesto testuale e biografico, operazioni genetiche, trasposizione dal reale al finzionale, attribuzioni firmate (factoid). Estende CIDOC CRM 7.1.3 e LRMoo 1.1.1, usa la Critical Apparatus Ontology (Giovannetti 2019) per l'apparato genetico ed è allineata, in moduli separati, a RiC-O 1.1, PROV-O e GENO. Caso di studio: Cesare Pavese, La luna e i falò (1950).</p></li>
-                <li><p>Due file sono i punti d'ingresso: rtfo-struttura.owl (solo la struttura: classi, proprietà, assiomi, vocabolari, modulo dell'apparato, con CIDOC CRM e LRMoo inclusi) e rtfo-completo.ttl (la struttura e tutto il popolamento: dati, apparato, menzioni e inferenze delle regole R0–R7).</p></li>
+                <li><p>Due file sono i punti d'ingresso: rtfo-struttura.owl (solo la struttura: classi, proprietà, assiomi, vocabolari, modulo dell'apparato, con CIDOC CRM e LRMoo inclusi) e rtfo-completo.ttl (la struttura e tutto il popolamento: dati, apparato, menzioni e collegamenti dedotti).</p></li>
                 <li><p>Gli identificativi dei termini (https://w3id.org/rtfo/ontology#…) restano stabili fra le versioni; ogni versione ha un proprio versionIRI (https://w3id.org/rtfo/ontology/<versione>).</p></li>
               </ul>
             </dd>
@@ -2032,7 +2032,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="n3a7d3e06da2649da9b87b9cf2fba74e7b15">n3a7d3e06da2649da9b87b9cf2fba74e7b15</a>
+                              <a href="n0ae72b56a1b0418293a0162acc0d6f61b15">n0ae72b56a1b0418293a0162acc0d6f61b15</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -2087,7 +2087,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo fra espressioni e la regola R1c rtfo:isGeneticPartOf fra opere.</p></td>
+              <td><p>Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena si ricavano rtfo:evolvesTo fra espressioni e rtfo:isGeneticPartOf fra opere.</p></td>
             </tr>
             <tr>
               <th>
@@ -2117,7 +2117,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="n3a7d3e06da2649da9b87b9cf2fba74e7b20">n3a7d3e06da2649da9b87b9cf2fba74e7b20</a>
+                              <a href="n0ae72b56a1b0418293a0162acc0d6f61b20">n0ae72b56a1b0418293a0162acc0d6f61b20</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -2136,7 +2136,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="n3a7d3e06da2649da9b87b9cf2fba74e7b24">n3a7d3e06da2649da9b87b9cf2fba74e7b24</a>
+                              <a href="n0ae72b56a1b0418293a0162acc0d6f61b24">n0ae72b56a1b0418293a0162acc0d6f61b24</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -2416,7 +2416,7 @@
                       <span class="cardinality">only</span>
                       <span>
                         <span>
-                          <a href="n3a7d3e06da2649da9b87b9cf2fba74e7b61">n3a7d3e06da2649da9b87b9cf2fba74e7b61</a>
+                          <a href="n0ae72b56a1b0418293a0162acc0d6f61b61">n0ae72b56a1b0418293a0162acc0d6f61b61</a>
                           <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                         </span>
                       </span>
@@ -3696,7 +3696,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="n3a7d3e06da2649da9b87b9cf2fba74e7b30">n3a7d3e06da2649da9b87b9cf2fba74e7b30</a>
+                              <a href="n0ae72b56a1b0418293a0162acc0d6f61b30">n0ae72b56a1b0418293a0162acc0d6f61b30</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -3715,7 +3715,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="n3a7d3e06da2649da9b87b9cf2fba74e7b34">n3a7d3e06da2649da9b87b9cf2fba74e7b34</a>
+                              <a href="n0ae72b56a1b0418293a0162acc0d6f61b34">n0ae72b56a1b0418293a0162acc0d6f61b34</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -4923,7 +4923,7 @@
                       <span class="cardinality">some</span>
                       <span>
                         <span>
-                          <a href="n3a7d3e06da2649da9b87b9cf2fba74e7b42">n3a7d3e06da2649da9b87b9cf2fba74e7b42</a>
+                          <a href="n0ae72b56a1b0418293a0162acc0d6f61b42">n0ae72b56a1b0418293a0162acc0d6f61b42</a>
                           <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                         </span>
                       </span>
@@ -5599,7 +5599,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="n3a7d3e06da2649da9b87b9cf2fba74e7b46">n3a7d3e06da2649da9b87b9cf2fba74e7b46</a>
+                              <a href="n0ae72b56a1b0418293a0162acc0d6f61b46">n0ae72b56a1b0418293a0162acc0d6f61b46</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -5836,7 +5836,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="n3a7d3e06da2649da9b87b9cf2fba74e7b53">n3a7d3e06da2649da9b87b9cf2fba74e7b53</a>
+                              <a href="n0ae72b56a1b0418293a0162acc0d6f61b53">n0ae72b56a1b0418293a0162acc0d6f61b53</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -6658,7 +6658,7 @@
                           <span class="cardinality">only</span>
                           <span>
                             <span>
-                              <a href="n3a7d3e06da2649da9b87b9cf2fba74e7b69">n3a7d3e06da2649da9b87b9cf2fba74e7b69</a>
+                              <a href="n0ae72b56a1b0418293a0162acc0d6f61b69">n0ae72b56a1b0418293a0162acc0d6f61b69</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -7098,7 +7098,7 @@
               <th>
                 <a class="hover_property" href="http://www.w3.org/2004/02/skos/core#scopeNote" title="A note that helps to clarify the meaning and/or the use of a concept. Defined in SKOS Vocabulary">Scope Note</a>
               </th>
-              <td><p>Usata per le operazioni genetiche (la regola R0 scrive anche crm:P14_carried_out_by); le attribuzioni usano direttamente crm:P14_carried_out_by.</p></td>
+              <td><p>Usata per le operazioni genetiche; le attribuzioni usano direttamente crm:P14_carried_out_by.</p></td>
             </tr>
             <tr>
               <th>
@@ -8709,7 +8709,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata dalla regola R1c solo dalle derivazioni firmate da Giuseppe Arena.</p></td>
+              <td><p>L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata solo dalle derivazioni firmate da Giuseppe Arena.</p></td>
             </tr>
             <tr>
               <th>
@@ -8822,7 +8822,7 @@
               </th>
               <td>
                 <ul class="pylodelitlist">
-                  <li><p>La stesura di un'espressione (F28) ha seguito un piano (scaletta, elenco di personaggi) senza che il testo del piano vi passasse. Un piano può essere eseguito in parte o non esserlo affatto, come ammette crm:P15_was_influenced_by; un passaggio di testo è invece una derivazione (lrmoo:R76_is_derivative_of). Ricavata dalla regola R1b dalle attribuzioni di guida firmate da Giuseppe Arena.</p></li>
+                  <li><p>La stesura di un'espressione (F28) ha seguito un piano (scaletta, elenco di personaggi) senza che il testo del piano vi passasse. Un piano può essere eseguito in parte o non esserlo affatto, come ammette crm:P15_was_influenced_by; un passaggio di testo è invece una derivazione (lrmoo:R76_is_derivative_of). Ricavata dalle attribuzioni di guida firmate da Giuseppe Arena.</p></li>
                   <li><p>La stesura di un'espressione (F28) ha seguito un piano senza che il testo del piano vi passasse.</p></li>
                 </ul>
               </td>
@@ -10382,7 +10382,7 @@
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Vero per un'attribuzione che la regola R7 porta in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso.</p></td>
+              <td><p>Vero per un'attribuzione portata in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso.</p></td>
             </tr>
             <tr>
               <th>

@@ -1739,13 +1739,13 @@ rtfo:inStage a owl:ObjectProperty ;
 rtfo:inferredByPersistence a owl:DatatypeProperty ;
     rdfs:label "inferred by persistence"@en,
         "ricavata per persistenza"@it ;
-    rdfs:comment "True for an attribution that rule R7 carries into a later genetic stage because no recorded operation changes it there (inertia); the attribution it comes from is given with prov:wasDerivedFrom and the stage with rtfo:inStage. Defeasible, closed-world inference."@en,
-        "Vero per un'attribuzione che la regola R7 porta in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso."@it ;
+    rdfs:comment "True for an attribution carried into a later genetic stage because no recorded operation changes it there (inertia); the attribution it comes from is given with prov:wasDerivedFrom and the stage with rtfo:inStage. Defeasible, closed-world inference."@en,
+        "Vero per un'attribuzione portata in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso."@it ;
     rdfs:domain crm:E13_Attribute_Assignment ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range xsd:boolean ;
-    skos:definition "True for an attribution that rule R7 carries into a later genetic stage because no recorded operation changes it there (inertia); the attribution it comes from is given with prov:wasDerivedFrom and the stage with rtfo:inStage. Defeasible, closed-world inference."@en,
-        "Vero per un'attribuzione che la regola R7 porta in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso."@it .
+    skos:definition "True for an attribution carried into a later genetic stage because no recorded operation changes it there (inertia); the attribution it comes from is given with prov:wasDerivedFrom and the stage with rtfo:inStage. Defeasible, closed-world inference."@en,
+        "Vero per un'attribuzione portata in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso."@it .
 
 rtfo:inferredExSilentio a owl:DatatypeProperty ;
     rdfs:label "inferred ex silentio"@en,
@@ -1771,8 +1771,8 @@ rtfo:isAuthorOf a owl:ObjectProperty ;
 rtfo:isGuidedBy a owl:ObjectProperty ;
     rdfs:label "is guided by"@en,
         "è guidata da"@it ;
-    rdfs:comment "The writing of an expression (F28) followed a plan (chapter plan, list of characters) without the text of the plan passing into it. A plan may be carried out in part or not at all, as crm:P15_was_influenced_by allows; a textual passage is a derivation (lrmoo:R76_is_derivative_of). Derived by rule R1b from the guidance assignments signed by Giuseppe Arena."@en,
-        "La stesura di un'espressione (F28) ha seguito un piano (scaletta, elenco di personaggi) senza che il testo del piano vi passasse. Un piano può essere eseguito in parte o non esserlo affatto, come ammette crm:P15_was_influenced_by; un passaggio di testo è invece una derivazione (lrmoo:R76_is_derivative_of). Ricavata dalla regola R1b dalle attribuzioni di guida firmate da Giuseppe Arena."@it ;
+    rdfs:comment "The writing of an expression (F28) followed a plan (chapter plan, list of characters) without the text of the plan passing into it. A plan may be carried out in part or not at all, as crm:P15_was_influenced_by allows; a textual passage is a derivation (lrmoo:R76_is_derivative_of). Derived from the guidance assignments signed by Giuseppe Arena."@en,
+        "La stesura di un'espressione (F28) ha seguito un piano (scaletta, elenco di personaggi) senza che il testo del piano vi passasse. Un piano può essere eseguito in parte o non esserlo affatto, come ammette crm:P15_was_influenced_by; un passaggio di testo è invece una derivazione (lrmoo:R76_is_derivative_of). Ricavata dalle attribuzioni di guida firmate da Giuseppe Arena."@it ;
     rdfs:domain lrmoo:F28_Expression_Creation ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range crm:E29_Design_or_Procedure ;
@@ -2153,8 +2153,8 @@ rtfo:DatingAssignment a owl:Class ;
 rtfo:DerivationAssignment a owl:Class ;
     rdfs:label "Derivation assignment"@en,
         "Attribuzione di derivazione"@it ;
-    rdfs:comment "States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena rule R1 generates rtfo:evolvesTo between expressions and rule R1c rtfo:isGeneticPartOf between works."@en,
-        "Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo fra espressioni e la regola R1c rtfo:isGeneticPartOf fra opere."@it ;
+    rdfs:comment "States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena are derived rtfo:evolvesTo between expressions and rtfo:isGeneticPartOf between works."@en,
+        "Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena si ricavano rtfo:evolvesTo fra espressioni e rtfo:isGeneticPartOf fra opere."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom [ a owl:Class ;
@@ -2166,8 +2166,8 @@ rtfo:DerivationAssignment a owl:Class ;
             owl:onProperty rtfo:hasSubject ],
         prov:Activity,
         rtfo:Attribution ;
-    skos:definition "States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena rule R1 generates rtfo:evolvesTo between expressions and rule R1c rtfo:isGeneticPartOf between works."@en,
-        "Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo fra espressioni e la regola R1c rtfo:isGeneticPartOf fra opere."@it .
+    skos:definition "States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena are derived rtfo:evolvesTo between expressions and rtfo:isGeneticPartOf between works."@en,
+        "Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena si ricavano rtfo:evolvesTo fra espressioni e rtfo:isGeneticPartOf fra opere."@it .
 
 rtfo:FictionalEntityCreation a owl:Class ;
     rdfs:label "Fictional entity creation"@en,
@@ -2545,14 +2545,14 @@ rtfo:isFictionalAnalogOf a owl:AsymmetricProperty,
 rtfo:isGeneticPartOf a owl:ObjectProperty ;
     rdfs:label "is genetic part of"@en,
         "è parte genetica di"@it ;
-    rdfs:comment "The finished work derives from the genetic work (inverse of lrmoo:R2_is_derivative_of). Derived by rule R1c only from the derivations signed by Giuseppe Arena."@en,
-        "L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata dalla regola R1c solo dalle derivazioni firmate da Giuseppe Arena."@it ;
+    rdfs:comment "The finished work derives from the genetic work (inverse of lrmoo:R2_is_derivative_of). Derived only from the derivations signed by Giuseppe Arena."@en,
+        "L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata solo dalle derivazioni firmate da Giuseppe Arena."@it ;
     rdfs:domain rtfo:GeneticWork ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range lrmoo:F1_Work ;
     rdfs:subPropertyOf lrmoo:R2i_has_derivative ;
-    skos:definition "The finished work derives from the genetic work (inverse of lrmoo:R2_is_derivative_of). Derived by rule R1c only from the derivations signed by Giuseppe Arena."@en,
-        "L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata dalla regola R1c solo dalle derivazioni firmate da Giuseppe Arena."@it .
+    skos:definition "The finished work derives from the genetic work (inverse of lrmoo:R2_is_derivative_of). Derived only from the derivations signed by Giuseppe Arena."@en,
+        "L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata solo dalle derivazioni firmate da Giuseppe Arena."@it .
 
 rtfo:isGeneticWorkOf a owl:ObjectProperty ;
     rdfs:label "is realised in genetic expression"@en,
@@ -2916,8 +2916,8 @@ rtfo:carriedOutBy a owl:ObjectProperty ;
         prov:wasAssociatedWith ;
     skos:definition "Real agent (author, witness, scholar, software) who carries out the activity or signs the attribution."@en,
         "Agente reale (autore, testimone, studioso, software) che compie l'attività o firma l'attribuzione."@it ;
-    skos:scopeNote "Used for genetic operations (rule R0 also writes crm:P14_carried_out_by); attributions use crm:P14_carried_out_by directly."@en,
-        "Usata per le operazioni genetiche (la regola R0 scrive anche crm:P14_carried_out_by); le attribuzioni usano direttamente crm:P14_carried_out_by."@it .
+    skos:scopeNote "Used for genetic operations; attributions use crm:P14_carried_out_by directly."@en,
+        "Usata per le operazioni genetiche; le attribuzioni usano direttamente crm:P14_carried_out_by."@it .
 
 rtfo:isInspiredBy a owl:ObjectProperty ;
     rdfs:label "is inspired by"@en,
@@ -3457,8 +3457,8 @@ crm:E55_Type a owl:Class .
     vann:preferredNamespacePrefix "rtfo" ;
     vann:preferredNamespaceUri "https://w3id.org/rtfo/ontology#" ;
     rdfs:comment "Term identifiers (https://w3id.org/rtfo/ontology#…) are stable across versions; each version has its own versionIRI (https://w3id.org/rtfo/ontology/<version>)."@en,
-        "Two files are the entry points: rtfo-struttura.owl (the structure only: classes, properties, axioms, vocabularies, apparatus module, with CIDOC CRM and LRMoo included) and rtfo-completo.ttl (the structure and all the population: data, apparatus, mentions and the inferences of rules R0–R7)."@en,
-        "Due file sono i punti d'ingresso: rtfo-struttura.owl (solo la struttura: classi, proprietà, assiomi, vocabolari, modulo dell'apparato, con CIDOC CRM e LRMoo inclusi) e rtfo-completo.ttl (la struttura e tutto il popolamento: dati, apparato, menzioni e inferenze delle regole R0–R7)."@it,
+        "Two files are the entry points: rtfo-struttura.owl (the structure only: classes, properties, axioms, vocabularies, apparatus module, with CIDOC CRM and LRMoo included) and rtfo-completo.ttl (the structure and all the population: data, apparatus, mentions and the derived links)."@en,
+        "Due file sono i punti d'ingresso: rtfo-struttura.owl (solo la struttura: classi, proprietà, assiomi, vocabolari, modulo dell'apparato, con CIDOC CRM e LRMoo inclusi) e rtfo-completo.ttl (la struttura e tutto il popolamento: dati, apparato, menzioni e collegamenti dedotti)."@it,
         "Gli identificativi dei termini (https://w3id.org/rtfo/ontology#…) restano stabili fra le versioni; ogni versione ha un proprio versionIRI (https://w3id.org/rtfo/ontology/<versione>)."@it ;
     rdfs:seeAlso <https://github.com/giu-arena/RTFO> ;
     owl:imports lrmoo:,

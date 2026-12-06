@@ -2810,8 +2810,8 @@ d:DS_r64_Valino a owl:NamedIndividual,
 
 d:ER_Ascent_agent_Nuto a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the final ascent to Santa's place — has agent — Nuto [source: passage «guardava le stoppie, le vigne vuote,…]"@en,
-        "l'ascesa finale verso il luogo di Santa — ha come agente — Nuto [fonte: passo «guardava le stoppie, le vigne vuote, i…]"@it ;
+    rdfs:label "the final ascent to Santa's place — has agent — Nuto"@en,
+        "l'ascesa finale verso il luogo di Santa — ha come agente — Nuto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Ascent_fictional ;
     crm:P141_assigned d:Nuto_fictional ;
@@ -2827,8 +2827,8 @@ d:ER_Ascent_agent_Nuto a owl:NamedIndividual,
 
 d:ER_Ascent_participant_Anguilla a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the final ascent to Santa's place — has participant — Anguilla [source: passage «guardava le stoppie, le vigne vuote,…]"@en,
-        "l'ascesa finale verso il luogo di Santa — ha come partecipante — Anguilla [fonte: passo «guardava le stoppie, le vigne vuote, i…]"@it ;
+    rdfs:label "the final ascent to Santa's place — has participant — Anguilla"@en,
+        "l'ascesa finale verso il luogo di Santa — ha come partecipante — Anguilla"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Ascent_fictional ;
     crm:P141_assigned d:Anguilla_fictional ;
@@ -2844,8 +2844,8 @@ d:ER_Ascent_participant_Anguilla a owl:NamedIndividual,
 
 d:ER_Ascent_place_Gaminella a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the final ascent to Santa's place — takes place at — Gaminella (in the novel) [source: passage «guardava le stoppie, le vigne vuote,…]"@en,
-        "l'ascesa finale verso il luogo di Santa — avviene a — Gaminella (nel romanzo) [fonte: passo «guardava le stoppie, le vigne vuote, i…]"@it ;
+    rdfs:label "the final ascent to Santa's place — takes place at — Gaminella (in the novel)"@en,
+        "l'ascesa finale verso il luogo di Santa — avviene a — Gaminella (nel romanzo)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Ascent_fictional ;
     crm:P141_assigned d:Gaminella_fictional ;
@@ -2861,8 +2861,8 @@ d:ER_Ascent_place_Gaminella a owl:NamedIndividual,
 
 d:ER_Bathing_participant_Anguilla a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the discovery of women: Irene in the water — has participant — Anguilla [source: passage «Ma un giorno che Irene era venuta a……]"@en,
-        "la scoperta delle donne: Irene nell'acqua — ha come partecipante — Anguilla [fonte: passo «Ma un giorno che Irene era venuta a…» …]"@it ;
+    rdfs:label "the discovery of women: Irene in the water — has participant — Anguilla"@en,
+        "la scoperta delle donne: Irene nell'acqua — ha come partecipante — Anguilla"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Bathing_fictional ;
     crm:P141_assigned d:Anguilla_fictional ;
@@ -2878,8 +2878,8 @@ d:ER_Bathing_participant_Anguilla a owl:NamedIndividual,
 
 d:ER_Bathing_participant_Santina a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the discovery of women: Irene in the water — has participant — Santa (Santina), sor Matteo's youngest daughter [source: passage «Ma un giorno che Irene era venuta a……]"@en,
-        "la scoperta delle donne: Irene nell'acqua — ha come partecipante — Santa (Santina), la figlia minore del sor Matteo [fonte: passo «Ma un giorno che Irene era venuta a…» …]"@it ;
+    rdfs:label "the discovery of women: Irene in the water — has participant — Santa (Santina), sor Matteo's youngest daughter"@en,
+        "la scoperta delle donne: Irene nell'acqua — ha come partecipante — Santa (Santina), la figlia minore del sor Matteo"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Bathing_fictional ;
     crm:P141_assigned d:Santina_fictional ;
@@ -2895,8 +2895,8 @@ d:ER_Bathing_participant_Santina a owl:NamedIndividual,
 
 d:ER_Bathing_place_Belbo a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the discovery of women: Irene in the water — takes place at — the Belbo [source: passage «Ma un giorno che Irene era venuta a……]"@en,
-        "la scoperta delle donne: Irene nell'acqua — avviene a — il Belbo [fonte: passo «Ma un giorno che Irene era venuta a…» …]"@it ;
+    rdfs:label "the discovery of women: Irene in the water — takes place at — the Belbo"@en,
+        "la scoperta delle donne: Irene nell'acqua — avviene a — il Belbo"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Bathing_fictional ;
     crm:P141_assigned d:Belbo_fictional ;
@@ -2912,8 +2912,8 @@ d:ER_Bathing_place_Belbo a owl:NamedIndividual,
 
 d:ER_CintoMagic_participant_Anguilla a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Cinto and childhood magic (bonfires, woods) — has participant — Anguilla [source: passage «Tuo padre l’ha fatto il falò? Ci sar…]"@en,
-        "Cinto e la magia infantile (i falò, i boschi) — ha come partecipante — Anguilla [fonte: passo «Tuo padre l’ha fatto il falò? Ci sareb…]"@it ;
+    rdfs:label "Cinto and childhood magic (bonfires, woods) — has participant — Anguilla"@en,
+        "Cinto e la magia infantile (i falò, i boschi) — ha come partecipante — Anguilla"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:CintoMagic_fictional ;
     crm:P141_assigned d:Anguilla_fictional ;
@@ -2929,8 +2929,8 @@ d:ER_CintoMagic_participant_Anguilla a owl:NamedIndividual,
 
 d:ER_CintoMagic_participant_Cinto a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Cinto and childhood magic (bonfires, woods) — has participant — Cinto [source: passage «Tuo padre l’ha fatto il falò? Ci sar…]"@en,
-        "Cinto e la magia infantile (i falò, i boschi) — ha come partecipante — Cinto [fonte: passo «Tuo padre l’ha fatto il falò? Ci sareb…]"@it ;
+    rdfs:label "Cinto and childhood magic (bonfires, woods) — has participant — Cinto"@en,
+        "Cinto e la magia infantile (i falò, i boschi) — ha come partecipante — Cinto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:CintoMagic_fictional ;
     crm:P141_assigned d:Cinto_fictional ;
@@ -2946,8 +2946,8 @@ d:ER_CintoMagic_participant_Cinto a owl:NamedIndividual,
 
 d:ER_CintoMagic_place_Gaminella a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Cinto and childhood magic (bonfires, woods) — takes place at — Gaminella (in the novel) [source: passage «Cos’avrei dato per vedere ancora il …]"@en,
-        "Cinto e la magia infantile (i falò, i boschi) — avviene a — Gaminella (nel romanzo) [fonte: passo «Cos’avrei dato per vedere ancora il mo…]"@it ;
+    rdfs:label "Cinto and childhood magic (bonfires, woods) — takes place at — Gaminella (in the novel)"@en,
+        "Cinto e la magia infantile (i falò, i boschi) — avviene a — Gaminella (nel romanzo)"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:CintoMagic_fictional ;
     crm:P141_assigned d:Gaminella_fictional ;
@@ -2963,8 +2963,8 @@ d:ER_CintoMagic_place_Gaminella a owl:NamedIndividual,
 
 d:ER_CourtshipArturo_agent_Arturo a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Arturo courts one of the sisters — has agent — Arturo [source: passage «Arturo fece subito la corte a Irene;…]"@en,
-        "Arturo fa la corte a una delle sorelle — ha come agente — Arturo [fonte: passo «Arturo fece subito la corte a Irene; S…]"@it ;
+    rdfs:label "Arturo courts one of the sisters — has agent — Arturo"@en,
+        "Arturo fa la corte a una delle sorelle — ha come agente — Arturo"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:CourtshipArturo_fictional ;
     crm:P141_assigned d:Arturo_fictional ;
@@ -2980,8 +2980,8 @@ d:ER_CourtshipArturo_agent_Arturo a owl:NamedIndividual,
 
 d:ER_CourtshipArturo_place_Mora a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Arturo courts one of the sisters — takes place at — the Mora [source: passage «Arturo fece subito la corte a Irene;…]"@en,
-        "Arturo fa la corte a una delle sorelle — avviene a — la Mora [fonte: passo «Arturo fece subito la corte a Irene; S…]"@it ;
+    rdfs:label "Arturo courts one of the sisters — takes place at — the Mora"@en,
+        "Arturo fa la corte a una delle sorelle — avviene a — la Mora"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:CourtshipArturo_fictional ;
     crm:P141_assigned d:Mora_fictional ;
@@ -2997,8 +2997,8 @@ d:ER_CourtshipArturo_place_Mora a owl:NamedIndividual,
 
 d:ER_Courtship_Irene_final__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Arturo courts one of the sisters — has participant — Irene (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "Arturo fa la corte a una delle sorelle — ha come partecipante — Irene (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "Arturo courts one of the sisters — has participant — Irene (inherited)"@en,
+        "Arturo fa la corte a una delle sorelle — ha come partecipante — Irene (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_Courtship_Irene_final ;
@@ -3012,8 +3012,8 @@ d:ER_Courtship_Irene_final__E_Edition1950a a owl:NamedIndividual,
 
 d:ER_Courtship_Irene_final__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Arturo courts one of the sisters — has participant — Irene (Typescript dA (FE 16), inherited by persistence)"@en,
-        "Arturo fa la corte a una delle sorelle — ha come partecipante — Irene (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    rdfs:label "Arturo courts one of the sisters — has participant — Irene (inherited)"@en,
+        "Arturo fa la corte a una delle sorelle — ha come partecipante — Irene (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_Courtship_Irene_final ;
@@ -3046,8 +3046,8 @@ d:ER_DV_Angiolina a owl:NamedIndividual,
 
 d:ER_Departure_agent_Anguilla a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the narrator's departure and farewell to Nuto — has agent — Anguilla [source: passage «Allora te ne vai. Non ritorni per la…]"@en,
-        "la partenza del narratore e il congedo da Nuto — ha come agente — Anguilla [fonte: passo «Allora te ne vai. Non ritorni per la…»…]"@it ;
+    rdfs:label "the narrator's departure and farewell to Nuto — has agent — Anguilla"@en,
+        "la partenza del narratore e il congedo da Nuto — ha come agente — Anguilla"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Departure_fictional ;
     crm:P141_assigned d:Anguilla_fictional ;
@@ -3063,8 +3063,8 @@ d:ER_Departure_agent_Anguilla a owl:NamedIndividual,
 
 d:ER_Departure_participant_Nuto a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the narrator's departure and farewell to Nuto — has participant — Nuto [source: passage «Allora te ne vai. Non ritorni per la…]"@en,
-        "la partenza del narratore e il congedo da Nuto — ha come partecipante — Nuto [fonte: passo «Allora te ne vai. Non ritorni per la…»…]"@it ;
+    rdfs:label "the narrator's departure and farewell to Nuto — has participant — Nuto"@en,
+        "la partenza del narratore e il congedo da Nuto — ha come partecipante — Nuto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Departure_fictional ;
     crm:P141_assigned d:Nuto_fictional ;
@@ -3080,8 +3080,8 @@ d:ER_Departure_participant_Nuto a owl:NamedIndividual,
 
 d:ER_Departure_place_Salto a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the narrator's departure and farewell to Nuto — takes place at — the Salto [source: passage «La moglie di Nuto protestò ch’erano …]"@en,
-        "la partenza del narratore e il congedo da Nuto — avviene a — il Salto [fonte: passo «La moglie di Nuto protestò ch’erano gi…]"@it ;
+    rdfs:label "the narrator's departure and farewell to Nuto — takes place at — the Salto"@en,
+        "la partenza del narratore e il congedo da Nuto — avviene a — il Salto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Departure_fictional ;
     crm:P141_assigned d:Salto_fictional ;
@@ -3097,8 +3097,8 @@ d:ER_Departure_place_Salto a owl:NamedIndividual,
 
 d:ER_Discovery_victim_dA__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) [source: app_XII_35] (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) [fonte: Apparato, cap. XII] (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) (inherited)"@en,
+        "la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_Discovery_victim_dA ;
@@ -3111,8 +3111,8 @@ d:ER_Discovery_victim_dA__E_Edition1950a a owl:NamedIndividual,
 
 d:ER_FateOfSantaBody_participant_Nuto a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — has participant — Nuto [source: passage «Ci pensò Baracca. Fece tagliare tant…]"@en,
-        "la sorte del corpo della donna uccisa (Santa) — ha come partecipante — Nuto [fonte: passo «Ci pensò Baracca. Fece tagliare tanto …]"@it ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has participant — Nuto"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come partecipante — Nuto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
     crm:P141_assigned d:Nuto_fictional ;
@@ -3128,8 +3128,8 @@ d:ER_FateOfSantaBody_participant_Nuto a owl:NamedIndividual,
 
 d:ER_FateOfSantaBody_place_Gaminella a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — takes place at — Gaminella (in the novel) [source: passage «Guardai il muro rotto, nero, della c…]"@en,
-        "la sorte del corpo della donna uccisa (Santa) — avviene a — Gaminella (nel romanzo) [fonte: passo «Guardai il muro rotto, nero, della cas…]"@it ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — takes place at — Gaminella (in the novel)"@en,
+        "la sorte del corpo della donna uccisa (Santa) — avviene a — Gaminella (nel romanzo)"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
     crm:P141_assigned d:Gaminella_fictional ;
@@ -3177,8 +3177,8 @@ d:ER_FestaBC_real_place a owl:NamedIndividual,
 
 d:ER_FestaLontana_A__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — has participant — the Serafina (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — ha come partecipante — la Serafina (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — has participant — the Serafina (inherited)"@en,
+        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — ha come partecipante — la Serafina (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_FestaLontana_A ;
@@ -3191,8 +3191,8 @@ d:ER_FestaLontana_A__E_Edition1950a a owl:NamedIndividual,
 
 d:ER_FestaLontana_A__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — has participant — the Serafina (Typescript dA (FE 16), inherited by persistence)"@en,
-        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — ha come partecipante — la Serafina (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — has participant — the Serafina (inherited)"@en,
+        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — ha come partecipante — la Serafina (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_FestaLontana_A ;
@@ -3205,8 +3205,8 @@ d:ER_FestaLontana_A__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
 
 d:ER_FestaLontana_participant_Anguilla a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — has participant — Anguilla [source: passage «quel pomeriggio d’agosto che tutti e…]"@en,
-        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — ha come partecipante — Anguilla [fonte: passo «quel pomeriggio d’agosto che tutti era…]"@it ;
+    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — has participant — Anguilla"@en,
+        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — ha come partecipante — Anguilla"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaLontana_fictional ;
     crm:P141_assigned d:Anguilla_fictional ;
@@ -3222,8 +3222,8 @@ d:ER_FestaLontana_participant_Anguilla a owl:NamedIndividual,
 
 d:ER_FestaLontana_place_Canelli a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — takes place at — Canelli (in the novel) [source: passage «quel pomeriggio d’agosto che tutti e…]"@en,
-        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — avviene a — Canelli (nel romanzo) [fonte: passo «quel pomeriggio d’agosto che tutti era…]"@it ;
+    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — takes place at — Canelli (in the novel)"@en,
+        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — avviene a — Canelli (nel romanzo)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaLontana_fictional ;
     crm:P141_assigned d:Canelli_fictional ;
@@ -3239,8 +3239,8 @@ d:ER_FestaLontana_place_Canelli a owl:NamedIndividual,
 
 d:ER_Festa_Silvia a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the feast of the Buon Consiglio — has participant — Silvia [source: passage «Silvia mi guardò dalla testa ai pie…]"@en,
-        "la festa del Buon Consiglio — ha come partecipante — Silvia [fonte: passo «Silvia mi guardò dalla testa ai piedi…]"@it ;
+    rdfs:label "the feast of the Buon Consiglio — has participant — Silvia"@en,
+        "la festa del Buon Consiglio — ha come partecipante — Silvia"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaBuonConsiglio_fictional ;
     crm:P141_assigned d:Silvia_fictional ;
@@ -3296,8 +3296,8 @@ d:ER_Hearing_agent a owl:NamedIndividual,
 
 d:ER_Hearing_place_final__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the narrator hears of Nuto the musician — takes place at — Oakland (California) (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "il narratore sente parlare di Nuto musicante — si svolge a — Oakland (California) (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "the narrator hears of Nuto the musician — takes place at — Oakland (California) (inherited)"@en,
+        "il narratore sente parlare di Nuto musicante — si svolge a — Oakland (California) (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_Hearing_place_final ;
@@ -3313,8 +3313,8 @@ d:ER_Hearing_place_final__E_Edition1950a a owl:NamedIndividual,
 
 d:ER_Hearing_place_final__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the narrator hears of Nuto the musician — takes place at — Oakland (California) (Typescript dA (FE 16), inherited by persistence)"@en,
-        "il narratore sente parlare di Nuto musicante — si svolge a — Oakland (California) (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    rdfs:label "the narrator hears of Nuto the musician — takes place at — Oakland (California) (inherited)"@en,
+        "il narratore sente parlare di Nuto musicante — si svolge a — Oakland (California) (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_Hearing_place_final ;
@@ -3330,8 +3330,8 @@ d:ER_Hearing_place_final__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
 
 d:ER_IreneArturo_participant_Arturo a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the story of Irene and Arturo — has participant — Arturo [source: passage «Arturo fece subito la corte a Irene;…]"@en,
-        "la storia di Irene e Arturo — ha come partecipante — Arturo [fonte: passo «Arturo fece subito la corte a Irene; S…]"@it ;
+    rdfs:label "the story of Irene and Arturo — has participant — Arturo"@en,
+        "la storia di Irene e Arturo — ha come partecipante — Arturo"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:IreneArturo_fictional ;
     crm:P141_assigned d:Arturo_fictional ;
@@ -3347,8 +3347,8 @@ d:ER_IreneArturo_participant_Arturo a owl:NamedIndividual,
 
 d:ER_IreneArturo_participant_Irene a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the story of Irene and Arturo — has participant — Irene [source: passage «Arturo fece subito la corte a Irene;…]"@en,
-        "la storia di Irene e Arturo — ha come partecipante — Irene [fonte: passo «Arturo fece subito la corte a Irene; S…]"@it ;
+    rdfs:label "the story of Irene and Arturo — has participant — Irene"@en,
+        "la storia di Irene e Arturo — ha come partecipante — Irene"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:IreneArturo_fictional ;
     crm:P141_assigned d:Irene_fictional ;
@@ -3364,8 +3364,8 @@ d:ER_IreneArturo_participant_Irene a owl:NamedIndividual,
 
 d:ER_IreneArturo_place_Nizza a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the story of Irene and Arturo — takes place at — Nizza (in the novel) [source: passage «L'anno dopo, l’unica volta che venni…]"@en,
-        "la storia di Irene e Arturo — avviene a — Nizza (nel romanzo) [fonte: passo «L'anno dopo, l’unica volta che venni i…]"@it ;
+    rdfs:label "the story of Irene and Arturo — takes place at — Nizza (in the novel)"@en,
+        "la storia di Irene e Arturo — avviene a — Nizza (nel romanzo)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:IreneArturo_fictional ;
     crm:P141_assigned d:Nizza_fictional ;
@@ -3381,8 +3381,8 @@ d:ER_IreneArturo_place_Nizza a owl:NamedIndividual,
 
 d:ER_KnifeRequest_place_AlbergoAngelo a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Cinto comes to the Angelo to fetch the knife — takes place at — the Albergo dell'Angelo [source: passage «Il primo giorno di mercato Cinto ven…]"@en,
-        "Cinto viene all'Angelo a prendere il coltello — avviene a — l'albergo dell'Angelo [fonte: passo «Il primo giorno di mercato Cinto venne…]"@it ;
+    rdfs:label "Cinto comes to the Angelo to fetch the knife — takes place at — the Albergo dell'Angelo"@en,
+        "Cinto viene all'Angelo a prendere il coltello — avviene a — l'albergo dell'Angelo"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:KnifeRequest_fictional ;
     crm:P141_assigned d:AlbergoAngelo_fictional ;
@@ -3447,8 +3447,8 @@ d:ER_Lodging_agent a owl:NamedIndividual,
 
 d:ER_Lodging_place_final__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the narrator lodges at the inn on the village square — takes place at — the Albergo dell'Angelo (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "il narratore alloggia all'albergo sulla piazza del paese — si svolge a — l'albergo dell'Angelo (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "the narrator lodges at the inn on the village square — takes place at — the Albergo dell'Angelo (inherited)"@en,
+        "il narratore alloggia all'albergo sulla piazza del paese — si svolge a — l'albergo dell'Angelo (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_Lodging_place_final ;
@@ -3462,8 +3462,8 @@ d:ER_Lodging_place_final__E_Edition1950a a owl:NamedIndividual,
 
 d:ER_Lodging_place_final__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the narrator lodges at the inn on the village square — takes place at — the Albergo dell'Angelo (Typescript dA (FE 16), inherited by persistence)"@en,
-        "il narratore alloggia all'albergo sulla piazza del paese — si svolge a — l'albergo dell'Angelo (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    rdfs:label "the narrator lodges at the inn on the village square — takes place at — the Albergo dell'Angelo (inherited)"@en,
+        "il narratore alloggia all'albergo sulla piazza del paese — si svolge a — l'albergo dell'Angelo (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_Lodging_place_final ;
@@ -3477,8 +3477,8 @@ d:ER_Lodging_place_final__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
 
 d:ER_MoraPast_participant_Anguilla a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the stories of the Mora, the narrator's adolescence — has participant — Anguilla [source: passage «Così, coi primi freddi, entrai alla …]"@en,
-        "le storie della Mora, l'adolescenza del narratore — ha come partecipante — Anguilla [fonte: passo «Così, coi primi freddi, entrai alla Mo…]"@it ;
+    rdfs:label "the stories of the Mora, the narrator's adolescence — has participant — Anguilla"@en,
+        "le storie della Mora, l'adolescenza del narratore — ha come partecipante — Anguilla"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:MoraPast_fictional ;
     crm:P141_assigned d:Anguilla_fictional ;
@@ -3494,8 +3494,8 @@ d:ER_MoraPast_participant_Anguilla a owl:NamedIndividual,
 
 d:ER_MoraPast_place_Mora a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the stories of the Mora, the narrator's adolescence — takes place at — the Mora [source: passage «Così, coi primi freddi, entrai alla …]"@en,
-        "le storie della Mora, l'adolescenza del narratore — avviene a — la Mora [fonte: passo «Così, coi primi freddi, entrai alla Mo…]"@it ;
+    rdfs:label "the stories of the Mora, the narrator's adolescence — takes place at — the Mora"@en,
+        "le storie della Mora, l'adolescenza del narratore — avviene a — la Mora"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:MoraPast_fictional ;
     crm:P141_assigned d:Mora_fictional ;
@@ -3511,8 +3511,8 @@ d:ER_MoraPast_place_Mora a owl:NamedIndividual,
 
 d:ER_NidoGirls_participant_Irene a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the girls and the Nido — has participant — Irene [source: passage «Irene e Silvia sapevano queste cose,…]"@en,
-        "le ragazze e il Nido — ha come partecipante — Irene [fonte: passo «Irene e Silvia sapevano queste cose, e…]"@it ;
+    rdfs:label "the girls and the Nido — has participant — Irene"@en,
+        "le ragazze e il Nido — ha come partecipante — Irene"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NidoGirls_fictional ;
     crm:P141_assigned d:Irene_fictional ;
@@ -3528,8 +3528,8 @@ d:ER_NidoGirls_participant_Irene a owl:NamedIndividual,
 
 d:ER_NidoGirls_participant_Silvia a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the girls and the Nido — has participant — Silvia [source: passage «Irene e Silvia sapevano queste cose,…]"@en,
-        "le ragazze e il Nido — ha come partecipante — Silvia [fonte: passo «Irene e Silvia sapevano queste cose, e…]"@it ;
+    rdfs:label "the girls and the Nido — has participant — Silvia"@en,
+        "le ragazze e il Nido — ha come partecipante — Silvia"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NidoGirls_fictional ;
     crm:P141_assigned d:Silvia_fictional ;
@@ -3545,8 +3545,8 @@ d:ER_NidoGirls_participant_Silvia a owl:NamedIndividual,
 
 d:ER_NidoGirls_place_Nido a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the girls and the Nido — takes place at — the Nido, the gentry's villa above Canelli [source: passage «Irene e Silvia sapevano queste cose,…]"@en,
-        "le ragazze e il Nido — avviene a — il Nido, la palazzina dei signori sopra Canelli [fonte: passo «Irene e Silvia sapevano queste cose, e…]"@it ;
+    rdfs:label "the girls and the Nido — takes place at — the Nido, the gentry's villa above Canelli"@en,
+        "le ragazze e il Nido — avviene a — il Nido, la palazzina dei signori sopra Canelli"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NidoGirls_fictional ;
     crm:P141_assigned d:Nido_fictional ;
@@ -3562,8 +3562,8 @@ d:ER_NidoGirls_place_Nido a owl:NamedIndividual,
 
 d:ER_NutoService_agent_Nuto a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Nuto as a soldier — has agent — Nuto [source: passage «Quell’anno Nuto andò soldato, io ade…]"@en,
-        "Nuto soldato — ha come agente — Nuto [fonte: passo «Quell’anno Nuto andò soldato, io adess…]"@it ;
+    rdfs:label "Nuto as a soldier — has agent — Nuto"@en,
+        "Nuto soldato — ha come agente — Nuto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NutoService_fictional ;
     crm:P141_assigned d:Nuto_fictional ;
@@ -3579,8 +3579,8 @@ d:ER_NutoService_agent_Nuto a owl:NamedIndividual,
 
 d:ER_OldWomanDeath_place_Nido a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the death of the old lady of the Nido — takes place at — the Nido, the gentry's villa above Canelli [source: passage «In quei giorni venne un’altra notizi…]"@en,
-        "la morte della vecchia del Nido — avviene a — il Nido, la palazzina dei signori sopra Canelli [fonte: passo «In quei giorni venne un’altra notizia:…]"@it ;
+    rdfs:label "the death of the old lady of the Nido — takes place at — the Nido, the gentry's villa above Canelli"@en,
+        "la morte della vecchia del Nido — avviene a — il Nido, la palazzina dei signori sopra Canelli"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:OldWomanDeath_fictional ;
     crm:P141_assigned d:Nido_fictional ;
@@ -3596,8 +3596,8 @@ d:ER_OldWomanDeath_place_Nido a owl:NamedIndividual,
 
 d:ER_PigKilling_participant_Santina a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the pig-killing at the Mora — has participant — Santa (Santina), sor Matteo's youngest daughter [source: passage «ammazzavano il maiale e le donne era…]"@en,
-        "l'uccisione del maiale alla Mora — ha come partecipante — Santa (Santina), la figlia minore del sor Matteo [fonte: passo «ammazzavano il maiale e le donne eran …]"@it ;
+    rdfs:label "the pig-killing at the Mora — has participant — Santa (Santina), sor Matteo's youngest daughter"@en,
+        "l'uccisione del maiale alla Mora — ha come partecipante — Santa (Santina), la figlia minore del sor Matteo"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:PigKilling_fictional ;
     crm:P141_assigned d:Santina_fictional ;
@@ -3613,8 +3613,8 @@ d:ER_PigKilling_participant_Santina a owl:NamedIndividual,
 
 d:ER_PigKilling_place_Mora a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the pig-killing at the Mora — takes place at — the Mora [source: passage «ammazzavano il maiale e le donne era…]"@en,
-        "l'uccisione del maiale alla Mora — avviene a — la Mora [fonte: passo «ammazzavano il maiale e le donne eran …]"@it ;
+    rdfs:label "the pig-killing at the Mora — takes place at — the Mora"@en,
+        "l'uccisione del maiale alla Mora — avviene a — la Mora"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:PigKilling_fictional ;
     crm:P141_assigned d:Mora_fictional ;
@@ -3630,8 +3630,8 @@ d:ER_PigKilling_place_Mora a owl:NamedIndividual,
 
 d:ER_Pig_A__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the pig-killing at the Mora — has participant — sor Matteo (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "l'uccisione del maiale alla Mora — ha come partecipante — il sor Matteo (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "the pig-killing at the Mora — has participant — sor Matteo (inherited)"@en,
+        "l'uccisione del maiale alla Mora — ha come partecipante — il sor Matteo (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_Pig_A ;
@@ -3644,8 +3644,8 @@ d:ER_Pig_A__E_Edition1950a a owl:NamedIndividual,
 
 d:ER_Pig_A__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the pig-killing at the Mora — has participant — sor Matteo (Typescript dA (FE 16), inherited by persistence)"@en,
-        "l'uccisione del maiale alla Mora — ha come partecipante — il sor Matteo (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    rdfs:label "the pig-killing at the Mora — has participant — sor Matteo (inherited)"@en,
+        "l'uccisione del maiale alla Mora — ha come partecipante — il sor Matteo (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_Pig_A ;
@@ -3682,8 +3682,8 @@ d:ER_Resistenza_place a owl:NamedIndividual,
 
 d:ER_SantaStory_place_Gaminella a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the telling of Santa's story — takes place at — Gaminella (in the novel) [source: passage «Guardai il muro rotto, nero, della c…]"@en,
-        "il racconto della storia di Santa — avviene a — Gaminella (nel romanzo) [fonte: passo «Guardai il muro rotto, nero, della cas…]"@it ;
+    rdfs:label "the telling of Santa's story — takes place at — Gaminella (in the novel)"@en,
+        "il racconto della storia di Santa — avviene a — Gaminella (nel romanzo)"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:SantaStory_fictional ;
     crm:P141_assigned d:Gaminella_fictional ;
@@ -3699,8 +3699,8 @@ d:ER_SantaStory_place_Gaminella a owl:NamedIndividual,
 
 d:ER_SantaStory_voice_dA__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the telling of Santa's story — has agent — Anguilla (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "il racconto della storia di Santa — ha come agente — Anguilla (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "the telling of Santa's story — has agent — Anguilla (inherited)"@en,
+        "il racconto della storia di Santa — ha come agente — Anguilla (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_SantaStory_voice_dA ;
@@ -3714,8 +3714,8 @@ d:ER_SantaStory_voice_dA__E_Edition1950a a owl:NamedIndividual,
 
 d:ER_SantaStory_voice_dA__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the telling of Santa's story — has agent — Anguilla (Typescript dA (FE 16), inherited by persistence)"@en,
-        "il racconto della storia di Santa — ha come agente — Anguilla (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    rdfs:label "the telling of Santa's story — has agent — Anguilla (inherited)"@en,
+        "il racconto della storia di Santa — ha come agente — Anguilla (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_SantaStory_voice_dA ;
@@ -3729,8 +3729,8 @@ d:ER_SantaStory_voice_dA__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
 
 d:ER_SeeingMora_agent_Anguilla a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "back to the Mora: the Mora seen in passing — has agent — Anguilla [source: passage «Passai sotto il Salto, passai sotto …]"@en,
-        "il ritorno alla Mora: la Mora vista di passaggio — ha come agente — Anguilla [fonte: passo «Passai sotto il Salto, passai sotto il…]"@it ;
+    rdfs:label "back to the Mora: the Mora seen in passing — has agent — Anguilla"@en,
+        "il ritorno alla Mora: la Mora vista di passaggio — ha come agente — Anguilla"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:SeeingMora_fictional ;
     crm:P141_assigned d:Anguilla_fictional ;
@@ -3746,8 +3746,8 @@ d:ER_SeeingMora_agent_Anguilla a owl:NamedIndividual,
 
 d:ER_SeeingMora_place_Mora a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "back to the Mora: the Mora seen in passing — takes place at — the Mora [source: passage «Passai sotto il Salto, passai sotto …]"@en,
-        "il ritorno alla Mora: la Mora vista di passaggio — avviene a — la Mora [fonte: passo «Passai sotto il Salto, passai sotto il…]"@it ;
+    rdfs:label "back to the Mora: the Mora seen in passing — takes place at — the Mora"@en,
+        "il ritorno alla Mora: la Mora vista di passaggio — avviene a — la Mora"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:SeeingMora_fictional ;
     crm:P141_assigned d:Mora_fictional ;
@@ -3831,8 +3831,8 @@ d:ER_Soggiorni_place a owl:NamedIndividual,
 
 d:ER_TalkContino_final__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "under the magnolia one sister defends the young count («la contessa ci tiene molto…») — has agent — Irene (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "sotto la magnolia una sorella difende il contino («la contessa ci tiene molto…») — ha come agente — Irene (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "under the magnolia one sister defends the young count («la contessa ci tiene molto…») — has agent — Irene (inherited)"@en,
+        "sotto la magnolia una sorella difende il contino («la contessa ci tiene molto…») — ha come agente — Irene (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_TalkContino_final ;
@@ -3846,8 +3846,8 @@ d:ER_TalkContino_final__E_Edition1950a a owl:NamedIndividual,
 
 d:ER_TalkContino_final__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "under the magnolia one sister defends the young count («la contessa ci tiene molto…») — has agent — Irene (Typescript dA (FE 16), inherited by persistence)"@en,
-        "sotto la magnolia una sorella difende il contino («la contessa ci tiene molto…») — ha come agente — Irene (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    rdfs:label "under the magnolia one sister defends the young count («la contessa ci tiene molto…») — has agent — Irene (inherited)"@en,
+        "sotto la magnolia una sorella difende il contino («la contessa ci tiene molto…») — ha come agente — Irene (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_TalkContino_final ;
@@ -3861,8 +3861,8 @@ d:ER_TalkContino_final__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
 
 d:ER_TalkContino_participant_Anguilla a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "under the magnolia one sister defends the young count («la contessa ci tiene molto…») — has participant — Anguilla [source: passage «sentivo Irene e Silvia sedute sotto …]"@en,
-        "sotto la magnolia una sorella difende il contino («la contessa ci tiene molto…») — ha come partecipante — Anguilla [fonte: passo «sentivo Irene e Silvia sedute sotto la…]"@it ;
+    rdfs:label "under the magnolia one sister defends the young count («la contessa ci tiene molto…») — has participant — Anguilla"@en,
+        "sotto la magnolia una sorella difende il contino («la contessa ci tiene molto…») — ha come partecipante — Anguilla"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:TalkContino_fictional ;
     crm:P141_assigned d:Anguilla_fictional ;
@@ -3878,8 +3878,8 @@ d:ER_TalkContino_participant_Anguilla a owl:NamedIndividual,
 
 d:ER_TalkContino_place_Mora a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "under the magnolia one sister defends the young count («la contessa ci tiene molto…») — takes place at — the Mora [source: passage «sentivo Irene e Silvia sedute sotto …]"@en,
-        "sotto la magnolia una sorella difende il contino («la contessa ci tiene molto…») — avviene a — la Mora [fonte: passo «sentivo Irene e Silvia sedute sotto la…]"@it ;
+    rdfs:label "under the magnolia one sister defends the young count («la contessa ci tiene molto…») — takes place at — the Mora"@en,
+        "sotto la magnolia una sorella difende il contino («la contessa ci tiene molto…») — avviene a — la Mora"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:TalkContino_fictional ;
     crm:P141_assigned d:Mora_fictional ;
@@ -3895,8 +3895,8 @@ d:ER_TalkContino_place_Mora a owl:NamedIndividual,
 
 d:ER_ValinoTragedy_place_CasottoGaminella a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Valino's tragedy — takes place at — the cottage at Gaminella [source: passage «Ha bruciato la casa, – ripeteva Cint…]"@en,
-        "la tragedia del Valino — avviene a — il casotto di Gaminella [fonte: passo «Ha bruciato la casa, – ripeteva Cinto.…]"@it ;
+    rdfs:label "Valino's tragedy — takes place at — the cottage at Gaminella"@en,
+        "la tragedia del Valino — avviene a — il casotto di Gaminella"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:ValinoTragedy_fictional ;
     crm:P141_assigned d:CasottoGaminella_fictional ;
@@ -3912,8 +3912,8 @@ d:ER_ValinoTragedy_place_CasottoGaminella a owl:NamedIndividual,
 
 d:ER_ValinoTragedy_victim_SuoceraValino a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the Valino tragedy — has victim — the old woman of the Valino's house [source: passage «Ha bruciato la casa, – ripeteva Cinto…»]"@en,
-        "la tragedia del Valino — ha come vittima — la vecchia di casa del Valino [fonte: passo «Ha bruciato la casa, – ripeteva Cinto…»]"@it ;
+    rdfs:label "the Valino tragedy — has victim — the old woman of the Valino's house"@en,
+        "la tragedia del Valino — ha come vittima — la vecchia di casa del Valino"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:ValinoTragedy_fictional ;
     crm:P141_assigned d:SuoceraValino_fictional ;
@@ -3948,8 +3948,8 @@ d:ER_ValinoViolence_agent a owl:NamedIndividual,
 
 d:ER_Valino_victim_final__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Valino's tragedy — has victim — Rosina, Valino's sister-in-law [source: app_XVI_64 ; passage «Ha bruciato la casa, – ripeteva Cin…] (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "la tragedia del Valino — ha come vittima — Rosina, la cognata del Valino [fonte: Apparato, cap. XVI: il nome Rosina entra nel… ; passo «Ha bruciato la casa, – ripeteva Cinto…] (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "Valino's tragedy — has victim — Rosina, Valino's sister-in-law (inherited)"@en,
+        "la tragedia del Valino — ha come vittima — Rosina, la cognata del Valino (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:ER_Valino_victim_final ;
@@ -3963,8 +3963,8 @@ d:ER_Valino_victim_final__E_Edition1950a a owl:NamedIndividual,
 
 d:EventRelation_3__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the discovery of the corpses on the hill — takes place at — unidentified place (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "la scoperta dei cadaveri sulla collina — avviene a — luogo non identificato (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "the discovery of the corpses on the hill — takes place at — unidentified place (inherited)"@en,
+        "la scoperta dei cadaveri sulla collina — avviene a — luogo non identificato (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:EventRelation_3 ;
@@ -3978,8 +3978,8 @@ d:EventRelation_3__E_Edition1950a a owl:NamedIndividual,
 
 d:EventRelation_3__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the discovery of the corpses on the hill — takes place at — unidentified place (Typescript dA (FE 16), inherited by persistence)"@en,
-        "la scoperta dei cadaveri sulla collina — avviene a — luogo non identificato (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    rdfs:label "the discovery of the corpses on the hill — takes place at — unidentified place (inherited)"@en,
+        "la scoperta dei cadaveri sulla collina — avviene a — luogo non identificato (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:EventRelation_3 ;
@@ -3993,8 +3993,8 @@ d:EventRelation_3__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
 
 d:EventRelation_4__E_Edition1950a a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the discovery of the corpses on the hill — has participant — Moro (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "la scoperta dei cadaveri sulla collina — ha come partecipante — Moro (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "the discovery of the corpses on the hill — has participant — Moro (inherited)"@en,
+        "la scoperta dei cadaveri sulla collina — ha come partecipante — Moro (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:EventRelation_4 ;
@@ -4008,8 +4008,8 @@ d:EventRelation_4__E_Edition1950a a owl:NamedIndividual,
 
 d:EventRelation_4__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the discovery of the corpses on the hill — has participant — Moro (Typescript dA (FE 16), inherited by persistence)"@en,
-        "la scoperta dei cadaveri sulla collina — ha come partecipante — Moro (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    rdfs:label "the discovery of the corpses on the hill — has participant — Moro (inherited)"@en,
+        "la scoperta dei cadaveri sulla collina — ha come partecipante — Moro (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:EventRelation_4 ;
@@ -4946,8 +4946,8 @@ d:HR_Angela_Pistone a owl:NamedIndividual,
 
 d:HR_Figlio_Maurino__E_Edition1950a a owl:NamedIndividual,
         rtfo:HumanRelation ;
-    rdfs:label "the foundling taken in (ch. VII) — is related to — the Maurino (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "il figlio bastardo raccolto (cap. VII) — è parente di — il Maurino (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "the foundling taken in (ch. VII) — is related to — the Maurino (inherited)"@en,
+        "il figlio bastardo raccolto (cap. VII) — è parente di — il Maurino (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:HR_Figlio_Maurino ;
@@ -5032,8 +5032,8 @@ d:HistoricalDocument_DBbio_r68 a owl:NamedIndividual,
 
 d:IR_287_W_CasaCollina a owl:NamedIndividual,
         rtfo:IntertextualRelation ;
-    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — La casa in collina (1948) [source: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@en,
-        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — La casa in collina (1948) [fonte: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@it ;
+    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — La casa in collina (1948)"@en,
+        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — La casa in collina (1948)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:LR_287_opere ;
     crm:P141_assigned d:W_CasaCollina ;
@@ -5048,8 +5048,8 @@ d:IR_287_W_CasaCollina a owl:NamedIndividual,
 
 d:IR_287_W_DiavoloColline a owl:NamedIndividual,
         rtfo:IntertextualRelation ;
-    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — Il diavolo sulle colline (1948) [source: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@en,
-        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — Il diavolo sulle colline (1948) [fonte: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@it ;
+    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — Il diavolo sulle colline (1948)"@en,
+        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — Il diavolo sulle colline (1948)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:LR_287_opere ;
     crm:P141_assigned d:W_DiavoloColline ;
@@ -5064,8 +5064,8 @@ d:IR_287_W_DiavoloColline a owl:NamedIndividual,
 
 d:IR_287_W_FeriaAgosto a owl:NamedIndividual,
         rtfo:IntertextualRelation ;
-    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — Feria d'agosto (1946) [source: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@en,
-        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — Feria d'agosto (1946) [fonte: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@it ;
+    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — Feria d'agosto (1946)"@en,
+        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — Feria d'agosto (1946)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:LR_287_opere ;
     crm:P141_assigned d:W_FeriaAgosto ;
@@ -5080,8 +5080,8 @@ d:IR_287_W_FeriaAgosto a owl:NamedIndividual,
 
 d:IR_287_W_LavorareStanca a owl:NamedIndividual,
         rtfo:IntertextualRelation ;
-    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — Lavorare stanca (1936; 1943): «I mari del Sud», «Paesaggio» / the hermit [source: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@en,
-        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — Lavorare stanca (1936; 1943): «I mari del Sud», «Paesaggio» / l'eremita [fonte: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@it ;
+    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — Lavorare stanca (1936; 1943): «I mari del Sud», «Paesaggio» / the hermit"@en,
+        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — Lavorare stanca (1936; 1943): «I mari del Sud», «Paesaggio» / l'eremita"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:LR_287_opere ;
     crm:P141_assigned d:W_LavorareStanca ;
@@ -5096,8 +5096,8 @@ d:IR_287_W_LavorareStanca a owl:NamedIndividual,
 
 d:IR_287_W_PaesiTuoi a owl:NamedIndividual,
         rtfo:IntertextualRelation ;
-    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — Paesi tuoi (1941) [source: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@en,
-        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — Paesi tuoi (1941) [fonte: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@it ;
+    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — Paesi tuoi (1941)"@en,
+        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — Paesi tuoi (1941)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:LR_287_opere ;
     crm:P141_assigned d:W_PaesiTuoi ;
@@ -5112,8 +5112,8 @@ d:IR_287_W_PaesiTuoi a owl:NamedIndividual,
 
 d:IR_287_W_TraDonneSole a owl:NamedIndividual,
         rtfo:IntertextualRelation ;
-    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — Tra donne sole (1949) [source: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@en,
-        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — Tra donne sole (1949) [fonte: «(Paesi tuoi, alla casa bruciata) (Lav. St. …]"@it ;
+    rdfs:label "«(Paesi tuoi, alla casa bruciata) (Lav. St. Mari…» — refers to — Tra donne sole (1949)"@en,
+        "riferimento letterario «(Paesi tuoi, alla casa bruciata) (Lav. St. Mari del Sud Eremita) (Diav…» — richiama — Tra donne sole (1949)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:LR_287_opere ;
     crm:P141_assigned d:W_TraDonneSole ;
@@ -5144,8 +5144,8 @@ d:IR_CP3_Esiodo a owl:NamedIndividual,
 
 d:IR_DioCaprone_titolo a owl:NamedIndividual,
         rtfo:IntertextualRelation ;
-    rdfs:label "«Il dio-caprone» (1933; in Lavorare stanca 1943) — refers to — La luna e i falò [source: Il mestiere di vivere, 1949-10-16 ; L'opera poetica]"@en,
-        "«Il dio-caprone» (1933; in Lavorare stanca 1943) — richiama — La luna e i falò [fonte: Il mestiere di vivere, 1949-10-16 ; L'opera poetica]"@it ;
+    rdfs:label "«Il dio-caprone» (1933; in Lavorare stanca 1943) — refers to — La luna e i falò"@en,
+        "«Il dio-caprone» (1933; in Lavorare stanca 1943) — richiama — La luna e i falò"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:W_DioCaprone ;
     crm:P141_assigned d:W_LaLunaEIFalo ;
@@ -5178,8 +5178,8 @@ d:IR_Feria_Pale_Cinto a owl:NamedIndividual,
 
 d:IR_Fumatori_Nuto a owl:NamedIndividual,
         rtfo:IntertextualRelation ;
-    rdfs:label "«Fumatori di carta» (1932; in Lavorare stanca 1943) — refers to — La luna e i falò [source: Sichera–Di Silvestro 2021, apparatus and «No…]"@en,
-        "«Fumatori di carta» (1932; in Lavorare stanca 1943) — richiama — La luna e i falò [fonte: Sichera–Di Silvestro 2021, apparato e «Note …]"@it ;
+    rdfs:label "«Fumatori di carta» (1932; in Lavorare stanca 1943) — refers to — La luna e i falò"@en,
+        "«Fumatori di carta» (1932; in Lavorare stanca 1943) — richiama — La luna e i falò"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:W_FumatoriDiCarta_1932 ;
     crm:P141_assigned d:W_LaLunaEIFalo ;
@@ -5195,8 +5195,8 @@ d:IR_Fumatori_Nuto a owl:NamedIndividual,
 
 d:IR_MariDelSud_Anguilla a owl:NamedIndividual,
         rtfo:IntertextualRelation ;
-    rdfs:label "«I mari del Sud» (1930; in Lavorare stanca) — refers to — La luna e i falò [source: Testimony of Davide Lajolo (1960); Il vizio … ; Vita attraverso le lettere ; testimony: «Avrei voluto avvicinare questo s…]"@en,
-        "«I mari del Sud» (1930; in Lavorare stanca) — richiama — La luna e i falò [fonte: Testimonianza di Davide Lajolo (1960); Il vi… ; Vita attraverso le lettere ; testimonianza: «Avrei voluto avvicinare ques…]"@it ;
+    rdfs:label "«I mari del Sud» (1930; in Lavorare stanca) — refers to — La luna e i falò"@en,
+        "«I mari del Sud» (1930; in Lavorare stanca) — richiama — La luna e i falò"@it ;
     hico:hasInterpretationCriterion crit:laterTestimony ;
     crm:P140_assigned_attribute_to d:W_MariDelSud ;
     crm:P141_assigned d:W_LaLunaEIFalo ;
@@ -6415,8 +6415,8 @@ d:SI_mesata_scudo a owl:NamedIndividual,
 
 d:SR_Anguilla_prov_dA__E_Edition1950a a owl:NamedIndividual,
         rtfo:StateRelation ;
-    rdfs:label "Anguilla — comes from — foundling from the Alessandria hospital (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "Anguilla — proviene da — bastardo dell'ospedale di Alessandria (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "Anguilla — comes from — foundling from the Alessandria hospital (inherited)"@en,
+        "Anguilla — proviene da — bastardo dell'ospedale di Alessandria (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:SR_Anguilla_prov_dA ;
@@ -6453,8 +6453,8 @@ d:SR_Anguilla_railway a owl:NamedIndividual,
 
 d:SR_BubbioMan_Bubbio__E_Edition1950a a owl:NamedIndividual,
         rtfo:StateRelation ;
-    rdfs:label "the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Bubbio (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Bubbio (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Bubbio (inherited)"@en,
+        "l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Bubbio (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:SR_BubbioMan_Bubbio ;
@@ -6468,8 +6468,8 @@ d:SR_BubbioMan_Bubbio__E_Edition1950a a owl:NamedIndividual,
 
 d:SR_BubbioMan_Bubbio__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
         rtfo:StateRelation ;
-    rdfs:label "the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Bubbio (Typescript dA (FE 16), inherited by persistence)"@en,
-        "l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Bubbio (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    rdfs:label "the man from Bubbio who brings news of Nuto in California (ch. III) — comes from — comes from Bubbio (inherited)"@en,
+        "l'uomo di Bubbio che porta notizie di Nuto in California (cap. III) — è originario di — viene da Bubbio (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:SR_BubbioMan_Bubbio ;
@@ -6483,8 +6483,8 @@ d:SR_BubbioMan_Bubbio__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
 
 d:SR_Irene_Nizza__E_Edition1950a a owl:NamedIndividual,
         rtfo:StateRelation ;
-    rdfs:label "Irene — lives in — lives in Nizza (First edition, Einaudi, April 1950, inherited by persistence)"@en,
-        "Irene — abita a — vive a Nizza (Prima edizione, Einaudi, aprile 1950, ereditata per persistenza)"@it ;
+    rdfs:label "Irene — lives in — lives in Nizza (inherited)"@en,
+        "Irene — abita a — vive a Nizza (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:SR_Irene_Nizza ;
@@ -6498,8 +6498,8 @@ d:SR_Irene_Nizza__E_Edition1950a a owl:NamedIndividual,
 
 d:SR_Irene_Nizza__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
         rtfo:StateRelation ;
-    rdfs:label "Irene — lives in — lives in Nizza (Typescript dA (FE 16), inherited by persistence)"@en,
-        "Irene — abita a — vive a Nizza (Dattiloscritto dA (FE 16), ereditata per persistenza)"@it ;
+    rdfs:label "Irene — lives in — lives in Nizza (inherited)"@en,
+        "Irene — abita a — vive a Nizza (ereditata)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P14_carried_out_by d:GiuseppeArena ;
     prov:wasDerivedFrom d:SR_Irene_Nizza ;
@@ -6695,8 +6695,8 @@ d:TH_Altura_XXXII a owl:NamedIndividual,
 
 d:TH_Altura_giugno a owl:NamedIndividual,
         rtfo:ThematicRelation ;
-    rdfs:label "note «salire l'altura … Salire sulla vetta è un…» (f. 287) — has the theme — climbing the height: ascent as return to the archetype [source: note «salire l'altura … Salire sulla vetta è…]"@en,
-        "abbozzo «salire l'altura … Salire sulla vetta è un modo di sfuggire alla storia…» — ha il tema — salire l'altura: l'ascesa come ritorno all'archetipo [fonte: appunto «salire l'altura … Salire sulla vett…]"@it ;
+    rdfs:label "note «salire l'altura … Salire sulla vetta è un…» (f. 287) — has the theme — climbing the height: ascent as return to the archetype"@en,
+        "abbozzo «salire l'altura … Salire sulla vetta è un modo di sfuggire alla storia…» — ha il tema — salire l'altura: l'ascesa come ritorno all'archetipo"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:TU_287_altura ;
     crm:P141_assigned d:Theme_Altura ;
@@ -98333,8 +98333,8 @@ d:dating_ChapterPlan_3 a owl:NamedIndividual,
 
 d:dating_Chapter_12 a owl:NamedIndividual,
         rtfo:DatingAssignment ;
-    rdfs:label "chapter XII (manuscript A) — is dated to — 1949-10-17 – 1949-10-18 [source: C. Pavese, La luna e i falò, critical editio…]"@en,
-        "cap. XII (manoscritto A) — è datato a — data: 1949-10-17 – 1949-10-18 [fonte: C. Pavese, La luna e i falò, edizione critic…]"@it ;
+    rdfs:label "chapter XII (manuscript A) — is dated to — 1949-10-17 – 1949-10-18"@en,
+        "cap. XII (manoscritto A) — è datato a — data: 1949-10-17 – 1949-10-18"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Man_Chapter_12 ;
     crm:P141_assigned d:TS_ch12 ;
@@ -98347,8 +98347,8 @@ d:dating_Chapter_12 a owl:NamedIndividual,
 
 d:dating_Chapter_4 a owl:NamedIndividual,
         rtfo:DatingAssignment ;
-    rdfs:label "chapter IV (manuscript A) — is dated to — 1949-09-23 [source: C. Pavese, La luna e i falò, critical editio…]"@en,
-        "cap. IV (manoscritto A) — è datato a — data: 1949-09-23 [fonte: C. Pavese, La luna e i falò, edizione critic…]"@it ;
+    rdfs:label "chapter IV (manuscript A) — is dated to — 1949-09-23"@en,
+        "cap. IV (manoscritto A) — è datato a — data: 1949-09-23"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Man_Chapter_4 ;
     crm:P141_assigned d:TS_ch4 ;
@@ -98407,8 +98407,8 @@ d:dating_TU_297c2_looks a owl:NamedIndividual,
 
 d:dating_TU_297v_eppure a owl:NamedIndividual,
         rtfo:DatingAssignment ;
-    rdfs:label "note «Eppure, avrei voluto vedere ancora il mondo con…» (f. 297v) — is dated to — 1949-10-26 – 1949-10-28 [source: Diplomatic transcription of the notes AP I.1… ; chapter XIX (manuscript A)]"@en,
-        "appunto «Eppure, avrei voluto vedere ancora il mondo con quegli occhi – ricomin…» — è datato a — data: 1949-10-26 – 1949-10-28 [fonte: Trascrizione diplomatica degli appunti AP I.… ; cap. XIX (manoscritto A)]"@it ;
+    rdfs:label "note «Eppure, avrei voluto vedere ancora il mondo con…» (f. 297v) — is dated to — 1949-10-26 – 1949-10-28"@en,
+        "appunto «Eppure, avrei voluto vedere ancora il mondo con quegli occhi – ricomin…» — è datato a — data: 1949-10-26 – 1949-10-28"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:TU_297v_eppure ;
     crm:P141_assigned d:TS_eppure ;
@@ -98471,8 +98471,8 @@ d:dating_TU_299r_vigna a owl:NamedIndividual,
 
 d:deriv_CP_10ott_Man_Chapter_10 a owl:NamedIndividual,
         rtfo:GuidanceAssignment ;
-    rdfs:label "writing of chapter X (manuscript A) — guided by — chapter plan «X Ma Cinto non sa queste cose (nemm.…» (f. 289) [source: C. Pavese, La luna e i falò, critical editio… ; Diplomatic transcription of the notes AP I.1…]"@en,
-        "stesura del cap. X (manoscritto A) — guidata da — scaletta «X Ma Cinto non sa queste cose (nemm. io allora) Ci vive. Pensa alle bo…» [fonte: C. Pavese, La luna e i falò, edizione critic… ; Trascrizione diplomatica degli appunti AP I.…]"@it ;
+    rdfs:label "writing of chapter X (manuscript A) — guided by — chapter plan «X Ma Cinto non sa queste cose (nemm.…» (f. 289)"@en,
+        "stesura del cap. X (manoscritto A) — guidata da — scaletta «X Ma Cinto non sa queste cose (nemm. io allora) Ci vive. Pensa alle bo…»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:F28_Man_Chapter_10 ;
     crm:P141_assigned d:CP_10ott ;
@@ -98543,8 +98543,8 @@ d:deriv_CP_292r_1_Man_Chapter_15 a owl:NamedIndividual,
 
 d:deriv_CP_292v_2_Man_Chapter_16 a owl:NamedIndividual,
         rtfo:GuidanceAssignment ;
-    rdfs:label "writing of chapter XVI (manuscript A) — guided by — chapter plan «2) XVI Io a Belbo. Io allora. Cinto.…» (f. 292v) [source: C. Pavese, La luna e i falò, critical editio… ; Diplomatic transcription of the notes AP I.1…]"@en,
-        "stesura del cap. XVI (manoscritto A) — guidata da — scaletta «2) XVI Io a Belbo. Io allora. Cinto. Lo seguo. Tragedia di lui. XVII a…» [fonte: C. Pavese, La luna e i falò, edizione critic… ; Trascrizione diplomatica degli appunti AP I.…]"@it ;
+    rdfs:label "writing of chapter XVI (manuscript A) — guided by — chapter plan «2) XVI Io a Belbo. Io allora. Cinto.…» (f. 292v)"@en,
+        "stesura del cap. XVI (manoscritto A) — guidata da — scaletta «2) XVI Io a Belbo. Io allora. Cinto. Lo seguo. Tragedia di lui. XVII a…»"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:F28_Man_Chapter_16 ;
     crm:P141_assigned d:CP_292v_2 ;
@@ -98809,8 +98809,8 @@ d:deriv_CP_5nov_Man_Chapter_30 a owl:NamedIndividual,
 
 d:deriv_CP_9ott_Man_Chapter_10 a owl:NamedIndividual,
         rtfo:GuidanceAssignment ;
-    rdfs:label "writing of chapter X (manuscript A) — guided by — chapter plan «fine capitolo a) scoperta due (X) b) Interruzione…» (folio of 9 October) [source: Diplomatic transcription of the notes AP I.1… ; chapter X (manuscript A)]"@en,
-        "stesura del cap. X (manoscritto A) — guidata da — scaletta «fine capitolo a) scoperta due (X) b) Interruzione fuori o festa o Amer…» [fonte: Trascrizione diplomatica degli appunti AP I.… ; cap. X (manoscritto A)]"@it ;
+    rdfs:label "writing of chapter X (manuscript A) — guided by — chapter plan «fine capitolo a) scoperta due (X) b) Interruzione…» (folio of 9 October)"@en,
+        "stesura del cap. X (manoscritto A) — guidata da — scaletta «fine capitolo a) scoperta due (X) b) Interruzione fuori o festa o Amer…»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:F28_Man_Chapter_10 ;
     crm:P141_assigned d:CP_9ott ;
@@ -98827,8 +98827,8 @@ d:deriv_CP_9ott_Man_Chapter_10 a owl:NamedIndividual,
 
 d:deriv_CP_9ott_Man_Chapter_11 a owl:NamedIndividual,
         rtfo:GuidanceAssignment ;
-    rdfs:label "writing of chapter XI (manuscript A) — guided by — chapter plan «fine capitolo a) scoperta due (X) b) Interruzione…» (folio of 9 October) [source: Diplomatic transcription of the notes AP I.1… ; chapter XI (manuscript A)]"@en,
-        "stesura del cap. XI (manoscritto A) — guidata da — scaletta «fine capitolo a) scoperta due (X) b) Interruzione fuori o festa o Amer…» [fonte: Trascrizione diplomatica degli appunti AP I.… ; cap. XI (manoscritto A)]"@it ;
+    rdfs:label "writing of chapter XI (manuscript A) — guided by — chapter plan «fine capitolo a) scoperta due (X) b) Interruzione…» (folio of 9 October)"@en,
+        "stesura del cap. XI (manoscritto A) — guidata da — scaletta «fine capitolo a) scoperta due (X) b) Interruzione fuori o festa o Amer…»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:F28_Man_Chapter_11 ;
     crm:P141_assigned d:CP_9ott ;
@@ -98845,8 +98845,8 @@ d:deriv_CP_9ott_Man_Chapter_11 a owl:NamedIndividual,
 
 d:deriv_CP_9ott_Man_Chapter_12 a owl:NamedIndividual,
         rtfo:GuidanceAssignment ;
-    rdfs:label "writing of chapter XII (manuscript A) — guided by — chapter plan «fine capitolo a) scoperta due (X) b) Interruzione…» (folio of 9 October) [source: Diplomatic transcription of the notes AP I.1… ; chapter XII (manuscript A)]"@en,
-        "stesura del cap. XII (manoscritto A) — guidata da — scaletta «fine capitolo a) scoperta due (X) b) Interruzione fuori o festa o Amer…» [fonte: Trascrizione diplomatica degli appunti AP I.… ; cap. XII (manoscritto A)]"@it ;
+    rdfs:label "writing of chapter XII (manuscript A) — guided by — chapter plan «fine capitolo a) scoperta due (X) b) Interruzione…» (folio of 9 October)"@en,
+        "stesura del cap. XII (manoscritto A) — guidata da — scaletta «fine capitolo a) scoperta due (X) b) Interruzione fuori o festa o Amer…»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:F28_Man_Chapter_12 ;
     crm:P141_assigned d:CP_9ott ;
@@ -98863,8 +98863,8 @@ d:deriv_CP_9ott_Man_Chapter_12 a owl:NamedIndividual,
 
 d:deriv_CP_9ott_Man_Chapter_13 a owl:NamedIndividual,
         rtfo:GuidanceAssignment ;
-    rdfs:label "writing of chapter XIII (manuscript A) — guided by — chapter plan «fine capitolo a) scoperta due (X) b) Interruzione…» (folio of 9 October) [source: Diplomatic transcription of the notes AP I.1… ; chapter XIII (manuscript A)]"@en,
-        "stesura del cap. XIII (manoscritto A) — guidata da — scaletta «fine capitolo a) scoperta due (X) b) Interruzione fuori o festa o Amer…» [fonte: Trascrizione diplomatica degli appunti AP I.… ; cap. XIII (manoscritto A)]"@it ;
+    rdfs:label "writing of chapter XIII (manuscript A) — guided by — chapter plan «fine capitolo a) scoperta due (X) b) Interruzione…» (folio of 9 October)"@en,
+        "stesura del cap. XIII (manoscritto A) — guidata da — scaletta «fine capitolo a) scoperta due (X) b) Interruzione fuori o festa o Amer…»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:F28_Man_Chapter_13 ;
     crm:P141_assigned d:CP_9ott ;
@@ -99056,8 +99056,8 @@ d:deriv_TU_288v_vigna_Man_Chapter_18 a owl:NamedIndividual,
 
 d:deriv_TU_293v_bruciammo_Man_Chapter_32 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter XXXII (manuscript A) — derives from — f. 293v, scaletta «2» [source: Diplomatic transcription of the notes AP I.1…]"@en,
-        "cap. XXXII (manoscritto A) — deriva da — c. 293v, scaletta «2» [fonte: Trascrizione diplomatica degli appunti AP I.…]"@it ;
+    rdfs:label "chapter XXXII (manuscript A) — derives from — f. 293v, scaletta «2»"@en,
+        "cap. XXXII (manoscritto A) — deriva da — c. 293v, scaletta «2»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Man_Chapter_32 ;
     crm:P141_assigned d:TU_293v_bruciammo ;
@@ -99086,8 +99086,8 @@ d:deriv_TU_295v_e_Man_Chapter_10 a owl:NamedIndividual,
 
 d:deriv_TU_297c2_bere_Man_Chapter_30 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter XXX (manuscript A) — derives from — note «30! Nuto lo chiama a bere» (f. 297) [source: C. Pavese, La luna e i falò, critical editio… ; Diplomatic transcription of the notes AP I.1…]"@en,
-        "cap. XXX (manoscritto A) — deriva da — appunto «30! Nuto lo chiama a bere» [fonte: C. Pavese, La luna e i falò, edizione critic… ; Trascrizione diplomatica degli appunti AP I.…]"@it ;
+    rdfs:label "chapter XXX (manuscript A) — derives from — note «30! Nuto lo chiama a bere» (f. 297)"@en,
+        "cap. XXX (manoscritto A) — deriva da — appunto «30! Nuto lo chiama a bere»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Man_Chapter_30 ;
     crm:P141_assigned d:TU_297c2_bere ;
@@ -99102,8 +99102,8 @@ d:deriv_TU_297c2_bere_Man_Chapter_30 a owl:NamedIndividual,
 
 d:deriv_TU_297c2_looks_Ts_Chapter_21 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter XXI (typescript) — derives from — note «your looks you know are your banking account» (f. 297) [source: C. Pavese, La luna e i falò, critical editio… ; Diplomatic transcription of the notes AP I.1…]"@en,
-        "cap. XXI (dattiloscritto) — deriva da — appunto «your looks you know are your banking account» [fonte: C. Pavese, La luna e i falò, edizione critic… ; Trascrizione diplomatica degli appunti AP I.…]"@it ;
+    rdfs:label "chapter XXI (typescript) — derives from — note «your looks you know are your banking account» (f. 297)"@en,
+        "cap. XXI (dattiloscritto) — deriva da — appunto «your looks you know are your banking account»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Ts_Chapter_21 ;
     crm:P141_assigned d:TU_297c2_looks ;
@@ -99134,8 +99134,8 @@ d:deriv_TU_297c2_ragazzo_Man_Chapter_29 a owl:NamedIndividual,
 
 d:deriv_TU_297v_eppure_Man_Chapter_19 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter XIX (manuscript A) — derives from — note «Eppure, avrei voluto vedere ancora il mondo con…» (f. 297v) [source: Diplomatic transcription of the notes AP I.1… ; chapter XIX (manuscript A)]"@en,
-        "cap. XIX (manoscritto A) — deriva da — appunto «Eppure, avrei voluto vedere ancora il mondo con quegli occhi – ricomin…» [fonte: Trascrizione diplomatica degli appunti AP I.… ; cap. XIX (manoscritto A)]"@it ;
+    rdfs:label "chapter XIX (manuscript A) — derives from — note «Eppure, avrei voluto vedere ancora il mondo con…» (f. 297v)"@en,
+        "cap. XIX (manoscritto A) — deriva da — appunto «Eppure, avrei voluto vedere ancora il mondo con quegli occhi – ricomin…»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Man_Chapter_19 ;
     crm:P141_assigned d:TU_297v_eppure ;
@@ -99166,8 +99166,8 @@ d:deriv_TU_297v_haipiu_Man_Chapter_26 a owl:NamedIndividual,
 
 d:deriv_TU_298v_falo_Man_Chapter_9 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter IX (manuscript A) — derives from — note «Falò per fare la pioggia» (f. 298v) [source: Diplomatic transcription of the notes AP I.1… ; chapter IX (manuscript A)]"@en,
-        "cap. IX (manoscritto A) — deriva da — appunto «Falò per fare la pioggia» [fonte: Trascrizione diplomatica degli appunti AP I.… ; cap. IX (manoscritto A)]"@it ;
+    rdfs:label "chapter IX (manuscript A) — derives from — note «Falò per fare la pioggia» (f. 298v)"@en,
+        "cap. IX (manoscritto A) — deriva da — appunto «Falò per fare la pioggia»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Man_Chapter_9 ;
     crm:P141_assigned d:TU_298v_falo ;
@@ -99182,8 +99182,8 @@ d:deriv_TU_298v_falo_Man_Chapter_9 a owl:NamedIndividual,
 
 d:deriv_TU_298v_foglie_Man_Chapter_7 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter VII (manuscript A) — derives from — note «Stupore a foglie rosse. Gusto di trovare il…» (f. 298v) [source: Diplomatic transcription of the notes AP I.1… ; chapter VII (manuscript A)]"@en,
-        "cap. VII (manoscritto A) — deriva da — appunto «Stupore a foglie rosse. Gusto di trovare il frutto. Piacere» [fonte: Trascrizione diplomatica degli appunti AP I.… ; cap. VII (manoscritto A)]"@it ;
+    rdfs:label "chapter VII (manuscript A) — derives from — note «Stupore a foglie rosse. Gusto di trovare il…» (f. 298v)"@en,
+        "cap. VII (manoscritto A) — deriva da — appunto «Stupore a foglie rosse. Gusto di trovare il frutto. Piacere»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Man_Chapter_7 ;
     crm:P141_assigned d:TU_298v_foglie ;
@@ -99198,8 +99198,8 @@ d:deriv_TU_298v_foglie_Man_Chapter_7 a owl:NamedIndividual,
 
 d:deriv_TU_298v_giochi_Pub_Chapter_20 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter XX (1950 edition) — derives from — note «Giochi a classi d'età» (f. 298v) [source: Diplomatic transcription of the notes AP I.1…]"@en,
-        "cap. XX (edizione 1950) — deriva da — appunto «Giochi a classi d'età» [fonte: Trascrizione diplomatica degli appunti AP I.…]"@it ;
+    rdfs:label "chapter XX (1950 edition) — derives from — note «Giochi a classi d'età» (f. 298v)"@en,
+        "cap. XX (edizione 1950) — deriva da — appunto «Giochi a classi d'età»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Pub_Chapter_20 ;
     crm:P141_assigned d:TU_298v_giochi ;
@@ -99213,8 +99213,8 @@ d:deriv_TU_298v_giochi_Pub_Chapter_20 a owl:NamedIndividual,
 
 d:deriv_TU_298v_occhi_Man_Chapter_7 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter VII (manuscript A) — derives from — note «perché hai chiuso gli occhi?» (f. 298v) [source: Diplomatic transcription of the notes AP I.1… ; chapter VII (manuscript A)]"@en,
-        "cap. VII (manoscritto A) — deriva da — appunto «perché hai chiuso gli occhi?» [fonte: Trascrizione diplomatica degli appunti AP I.… ; cap. VII (manoscritto A)]"@it ;
+    rdfs:label "chapter VII (manuscript A) — derives from — note «perché hai chiuso gli occhi?» (f. 298v)"@en,
+        "cap. VII (manoscritto A) — deriva da — appunto «perché hai chiuso gli occhi?»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Man_Chapter_7 ;
     crm:P141_assigned d:TU_298v_occhi ;
@@ -99229,8 +99229,8 @@ d:deriv_TU_298v_occhi_Man_Chapter_7 a owl:NamedIndividual,
 
 d:deriv_TU_298v_santuario_Man_Chapter_30 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter XXX (manuscript A) — derives from — note «Grande centro sulla festa al santuario. Mondo vecchio,…» (f. 298v) [source: Diplomatic transcription of the notes AP I.1… ; chapter XXX (manuscript A)]"@en,
-        "cap. XXX (manoscritto A) — deriva da — appunto «Grande centro sulla festa al santuario. Mondo vecchio, Buon Consiglio.» [fonte: Trascrizione diplomatica degli appunti AP I.… ; cap. XXX (manoscritto A)]"@it ;
+    rdfs:label "chapter XXX (manuscript A) — derives from — note «Grande centro sulla festa al santuario. Mondo vecchio,…» (f. 298v)"@en,
+        "cap. XXX (manoscritto A) — deriva da — appunto «Grande centro sulla festa al santuario. Mondo vecchio, Buon Consiglio.»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Man_Chapter_30 ;
     crm:P141_assigned d:TU_298v_santuario ;
@@ -99261,8 +99261,8 @@ d:deriv_TU_298v_utensili_Man_Chapter_10 a owl:NamedIndividual,
 
 d:deriv_TU_299r_vigna_Man_Chapter_9 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter IX (manuscript A) — derives from — note «Vedere una bella vigna, ben zappata e ripulita.…» (f. 299) [source: Diplomatic transcription of the notes AP I.1… ; chapter IX (manuscript A)]"@en,
-        "cap. IX (manoscritto A) — deriva da — abbozzo «Vedere una bella vigna, ben zappata e ripulita. Vedere i tralci. Senti…» [fonte: Trascrizione diplomatica degli appunti AP I.… ; cap. IX (manoscritto A)]"@it ;
+    rdfs:label "chapter IX (manuscript A) — derives from — note «Vedere una bella vigna, ben zappata e ripulita.…» (f. 299)"@en,
+        "cap. IX (manoscritto A) — deriva da — abbozzo «Vedere una bella vigna, ben zappata e ripulita. Vedere i tralci. Senti…»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Man_Chapter_9 ;
     crm:P141_assigned d:TU_299r_vigna ;
@@ -99292,8 +99292,8 @@ d:deriv_TU_301_ricerca_Man_Chapter_32 a owl:NamedIndividual,
 
 d:deriv_TU_A_XII_calce_Man_Chapter_13 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter XIII (manuscript A) — derives from — note «se ne parlò in paese. Nuto: Andiamo fuori…» (f. 116) [source: C. Pavese, La luna e i falò, critical editio… ; Diplomatic transcription of the notes AP I.1…]"@en,
-        "cap. XIII (manoscritto A) — deriva da — MarginalNote «se ne parlò in paese. / Nuto: Andiamo fuori dai piedi.» [fonte: C. Pavese, La luna e i falò, edizione critic… ; Trascrizione diplomatica degli appunti AP I.…]"@it ;
+    rdfs:label "chapter XIII (manuscript A) — derives from — note «se ne parlò in paese. Nuto: Andiamo fuori…» (f. 116)"@en,
+        "cap. XIII (manoscritto A) — deriva da — MarginalNote «se ne parlò in paese. / Nuto: Andiamo fuori dai piedi.»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Man_Chapter_13 ;
     crm:P141_assigned d:TU_A_XII_calce ;
@@ -99308,8 +99308,8 @@ d:deriv_TU_A_XII_calce_Man_Chapter_13 a owl:NamedIndividual,
 
 d:deriv_TextualUnit_1_Draft_1 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "draft in chapter X (manuscript A, f. 94) — derives from — note «odor di Canelli punta di mosto (vermut) di…» (f. 288) [source: Arena 2025, Avant-Texts, Characters and Fact…]"@en,
-        "abbozzo nel cap. X (manoscritto A, c. 94) — deriva da — appunto «odor di Canelli punta di mosto (vermut) di…» (c. 288) [fonte: Arena 2025, Avant-Texts, Characters and Fact…]"@it ;
+    rdfs:label "draft in chapter X (manuscript A, f. 94) — derives from — note «odor di Canelli punta di mosto (vermut) di…» (f. 288)"@en,
+        "abbozzo nel cap. X (manoscritto A, c. 94) — deriva da — appunto «odor di Canelli punta di mosto (vermut) di…» (c. 288)"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Draft_1 ;
     crm:P141_assigned d:TextualUnit_1 ;
@@ -99321,8 +99321,8 @@ d:deriv_TextualUnit_1_Draft_1 a owl:NamedIndividual,
 
 d:deriv_TextualUnit_2_Draft_2 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "draft in chapter I (manuscript A, f. 10) — derives from — note «'Non è mai uscito da questi paesi' =…» (f. 287) [source: Arena 2025, Avant-Texts, Characters and Fact…]"@en,
-        "abbozzo nel cap. I (manoscritto A, c. 10) — deriva da — appunto «'Non è mai uscito da questi paesi' =…» (c. 287) [fonte: Arena 2025, Avant-Texts, Characters and Fact…]"@it ;
+    rdfs:label "draft in chapter I (manuscript A, f. 10) — derives from — note «'Non è mai uscito da questi paesi' =…» (f. 287)"@en,
+        "abbozzo nel cap. I (manoscritto A, c. 10) — deriva da — appunto «'Non è mai uscito da questi paesi' =…» (c. 287)"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Draft_2 ;
     crm:P141_assigned d:TextualUnit_2 ;
@@ -99334,8 +99334,8 @@ d:deriv_TextualUnit_2_Draft_2 a owl:NamedIndividual,
 
 d:deriv_TextualUnit_2_Draft_3 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "draft in chapter V (manuscript A, f. 44) — derives from — note «'Non è mai uscito da questi paesi' =…» (f. 287) [source: Arena 2025, Avant-Texts, Characters and Fact…]"@en,
-        "abbozzo nel cap. V (manoscritto A, c. 44) — deriva da — appunto «'Non è mai uscito da questi paesi' =…» (c. 287) [fonte: Arena 2025, Avant-Texts, Characters and Fact…]"@it ;
+    rdfs:label "draft in chapter V (manuscript A, f. 44) — derives from — note «'Non è mai uscito da questi paesi' =…» (f. 287)"@en,
+        "abbozzo nel cap. V (manoscritto A, c. 44) — deriva da — appunto «'Non è mai uscito da questi paesi' =…» (c. 287)"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Draft_3 ;
     crm:P141_assigned d:TextualUnit_2 ;
@@ -99374,8 +99374,8 @@ d:deriv_TextualUnit_3_Man_Chapter_12 a owl:NamedIndividual,
 
 d:deriv_TextualUnit_4_Draft_5 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "draft in chapter XXII (manuscript A, f. 198) — derives from — note «Peccato di Angiolina per evadere. Fughe di Gianni…» (f. 300) [source: Arena 2025, Avant-Texts, Characters and Fact…]"@en,
-        "abbozzo nel cap. XXII (manoscritto A, c. 198) — deriva da — appunto «Peccato di Angiolina per evadere. Fughe di Gianni…» (c. 300) [fonte: Arena 2025, Avant-Texts, Characters and Fact…]"@it ;
+    rdfs:label "draft in chapter XXII (manuscript A, f. 198) — derives from — note «Peccato di Angiolina per evadere. Fughe di Gianni…» (f. 300)"@en,
+        "abbozzo nel cap. XXII (manoscritto A, c. 198) — deriva da — appunto «Peccato di Angiolina per evadere. Fughe di Gianni…» (c. 300)"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Draft_5 ;
     crm:P141_assigned d:TextualUnit_4 ;
@@ -99387,8 +99387,8 @@ d:deriv_TextualUnit_4_Draft_5 a owl:NamedIndividual,
 
 d:deriv_TextualUnit_4_Draft_6 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "draft in chapter XXIX (manuscript A, f. 257) — derives from — note «Peccato di Angiolina per evadere. Fughe di Gianni…» (f. 300) [source: Arena 2025, Avant-Texts, Characters and Fact…]"@en,
-        "abbozzo nel cap. XXIX (manoscritto A, c. 257) — deriva da — appunto «Peccato di Angiolina per evadere. Fughe di Gianni…» (c. 300) [fonte: Arena 2025, Avant-Texts, Characters and Fact…]"@it ;
+    rdfs:label "draft in chapter XXIX (manuscript A, f. 257) — derives from — note «Peccato di Angiolina per evadere. Fughe di Gianni…» (f. 300)"@en,
+        "abbozzo nel cap. XXIX (manoscritto A, c. 257) — deriva da — appunto «Peccato di Angiolina per evadere. Fughe di Gianni…» (c. 300)"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Draft_6 ;
     crm:P141_assigned d:TextualUnit_4 ;
@@ -99400,8 +99400,8 @@ d:deriv_TextualUnit_4_Draft_6 a owl:NamedIndividual,
 
 d:deriv_TextualUnit_5_Draft_7 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "draft in chapter XII (manuscript A, f. 111) — derives from — note «Pinolo rievoca con lui il passato. l’Angiolina –…» (f. 298) [source: Arena 2025, Avant-Texts, Characters and Fact…]"@en,
-        "abbozzo nel cap. XII (manoscritto A, c. 111) — deriva da — appunto «Pinolo rievoca con lui il passato. l’Angiolina –…» (c. 298) [fonte: Arena 2025, Avant-Texts, Characters and Fact…]"@it ;
+    rdfs:label "draft in chapter XII (manuscript A, f. 111) — derives from — note «Pinolo rievoca con lui il passato. l’Angiolina –…» (f. 298)"@en,
+        "abbozzo nel cap. XII (manoscritto A, c. 111) — deriva da — appunto «Pinolo rievoca con lui il passato. l’Angiolina –…» (c. 298)"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Draft_7 ;
     crm:P141_assigned d:TextualUnit_5 ;
@@ -99413,8 +99413,8 @@ d:deriv_TextualUnit_5_Draft_7 a owl:NamedIndividual,
 
 d:deriv_TextualUnit_5_Man_Chapter_32 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "chapter XXXII (manuscript A) — derives from — note «Pinolo rievoca con lui il passato. l’Angiolina –…» (f. 298) [source: Diplomatic transcription of the notes AP I.1…]"@en,
-        "cap. XXXII (manoscritto A) — deriva da — appunto «Pinolo rievoca con lui il passato. l’Angiolina – crisi cadaveri – Pret…» [fonte: Trascrizione diplomatica degli appunti AP I.…]"@it ;
+    rdfs:label "chapter XXXII (manuscript A) — derives from — note «Pinolo rievoca con lui il passato. l’Angiolina –…» (f. 298)"@en,
+        "cap. XXXII (manoscritto A) — deriva da — appunto «Pinolo rievoca con lui il passato. l’Angiolina – crisi cadaveri – Pret…»"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Man_Chapter_32 ;
     crm:P141_assigned d:TextualUnit_5 ;
@@ -99427,8 +99427,8 @@ d:deriv_TextualUnit_5_Man_Chapter_32 a owl:NamedIndividual,
 
 d:deriv_TextualUnit_6_Draft_8 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "draft in chapter XXXII (manuscript A, f. 284) — derives from — note «Perché Pinolo non la dissotterrò subito dopo il…» (f. 299v) [source: Arena 2025, Avant-Texts, Characters and Fact…]"@en,
-        "abbozzo nel cap. XXXII (manoscritto A, c. 284) — deriva da — appunto «Perché Pinolo non la dissotterrò subito dopo il…» (c. 299v) [fonte: Arena 2025, Avant-Texts, Characters and Fact…]"@it ;
+    rdfs:label "draft in chapter XXXII (manuscript A, f. 284) — derives from — note «Perché Pinolo non la dissotterrò subito dopo il…» (f. 299v)"@en,
+        "abbozzo nel cap. XXXII (manoscritto A, c. 284) — deriva da — appunto «Perché Pinolo non la dissotterrò subito dopo il…» (c. 299v)"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Draft_8 ;
     crm:P141_assigned d:TextualUnit_6 ;
@@ -99440,8 +99440,8 @@ d:deriv_TextualUnit_6_Draft_8 a owl:NamedIndividual,
 
 d:deriv_TextualUnit_8_Draft_9 a owl:NamedIndividual,
         rtfo:DerivationAssignment ;
-    rdfs:label "draft in chapter III (manuscript A, f. 23) — derives from — note «Di Nuto musicante sentii parlare a Oakland» (f. 22) [source: Arena 2025, Avant-Texts, Characters and Fact…]"@en,
-        "abbozzo nel cap. III (manoscritto A, c. 23) — deriva da — appunto «Di Nuto musicante sentii parlare a Oakland» (c. 22) [fonte: Arena 2025, Avant-Texts, Characters and Fact…]"@it ;
+    rdfs:label "draft in chapter III (manuscript A, f. 23) — derives from — note «Di Nuto musicante sentii parlare a Oakland» (f. 22)"@en,
+        "abbozzo nel cap. III (manoscritto A, c. 23) — deriva da — appunto «Di Nuto musicante sentii parlare a Oakland» (c. 22)"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:Draft_9 ;
     crm:P141_assigned d:TextualUnit_8 ;
@@ -100250,8 +100250,8 @@ d:role_JournalEntry_3 a owl:NamedIndividual,
 
 d:role_JournalEntry_4 a owl:NamedIndividual,
         rtfo:GeneticRoleAssignment ;
-    rdfs:label "Il mestiere di vivere, 1949-06-22 is avant-text (exogenetic) of La luna e i falò [source: Arena 2025, Avant-Texts, Characters and Fact…]"@en,
-        "Il mestiere di vivere, 1949-06-22 è avantesto (esogenetico) di La luna e i falò [fonte: Arena 2025, Avant-Texts, Characters and Fact…]"@it ;
+    rdfs:label "Il mestiere di vivere, 1949-06-22 is avant-text (exogenetic) of La luna e i falò"@en,
+        "Il mestiere di vivere, 1949-06-22 è avantesto (esogenetico) di La luna e i falò"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:JournalEntry_4 ;
     crm:P141_assigned d:W_LaLunaEIFalo ;
@@ -101713,86 +101713,6 @@ d:socialRelation a owl:NamedIndividual,
     rdfs:label "social relation"@en,
         "relazione sociale"@it .
 
-<https://w3id.org/rtfo/graph/derivato/R0> a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Triples inferred by rules R0 (2772 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R0 (2772 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
-
-<https://w3id.org/rtfo/graph/derivato/R1> a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Triples inferred by rules R1 (90 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R1 (90 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
-
-<https://w3id.org/rtfo/graph/derivato/R1b> a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Triples inferred by rules R1b (18 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R1b (18 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
-
-<https://w3id.org/rtfo/graph/derivato/R1c> a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Triples inferred by rules R1c (1 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R1c (1 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
-
-<https://w3id.org/rtfo/graph/derivato/R2> a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Triples inferred by rules R2 (153 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R2 (153 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
-
-<https://w3id.org/rtfo/graph/derivato/R3a> a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Triples inferred by rules R3a (34 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R3a (34 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
-
-<https://w3id.org/rtfo/graph/derivato/R3b> a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Triples inferred by rules R3b (24 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R3b (24 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
-
-<https://w3id.org/rtfo/graph/derivato/R6> a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Triples inferred by rules R6 (657 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R6 (657 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
-
-<https://w3id.org/rtfo/graph/derivato/R7/E_Edition1950a> a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Attributions by Giuseppe Arena inherited by persistence (rule R7, defeasible closed-world inference): 199 triples."@en,
-        "Attribuzioni di Giuseppe Arena ereditate per persistenza (regola R7, inferenza rivedibile a mondo chiuso): 199 triple."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
-
-<https://w3id.org/rtfo/graph/derivato/R7/E_Typescript_FE16RomanziIV> a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Attributions by Giuseppe Arena inherited by persistence (rule R7, defeasible closed-world inference): 143 triples."@en,
-        "Attribuzioni di Giuseppe Arena ereditate per persistenza (regola R7, inferenza rivedibile a mondo chiuso): 143 triple."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
-
 g:menzioni a owl:NamedIndividual,
         prov:Entity ;
     rdfs:label "Mentions of entities in the texts (apparatus and avant-text)"@en,
@@ -101800,14 +101720,6 @@ g:menzioni a owl:NamedIndividual,
     prov:wasDerivedFrom g:apparato-grasso,
         g:rtfo ;
     prov:wasGeneratedBy d:Activity_menzioni .
-
-g:mondo-reale a owl:NamedIndividual,
-        prov:Entity ;
-    dcterms:description "Triples inferred by rules R4/R5 (81 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (81 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
 
 rtfo:LetterCollection a owl:Class ;
     rdfs:label "Letter collection"@en,
@@ -102188,13 +102100,13 @@ rtfo:inStage a owl:ObjectProperty ;
 rtfo:inferredByPersistence a owl:DatatypeProperty ;
     rdfs:label "inferred by persistence"@en,
         "ricavata per persistenza"@it ;
-    rdfs:comment "True for an attribution that rule R7 carries into a later genetic stage because no recorded operation changes it there (inertia); the attribution it comes from is given with prov:wasDerivedFrom and the stage with rtfo:inStage. Defeasible, closed-world inference."@en,
-        "Vero per un'attribuzione che la regola R7 porta in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso."@it ;
+    rdfs:comment "True for an attribution carried into a later genetic stage because no recorded operation changes it there (inertia); the attribution it comes from is given with prov:wasDerivedFrom and the stage with rtfo:inStage. Defeasible, closed-world inference."@en,
+        "Vero per un'attribuzione portata in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso."@it ;
     rdfs:domain crm:E13_Attribute_Assignment ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range xsd:boolean ;
-    skos:definition "True for an attribution that rule R7 carries into a later genetic stage because no recorded operation changes it there (inertia); the attribution it comes from is given with prov:wasDerivedFrom and the stage with rtfo:inStage. Defeasible, closed-world inference."@en,
-        "Vero per un'attribuzione che la regola R7 porta in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso."@it .
+    skos:definition "True for an attribution carried into a later genetic stage because no recorded operation changes it there (inertia); the attribution it comes from is given with prov:wasDerivedFrom and the stage with rtfo:inStage. Defeasible, closed-world inference."@en,
+        "Vero per un'attribuzione portata in uno stadio genetico successivo perché nessuna operazione registrata la cambia (inerzia); l'attribuzione da cui deriva è data con prov:wasDerivedFrom e lo stadio con rtfo:inStage. Inferenza rivedibile, a mondo chiuso."@it .
 
 rtfo:inferredExSilentio a owl:DatatypeProperty ;
     rdfs:label "inferred ex silentio"@en,
@@ -106985,8 +106897,8 @@ d:CR_Bagno_fin a owl:NamedIndividual,
 
 d:CR_Bagno_g10 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the discovery of women: Irene in the water — appears in — chapter XX (manuscript A) [source: chapter plan «2) XVI Io a Belbo. Io allora. …]"@en,
-        "la scoperta delle donne: Irene nell'acqua — compare nel — cap. XX (manoscritto A) [fonte: scaletta «2) XVI Io a Belbo. Io allora. Cint…]"@it ;
+    rdfs:label "the discovery of women: Irene in the water — appears in — chapter XX (manuscript A)"@en,
+        "la scoperta delle donne: Irene nell'acqua — compare nel — cap. XX (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Bathing_fictional ;
     crm:P141_assigned d:Man_Chapter_20 ;
@@ -107051,8 +106963,8 @@ d:CR_BuonConsiglio_fin a owl:NamedIndividual,
 
 d:CR_BuonConsiglio_g9 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the feast of the Buon Consiglio — appears in — chapter XXVII (manuscript A) [source: chapter plan «20 ott. f XIV – Santa era poppante…»]"@en,
-        "la festa del Buon Consiglio — compare nel — cap. XXVII (manoscritto A) [fonte: scaletta «20 ott. f XIV – Santa era poppante…»…]"@it ;
+    rdfs:label "the feast of the Buon Consiglio — appears in — chapter XXVII (manuscript A)"@en,
+        "la festa del Buon Consiglio — compare nel — cap. XXVII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaBuonConsiglio_fictional ;
     crm:P141_assigned d:Man_Chapter_27 ;
@@ -107201,8 +107113,8 @@ d:CR_MoraVista_fin a owl:NamedIndividual,
 
 d:CR_Mora_CP1 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the stories of the Mora, the narrator's adolescence — appears in — chapter VI (manuscript A) [source: chapter plan on f. 22]"@en,
-        "le storie della Mora, l'adolescenza del narratore — compare nel — cap. VI (manoscritto A) [fonte: scaletta di c. 22]"@it ;
+    rdfs:label "the stories of the Mora, the narrator's adolescence — appears in — chapter VI (manuscript A)"@en,
+        "le storie della Mora, l'adolescenza del narratore — compare nel — cap. VI (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:MoraPast_fictional ;
     crm:P141_assigned d:Man_Chapter_6 ;
@@ -107318,8 +107230,8 @@ d:CR_Nido_fin a owl:NamedIndividual,
 
 d:CR_Nido_g9 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the girls and the Nido — appears in — chapter XXV (manuscript A) [source: chapter plan «20 ott. f XIV – Santa era poppante…»]"@en,
-        "le ragazze e il Nido — compare nel — cap. XXV (manoscritto A) [fonte: scaletta «20 ott. f XIV – Santa era poppante…»…]"@it ;
+    rdfs:label "the girls and the Nido — appears in — chapter XXV (manuscript A)"@en,
+        "le ragazze e il Nido — compare nel — cap. XXV (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NidoGirls_fictional ;
     crm:P141_assigned d:Man_Chapter_25 ;
@@ -107351,8 +107263,8 @@ d:CR_NutoSoldato_fin a owl:NamedIndividual,
 
 d:CR_NutoSoldato_g12 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "Nuto as a soldier — appears in — chapter XXVIII (manuscript A) [source: chapter plan ««Devi essere figlio di una sig…]"@en,
-        "Nuto soldato — compare nel — cap. XXVIII (manoscritto A) [fonte: scaletta ««Devi essere figlio di una signora…]"@it ;
+    rdfs:label "Nuto as a soldier — appears in — chapter XXVIII (manuscript A)"@en,
+        "Nuto soldato — compare nel — cap. XXVIII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NutoService_fictional ;
     crm:P141_assigned d:Man_Chapter_28 ;
@@ -107384,8 +107296,8 @@ d:CR_Partenza_fin a owl:NamedIndividual,
 
 d:CR_Partenza_g11 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the narrator's departure and farewell to Nuto — appears in — chapter XXXI (manuscript A) [source: chapter plan «2) (X) XXI Moglie che borbotta…]"@en,
-        "la partenza del narratore e il congedo da Nuto — compare nel — cap. XXXI (manoscritto A) [fonte: scaletta «2) (X) XXI Moglie che borbotta con…]"@it ;
+    rdfs:label "the narrator's departure and farewell to Nuto — appears in — chapter XXXI (manuscript A)"@en,
+        "la partenza del narratore e il congedo da Nuto — compare nel — cap. XXXI (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Departure_fictional ;
     crm:P141_assigned d:Man_Chapter_31 ;
@@ -107417,8 +107329,8 @@ d:CR_StoriaSanta_fin a owl:NamedIndividual,
 
 d:CR_StoriaSanta_g15 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the telling of Santa's story — appears in — chapter XXXI (manuscript A) [source: chapter plan «1) 28 Nuto soldato. 18 anni. M…]"@en,
-        "il racconto della storia di Santa — compare nel — cap. XXXI (manoscritto A) [fonte: scaletta «1) 28 Nuto soldato. 18 anni. Mia r…]"@it ;
+    rdfs:label "the telling of Santa's story — appears in — chapter XXXI (manuscript A)"@en,
+        "il racconto della storia di Santa — compare nel — cap. XXXI (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:SantaStory_fictional ;
     crm:P141_assigned d:Man_Chapter_31 ;
@@ -107548,7 +107460,7 @@ d:ER_Bathing_final a owl:NamedIndividual,
 
 d:ER_Body_Angiolina a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Angiolina [source: f. 301, 4 settembre]"@en,
+    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Angiolina"@en,
         "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Angiolina"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
@@ -107566,7 +107478,7 @@ d:ER_Body_Angiolina a owl:NamedIndividual,
 d:ER_Body_Santa_final a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
-        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo [fonte: cap. XXXII (edizione 1950) ; passo «Guardai il muro rotto, nero, della ca…]"@it ;
+        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
     crm:P141_assigned d:Santina_fictional ;
@@ -107635,8 +107547,8 @@ d:ER_Body_burial a owl:NamedIndividual,
 
 d:ER_Body_cremation_final a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — happens in the manner — pyre [source: passage «Ci pensò Baracca. Fece tagliare tan…]"@en,
-        "la sorte del corpo della donna uccisa (Santa) — avviene nel modo — rogo [fonte: passo «Ci pensò Baracca. Fece tagliare tanto…]"@it ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — happens in the manner — pyre"@en,
+        "la sorte del corpo della donna uccisa (Santa) — avviene nel modo — rogo"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
     crm:P141_assigned d:Cremation ;
@@ -107768,8 +107680,8 @@ d:ER_DV_agent_Pistone a owl:NamedIndividual,
 
 d:ER_DV_place_final a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the beating of the women (domestic violence) — takes place at — Nizza (in the novel) [source: passage «L'anno dopo, l’unica volta che venn…]"@en,
-        "le botte alle donne (violenza in famiglia) — avviene a — Nizza (nel romanzo) [fonte: passo «L'anno dopo, l’unica volta che venni …]"@it ;
+    rdfs:label "the beating of the women (domestic violence) — takes place at — Nizza (in the novel)"@en,
+        "le botte alle donne (violenza in famiglia) — avviene a — Nizza (nel romanzo)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:DomesticViolence_fictional ;
     crm:P141_assigned d:Nizza_fictional ;
@@ -107784,8 +107696,8 @@ d:ER_DV_place_final a owl:NamedIndividual,
 
 d:ER_DV_place_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the beating of the women (domestic violence) — takes place at — Nizza (in the novel) [source: note «Peccato di Angiolina per evadere. Fugh…]"@en,
-        "le botte alle donne (violenza in famiglia) — avviene a — Nizza (nel romanzo) [fonte: appunto «Peccato di Angiolina per evadere. F…]"@it ;
+    rdfs:label "the beating of the women (domestic violence) — takes place at — Nizza (in the novel)"@en,
+        "le botte alle donne (violenza in famiglia) — avviene a — Nizza (nel romanzo)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:DomesticViolence_fictional ;
     crm:P141_assigned d:Nizza_fictional ;
@@ -107817,8 +107729,8 @@ d:ER_Discovery_victim_notes a owl:NamedIndividual,
 
 d:ER_Dispute_parroco a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the village dispute over the dead — has participant — the parish priest [source: passage «Chi non chiuse ma si mise d’attorno…]"@en,
-        "la disputa sui morti in paese — ha come partecipante — Parroco [fonte: passo «Chi non chiuse ma si mise d’attorno f…]"@it ;
+    rdfs:label "the village dispute over the dead — has participant — the parish priest"@en,
+        "la disputa sui morti in paese — ha come partecipante — Parroco"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:CorpsesDispute_fictional ;
     crm:P141_assigned d:Parroco_fictional ;
@@ -107833,8 +107745,8 @@ d:ER_Dispute_parroco a owl:NamedIndividual,
 
 d:ER_Dispute_prete a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the village dispute over the dead — has participant — the parish priest [source: note «Pinolo rievoca con lui il passato. l’A…]"@en,
-        "la disputa sui morti in paese — ha come partecipante — Parroco [fonte: appunto «Pinolo rievoca con lui il passato. …]"@it ;
+    rdfs:label "the village dispute over the dead — has participant — the parish priest"@en,
+        "la disputa sui morti in paese — ha come partecipante — Parroco"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:CorpsesDispute_fictional ;
     crm:P141_assigned d:Parroco_fictional ;
@@ -107883,8 +107795,8 @@ d:ER_Festa_Irene a owl:NamedIndividual,
 
 d:ER_Festa_Silvia_spalla a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the feast of the Buon Consiglio — has participant — Silvia [source: passage «Silvia si calmò e un bel momento mi…]"@en,
-        "la festa del Buon Consiglio — ha come partecipante — Silvia [fonte: passo «Silvia si calmò e un bel momento mi…»…]"@it ;
+    rdfs:label "the feast of the Buon Consiglio — has participant — Silvia"@en,
+        "la festa del Buon Consiglio — ha come partecipante — Silvia"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaBuonConsiglio_fictional ;
     crm:P141_assigned d:Silvia_fictional ;
@@ -107899,8 +107811,8 @@ d:ER_Festa_Silvia_spalla a owl:NamedIndividual,
 
 d:ER_Festa_place_final a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the feast of the Buon Consiglio — takes place at — sanctuary of the Buon Consiglio [source: passage «Era la festa del Buon Consiglio, di…]"@en,
-        "la festa del Buon Consiglio — si svolge a — santuario del Buon Consiglio [fonte: passo «Era la festa del Buon Consiglio, di p…]"@it ;
+    rdfs:label "the feast of the Buon Consiglio — takes place at — sanctuary of the Buon Consiglio"@en,
+        "la festa del Buon Consiglio — si svolge a — santuario del Buon Consiglio"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaBuonConsiglio_fictional ;
     crm:P141_assigned d:Santuario_BuonConsiglio_fictional ;
@@ -107915,8 +107827,8 @@ d:ER_Festa_place_final a owl:NamedIndividual,
 
 d:ER_Festa_place_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the feast of the Buon Consiglio — takes place at — sanctuary of the Buon Consiglio [source: note «Grande centro sulla festa al santuario…]"@en,
-        "la festa del Buon Consiglio — si svolge a — santuario del Buon Consiglio [fonte: appunto «Grande centro sulla festa al santua…]"@it ;
+    rdfs:label "the feast of the Buon Consiglio — takes place at — sanctuary of the Buon Consiglio"@en,
+        "la festa del Buon Consiglio — si svolge a — santuario del Buon Consiglio"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaBuonConsiglio_fictional ;
     crm:P141_assigned d:Santuario_BuonConsiglio_fictional ;
@@ -107998,8 +107910,8 @@ d:ER_Genoa_father_notes a owl:NamedIndividual,
 
 d:ER_Genoa_place_final a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the flight to Genoa and the father who fetches his daughter back — takes place at — Genoa [source: passage «Allora prese il treno per Genova, p…]"@en,
-        "la fuga a Genova e il padre che va a riprendere la figlia — si svolge a — Genova [fonte: passo «Allora prese il treno per Genova, por…]"@it ;
+    rdfs:label "the flight to Genoa and the father who fetches his daughter back — takes place at — Genoa"@en,
+        "la fuga a Genova e il padre che va a riprendere la figlia — si svolge a — Genova"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FlightToGenoa_fictional ;
     crm:P141_assigned d:Genova_fictional ;
@@ -108014,8 +107926,8 @@ d:ER_Genoa_place_final a owl:NamedIndividual,
 
 d:ER_Genoa_place_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the flight to Genoa and the father who fetches his daughter back — takes place at — Genoa [source: family tree of the characters (AP I 10, f. 2…]"@en,
-        "la fuga a Genova e il padre che va a riprendere la figlia — si svolge a — Genova [fonte: albero genealogico dei personaggi (AP I 10, …]"@it ;
+    rdfs:label "the flight to Genoa and the father who fetches his daughter back — takes place at — Genoa"@en,
+        "la fuga a Genova e il padre che va a riprendere la figlia — si svolge a — Genova"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FlightToGenoa_fictional ;
     crm:P141_assigned d:Genova_fictional ;
@@ -108334,8 +108246,8 @@ d:ER_Valino_agent_notes a owl:NamedIndividual,
 
 d:ER_Valino_victim_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Valino's tragedy — has victim — Rosina, Valino's sister-in-law [source: chapter plan «3) XXI – Donne americane Donne…]"@en,
-        "la tragedia del Valino — ha come vittima — Rosina, la cognata del Valino [fonte: scaletta «3) XXI – Donne americane Donne di …]"@it ;
+    rdfs:label "Valino's tragedy — has victim — Rosina, Valino's sister-in-law"@en,
+        "la tragedia del Valino — ha come vittima — Rosina, la cognata del Valino"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:ValinoTragedy_fictional ;
     crm:P141_assigned d:Rosina_fictional ;
@@ -108350,8 +108262,8 @@ d:ER_Valino_victim_notes a owl:NamedIndividual,
 
 d:ER_Valino_witness_final a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Valino's tragedy — has participant — Cinto [source: passage «Ha bruciato la casa, – ripeteva Cin…]"@en,
-        "la tragedia del Valino — ha come partecipante — Cinto [fonte: passo «Ha bruciato la casa, – ripeteva Cinto…]"@it ;
+    rdfs:label "Valino's tragedy — has participant — Cinto"@en,
+        "la tragedia del Valino — ha come partecipante — Cinto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:ValinoTragedy_fictional ;
     crm:P141_assigned d:Cinto_fictional ;
@@ -108366,8 +108278,8 @@ d:ER_Valino_witness_final a owl:NamedIndividual,
 
 d:ER_Valino_witness_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Valino's tragedy — has participant — Cinto [source: chapter plan «3) XXI – Donne americane Donne…]"@en,
-        "la tragedia del Valino — ha come partecipante — Cinto [fonte: scaletta «3) XXI – Donne americane Donne di …]"@it ;
+    rdfs:label "Valino's tragedy — has participant — Cinto"@en,
+        "la tragedia del Valino — ha come partecipante — Cinto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:ValinoTragedy_fictional ;
     crm:P141_assigned d:Cinto_fictional ;
@@ -108449,8 +108361,8 @@ d:ER_Visit_place_notes a owl:NamedIndividual,
 
 d:ER_Wife_final a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the narrator's departure and farewell to Nuto — has participant — Nuto's wife [source: passage «La moglie di Nuto protestò ch’erano…]"@en,
-        "la partenza del narratore e il congedo da Nuto — ha come partecipante — la moglie di Nuto [fonte: passo «La moglie di Nuto protestò ch’erano g…]"@it ;
+    rdfs:label "the narrator's departure and farewell to Nuto — has participant — Nuto's wife"@en,
+        "la partenza del narratore e il congedo da Nuto — ha come partecipante — la moglie di Nuto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Departure_fictional ;
     crm:P141_assigned d:NutoWife_fictional ;
@@ -108465,8 +108377,8 @@ d:ER_Wife_final a owl:NamedIndividual,
 
 d:ER_Wife_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the narrator's departure and farewell to Nuto — has participant — Nuto's wife [source: note «Sunto 31! Sta' attento, qui passano…» ; chapter plan «2) (X) XXI Moglie che borbotta…]"@en,
-        "la partenza del narratore e il congedo da Nuto — ha come partecipante — la moglie di Nuto [fonte: appunto «Sunto 31! Sta' attento, qui passano…» ; scaletta «2) (X) XXI Moglie che borbotta con…]"@it ;
+    rdfs:label "the narrator's departure and farewell to Nuto — has participant — Nuto's wife"@en,
+        "la partenza del narratore e il congedo da Nuto — ha come partecipante — la moglie di Nuto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Departure_fictional ;
     crm:P141_assigned d:NutoWife_fictional ;
@@ -108978,8 +108890,8 @@ d:SR_Nuto_fortune a owl:NamedIndividual,
 
 d:SR_Nuto_soldier_final a owl:NamedIndividual,
         rtfo:StateRelation ;
-    rdfs:label "Nuto — works as — soldier [source: passage «Quell’anno Nuto andò soldato, io ad…]"@en,
-        "Nuto — fa il mestiere di — soldato [fonte: passo «Quell’anno Nuto andò soldato, io ades…]"@it ;
+    rdfs:label "Nuto — works as — soldier"@en,
+        "Nuto — fa il mestiere di — soldato"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Nuto_fictional ;
     crm:P141_assigned d:soldier ;
@@ -108996,8 +108908,8 @@ d:SR_Nuto_soldier_final a owl:NamedIndividual,
 
 d:SR_Nuto_soldier_notes a owl:NamedIndividual,
         rtfo:StateRelation ;
-    rdfs:label "Nuto — works as — soldier [source: chapter plan «19. Cinto e festa lontana 20. …]"@en,
-        "Nuto — fa il mestiere di — soldato [fonte: scaletta «19. Cinto e festa lontana 20. Scop…]"@it ;
+    rdfs:label "Nuto — works as — soldier"@en,
+        "Nuto — fa il mestiere di — soldato"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Nuto_fictional ;
     crm:P141_assigned d:soldier ;
@@ -109124,8 +109036,8 @@ d:StateRelation_5 a owl:NamedIndividual,
 
 d:StateRelation_6 a owl:NamedIndividual,
         rtfo:StateRelation ;
-    rdfs:label "Nuto — works as — clarinet player [source: passage «Di Nuto musicante avevo avuto notiz…]"@en,
-        "Nuto — fa il mestiere di — suonatore di clarinetto [fonte: passo «Di Nuto musicante avevo avuto notizie…]"@it ;
+    rdfs:label "Nuto — works as — clarinet player"@en,
+        "Nuto — fa il mestiere di — suonatore di clarinetto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Nuto_fictional ;
     crm:P141_assigned d:clarinetPlayer ;
@@ -149941,6 +149853,25 @@ d:rdg_app_X_9_1 a owl:NamedIndividual,
     cao:wasCorrectedTo d:rdg_app_X_9_2 ;
     rtfo:phaseLabel "1" .
 
+g:apparato-grasso a owl:NamedIndividual,
+        prov:Entity ;
+    rdfs:label "Genetic apparatus of the Grasso 2020 critical edition"@en,
+        "Apparato genetico dell'edizione critica Grasso 2020"@it ;
+    dcterms:description "The apparatus entries of M. Grasso's critical edition (2020), encoded by Giuseppe Arena with the Critical Apparatus Ontology: one reading per witness and phase. The apparatus notes (crm:P3_has_note) are by M. Grasso, reproduced with her permission. Entries with rtfo:apparatusWarning have a reading order to be checked against the edition."@en,
+        "Le voci d'apparato dell'edizione critica di M. Grasso (2020), codificate da Giuseppe Arena con la Critical Apparatus Ontology: una lezione per testimone e per fase. Le note d'apparato (crm:P3_has_note) sono di M. Grasso, riprodotte con la sua autorizzazione. Le voci con rtfo:apparatusWarning hanno un ordine delle lezioni da verificare sull'edizione."@it ;
+    prov:wasAttributedTo d:GiuseppeArena ;
+    prov:wasDerivedFrom d:Grasso2020 .
+
+g:rtfo a owl:NamedIndividual,
+        prov:Entity ;
+    rdfs:label "RTFO: attributions, texts, avant-text, characters and places"@en,
+        "RTFO: attribuzioni, testi, avantesto, personaggi e luoghi"@it ;
+    dcterms:creator "Giuseppe Arena"@it ;
+    dcterms:description "Giuseppe Arena's research graph on the genesis of La luna e i falò. Each attribution (crm:E13_Attribute_Assignment) states who holds it (crm:P14_carried_out_by), on which source (rtfo:hasSource) and with which criterion (hico:hasInterpretationCriterion): attributions by other scholars (Grasso, Di Silvestro, Sichera, Vaccaneo) remain in their names. Derived shortcuts are generated only from Giuseppe Arena's attributions."@en,
+        "Grafo di ricerca di Giuseppe Arena sulla genesi della Luna e i falò. Ogni attribuzione (crm:E13_Attribute_Assignment) dice chi la sostiene (crm:P14_carried_out_by), su quale fonte (rtfo:hasSource) e con quale criterio (hico:hasInterpretationCriterion): le attribuzioni di altri studiosi (Grasso, Di Silvestro, Sichera, Vaccaneo) restano a nome loro. Le scorciatoie derivate partono solo dalle attribuzioni di Giuseppe Arena."@it ;
+    prov:wasAttributedTo d:GiuseppeArena ;
+    prov:wasDerivedFrom <https://doi.org/10.3390/h14080162> .
+
 rtfo:Archive a owl:Class ;
     rdfs:label "Archive"@en,
         "Archivio"@it ;
@@ -150231,14 +150162,14 @@ rtfo:isFictionalAnalogOf a owl:AsymmetricProperty,
 rtfo:isGeneticPartOf a owl:ObjectProperty ;
     rdfs:label "is genetic part of"@en,
         "è parte genetica di"@it ;
-    rdfs:comment "The finished work derives from the genetic work (inverse of lrmoo:R2_is_derivative_of). Derived by rule R1c only from the derivations signed by Giuseppe Arena."@en,
-        "L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata dalla regola R1c solo dalle derivazioni firmate da Giuseppe Arena."@it ;
+    rdfs:comment "The finished work derives from the genetic work (inverse of lrmoo:R2_is_derivative_of). Derived only from the derivations signed by Giuseppe Arena."@en,
+        "L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata solo dalle derivazioni firmate da Giuseppe Arena."@it ;
     rdfs:domain rtfo:GeneticWork ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range lrmoo:F1_Work ;
     rdfs:subPropertyOf lrmoo:R2i_has_derivative ;
-    skos:definition "The finished work derives from the genetic work (inverse of lrmoo:R2_is_derivative_of). Derived by rule R1c only from the derivations signed by Giuseppe Arena."@en,
-        "L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata dalla regola R1c solo dalle derivazioni firmate da Giuseppe Arena."@it .
+    skos:definition "The finished work derives from the genetic work (inverse of lrmoo:R2_is_derivative_of). Derived only from the derivations signed by Giuseppe Arena."@en,
+        "L'opera compiuta deriva dall'opera genetica (inversa di lrmoo:R2_is_derivative_of). Ricavata solo dalle derivazioni firmate da Giuseppe Arena."@it .
 
 rtfo:isGeneticWorkOf a owl:ObjectProperty ;
     rdfs:label "is realised in genetic expression"@en,
@@ -150328,10 +150259,6 @@ rtfo:refersTo a owl:ObjectProperty ;
     rdfs:subPropertyOf crm:P67_refers_to ;
     skos:definition "Entity a text is about."@en,
         "Entità di cui un testo parla."@it .
-
-<https://w3id.org/rtfo/rules/rtfo-rules.ru> a owl:NamedIndividual,
-        prov:Plan ;
-    rdfs:label "Regole di derivazione RTFO (SPARQL 1.1 Update)"@it .
 
 role:epigenetic a crm:E55_Type,
         skos:Concept ;
@@ -151011,8 +150938,8 @@ d:Burial a crm:E55_Type,
 
 d:CR_Ascesa_g12 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the final ascent to Santa's place — appears in — chapter XXXI (manuscript A) [source: chapter plan ««Devi essere figlio di una sig…]"@en,
-        "l'ascesa finale verso il luogo di Santa — compare nel — cap. XXXI (manoscritto A) [fonte: scaletta ««Devi essere figlio di una signora…]"@it ;
+    rdfs:label "the final ascent to Santa's place — appears in — chapter XXXI (manuscript A)"@en,
+        "l'ascesa finale verso il luogo di Santa — compare nel — cap. XXXI (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Ascent_fictional ;
     crm:P141_assigned d:Man_Chapter_31 ;
@@ -151028,8 +150955,8 @@ d:CR_Ascesa_g12 a owl:NamedIndividual,
 
 d:CR_Ascesa_g13 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the final ascent to Santa's place — appears in — chapter XXXI (manuscript A) [source: chapter plan «19. Cinto e festa lontana 20. …]"@en,
-        "l'ascesa finale verso il luogo di Santa — compare nel — cap. XXXI (manoscritto A) [fonte: scaletta «19. Cinto e festa lontana 20. Scop…]"@it ;
+    rdfs:label "the final ascent to Santa's place — appears in — chapter XXXI (manuscript A)"@en,
+        "l'ascesa finale verso il luogo di Santa — compare nel — cap. XXXI (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Ascent_fictional ;
     crm:P141_assigned d:Man_Chapter_31 ;
@@ -151045,8 +150972,8 @@ d:CR_Ascesa_g13 a owl:NamedIndividual,
 
 d:CR_Bagno_g13 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the discovery of women: Irene in the water — appears in — chapter XX (manuscript A) [source: chapter plan «19. Cinto e festa lontana 20. …]"@en,
-        "la scoperta delle donne: Irene nell'acqua — compare nel — cap. XX (manoscritto A) [fonte: scaletta «19. Cinto e festa lontana 20. Scop…]"@it ;
+    rdfs:label "the discovery of women: Irene in the water — appears in — chapter XX (manuscript A)"@en,
+        "la scoperta delle donne: Irene nell'acqua — compare nel — cap. XX (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Bathing_fictional ;
     crm:P141_assigned d:Man_Chapter_20 ;
@@ -151062,8 +150989,8 @@ d:CR_Bagno_g13 a owl:NamedIndividual,
 
 d:CR_BuonConsiglio_g11 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the feast of the Buon Consiglio — appears in — chapter XXVII (manuscript A) [source: chapter plan «3) XXI – Donne americane Donne…]"@en,
-        "la festa del Buon Consiglio — compare nel — cap. XXVII (manoscritto A) [fonte: scaletta «3) XXI – Donne americane Donne di …]"@it ;
+    rdfs:label "the feast of the Buon Consiglio — appears in — chapter XXVII (manuscript A)"@en,
+        "la festa del Buon Consiglio — compare nel — cap. XXVII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaBuonConsiglio_fictional ;
     crm:P141_assigned d:Man_Chapter_27 ;
@@ -151080,7 +151007,7 @@ d:CR_BuonConsiglio_g11 a owl:NamedIndividual,
 d:CR_BuonConsiglio_g12 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
     rdfs:label "the feast of the Buon Consiglio — appears in — chapter XXVIII (manuscript A)"@en,
-        "la festa del Buon Consiglio — compare nel — cap. XXVIII (manoscritto A) [fonte: scaletta ««Devi essere figlio di una signora…]"@it ;
+        "la festa del Buon Consiglio — compare nel — cap. XXVIII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaBuonConsiglio_fictional ;
     crm:P141_assigned d:Man_Chapter_28 ;
@@ -151096,8 +151023,8 @@ d:CR_BuonConsiglio_g12 a owl:NamedIndividual,
 
 d:CR_BuonConsiglio_g13 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the feast of the Buon Consiglio — appears in — chapter XXX (manuscript A) [source: chapter plan «19. Cinto e festa lontana 20. …]"@en,
-        "la festa del Buon Consiglio — compare nel — cap. XXX (manoscritto A) [fonte: scaletta «19. Cinto e festa lontana 20. Scop…]"@it ;
+    rdfs:label "the feast of the Buon Consiglio — appears in — chapter XXX (manuscript A)"@en,
+        "la festa del Buon Consiglio — compare nel — cap. XXX (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaBuonConsiglio_fictional ;
     crm:P141_assigned d:Man_Chapter_30 ;
@@ -151113,7 +151040,7 @@ d:CR_BuonConsiglio_g13 a owl:NamedIndividual,
 
 d:CR_BuonConsiglio_g15 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the feast of the Buon Consiglio — appears in — chapter XXX (manuscript A) [source: chapter plan «1) 28 Nuto soldato. 18 anni. M…]"@en,
+    rdfs:label "the feast of the Buon Consiglio — appears in — chapter XXX (manuscript A)"@en,
         "la festa del Buon Consiglio — compare nel — cap. XXX (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaBuonConsiglio_fictional ;
@@ -151130,8 +151057,8 @@ d:CR_BuonConsiglio_g15 a owl:NamedIndividual,
 
 d:CR_FestaLontana_g12 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — appears in — chapter XIX (manuscript A) [source: chapter plan ««Devi essere figlio di una sig…]"@en,
-        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — compare nel — cap. XIX (manoscritto A) [fonte: scaletta ««Devi essere figlio di una signora…]"@it ;
+    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — appears in — chapter XIX (manuscript A)"@en,
+        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — compare nel — cap. XIX (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaLontana_fictional ;
     crm:P141_assigned d:Man_Chapter_19 ;
@@ -151147,8 +151074,8 @@ d:CR_FestaLontana_g12 a owl:NamedIndividual,
 
 d:CR_FestaLontana_g13 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — appears in — chapter XIX (manuscript A) [source: chapter plan «19. Cinto e festa lontana 20. …]"@en,
-        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — compare nel — cap. XIX (manoscritto A) [fonte: scaletta «19. Cinto e festa lontana 20. Scop…]"@it ;
+    rdfs:label "the distant feast at Canelli (the narrator left to guard the Mora) — appears in — chapter XIX (manuscript A)"@en,
+        "la festa lontana a Canelli (il narratore lasciato a guardia della Mora) — compare nel — cap. XIX (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FestaLontana_fictional ;
     crm:P141_assigned d:Man_Chapter_19 ;
@@ -151164,8 +151091,8 @@ d:CR_FestaLontana_g13 a owl:NamedIndividual,
 
 d:CR_IreneArturo_g11 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the story of Irene and Arturo — appears in — chapter XXVIII (manuscript A) [source: chapter plan «3) XXI – Donne americane Donne…]"@en,
-        "la storia di Irene e Arturo — compare nel — cap. XXVIII (manoscritto A) [fonte: scaletta «3) XXI – Donne americane Donne di …]"@it ;
+    rdfs:label "the story of Irene and Arturo — appears in — chapter XXVIII (manuscript A)"@en,
+        "la storia di Irene e Arturo — compare nel — cap. XXVIII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:IreneArturo_fictional ;
     crm:P141_assigned d:Man_Chapter_28 ;
@@ -151181,8 +151108,8 @@ d:CR_IreneArturo_g11 a owl:NamedIndividual,
 
 d:CR_IreneArturo_g12 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the story of Irene and Arturo — appears in — chapter XXVIII (manuscript A) [source: chapter plan ««Devi essere figlio di una sig…]"@en,
-        "la storia di Irene e Arturo — compare nel — cap. XXVIII (manoscritto A) [fonte: scaletta ««Devi essere figlio di una signora…]"@it ;
+    rdfs:label "the story of Irene and Arturo — appears in — chapter XXVIII (manuscript A)"@en,
+        "la storia di Irene e Arturo — compare nel — cap. XXVIII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:IreneArturo_fictional ;
     crm:P141_assigned d:Man_Chapter_28 ;
@@ -151198,8 +151125,8 @@ d:CR_IreneArturo_g12 a owl:NamedIndividual,
 
 d:CR_IreneArturo_g15 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the story of Irene and Arturo — appears in — chapter XXVIII (manuscript A) [source: chapter plan «1) 28 Nuto soldato. 18 anni. M…]"@en,
-        "la storia di Irene e Arturo — compare nel — cap. XXVIII (manoscritto A) [fonte: scaletta «1) 28 Nuto soldato. 18 anni. Mia r…]"@it ;
+    rdfs:label "the story of Irene and Arturo — appears in — chapter XXVIII (manuscript A)"@en,
+        "la storia di Irene e Arturo — compare nel — cap. XXVIII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:IreneArturo_fictional ;
     crm:P141_assigned d:Man_Chapter_28 ;
@@ -151232,8 +151159,8 @@ d:CR_MoraVista_g7 a owl:NamedIndividual,
 
 d:CR_Mora_CP2 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the stories of the Mora, the narrator's adolescence — appears in — chapter VI (manuscript A) [source: chapter plan on f. 288v]"@en,
-        "le storie della Mora, l'adolescenza del narratore — compare nel — cap. VI (manoscritto A) [fonte: scaletta di c. 288v]"@it ;
+    rdfs:label "the stories of the Mora, the narrator's adolescence — appears in — chapter VI (manuscript A)"@en,
+        "le storie della Mora, l'adolescenza del narratore — compare nel — cap. VI (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:MoraPast_fictional ;
     crm:P141_assigned d:Man_Chapter_6 ;
@@ -151266,8 +151193,8 @@ d:CR_Mora_g9 a owl:NamedIndividual,
 
 d:CR_Nido_g11 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the girls and the Nido — appears in — chapter XXV (manuscript A) [source: chapter plan «3) XXI – Donne americane Donne…]"@en,
-        "le ragazze e il Nido — compare nel — cap. XXV (manoscritto A) [fonte: scaletta «3) XXI – Donne americane Donne di …]"@it ;
+    rdfs:label "the girls and the Nido — appears in — chapter XXV (manuscript A)"@en,
+        "le ragazze e il Nido — compare nel — cap. XXV (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NidoGirls_fictional ;
     crm:P141_assigned d:Man_Chapter_25 ;
@@ -151283,8 +151210,8 @@ d:CR_Nido_g11 a owl:NamedIndividual,
 
 d:CR_Nido_g12 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the girls and the Nido — appears in — chapter XXII (manuscript A) [source: chapter plan ««Devi essere figlio di una sig…]"@en,
-        "le ragazze e il Nido — compare nel — cap. XXII (manoscritto A) [fonte: scaletta ««Devi essere figlio di una signora…]"@it ;
+    rdfs:label "the girls and the Nido — appears in — chapter XXII (manuscript A)"@en,
+        "le ragazze e il Nido — compare nel — cap. XXII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NidoGirls_fictional ;
     crm:P141_assigned d:Man_Chapter_22 ;
@@ -151300,8 +151227,8 @@ d:CR_Nido_g12 a owl:NamedIndividual,
 
 d:CR_Nido_g13 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the girls and the Nido — appears in — chapter XXII (manuscript A) [source: chapter plan «19. Cinto e festa lontana 20. …]"@en,
-        "le ragazze e il Nido — compare nel — cap. XXII (manoscritto A) [fonte: scaletta «19. Cinto e festa lontana 20. Scop…]"@it ;
+    rdfs:label "the girls and the Nido — appears in — chapter XXII (manuscript A)"@en,
+        "le ragazze e il Nido — compare nel — cap. XXII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NidoGirls_fictional ;
     crm:P141_assigned d:Man_Chapter_22 ;
@@ -151317,8 +151244,8 @@ d:CR_Nido_g13 a owl:NamedIndividual,
 
 d:CR_Nido_g14 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the girls and the Nido — appears in — chapter XXII (manuscript A) [source: chapter plan «22 Capii che l'agitazione era …]"@en,
-        "le ragazze e il Nido — compare nel — cap. XXII (manoscritto A) [fonte: scaletta «22 Capii che l'agitazione era il n…]"@it ;
+    rdfs:label "the girls and the Nido — appears in — chapter XXII (manuscript A)"@en,
+        "le ragazze e il Nido — compare nel — cap. XXII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NidoGirls_fictional ;
     crm:P141_assigned d:Man_Chapter_22 ;
@@ -151334,8 +151261,8 @@ d:CR_Nido_g14 a owl:NamedIndividual,
 
 d:CR_NutoSoldato_g13 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "Nuto as a soldier — appears in — chapter XXVIII (manuscript A) [source: chapter plan «19. Cinto e festa lontana 20. …]"@en,
-        "Nuto soldato — compare nel — cap. XXVIII (manoscritto A) [fonte: scaletta «19. Cinto e festa lontana 20. Scop…]"@it ;
+    rdfs:label "Nuto as a soldier — appears in — chapter XXVIII (manuscript A)"@en,
+        "Nuto soldato — compare nel — cap. XXVIII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NutoService_fictional ;
     crm:P141_assigned d:Man_Chapter_28 ;
@@ -151351,8 +151278,8 @@ d:CR_NutoSoldato_g13 a owl:NamedIndividual,
 
 d:CR_NutoSoldato_g15 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "Nuto as a soldier — appears in — chapter XXVIII (manuscript A) [source: chapter plan «1) 28 Nuto soldato. 18 anni. M…]"@en,
-        "Nuto soldato — compare nel — cap. XXVIII (manoscritto A) [fonte: scaletta «1) 28 Nuto soldato. 18 anni. Mia r…]"@it ;
+    rdfs:label "Nuto as a soldier — appears in — chapter XXVIII (manuscript A)"@en,
+        "Nuto soldato — compare nel — cap. XXVIII (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:NutoService_fictional ;
     crm:P141_assigned d:Man_Chapter_28 ;
@@ -151368,8 +151295,8 @@ d:CR_NutoSoldato_g15 a owl:NamedIndividual,
 
 d:CR_Partenza_g15 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the narrator's departure and farewell to Nuto — appears in — chapter XXXI (manuscript A) [source: chapter plan «1) 28 Nuto soldato. 18 anni. M…]"@en,
-        "la partenza del narratore e il congedo da Nuto — compare nel — cap. XXXI (manoscritto A) [fonte: scaletta «1) 28 Nuto soldato. 18 anni. Mia r…]"@it ;
+    rdfs:label "the narrator's departure and farewell to Nuto — appears in — chapter XXXI (manuscript A)"@en,
+        "la partenza del narratore e il congedo da Nuto — compare nel — cap. XXXI (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Departure_fictional ;
     crm:P141_assigned d:Man_Chapter_31 ;
@@ -151385,8 +151312,8 @@ d:CR_Partenza_g15 a owl:NamedIndividual,
 
 d:CR_StoriaSanta_g16 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "the telling of Santa's story — appears in — chapter XXXI (manuscript A) [source: chapter plan «3) 28-29-30. Adesso a Canelli …]"@en,
-        "il racconto della storia di Santa — compare nel — cap. XXXI (manoscritto A) [fonte: scaletta «3) 28-29-30. Adesso a Canelli avev…]"@it ;
+    rdfs:label "the telling of Santa's story — appears in — chapter XXXI (manuscript A)"@en,
+        "il racconto della storia di Santa — compare nel — cap. XXXI (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:SantaStory_fictional ;
     crm:P141_assigned d:Man_Chapter_31 ;
@@ -151419,8 +151346,8 @@ d:CR_Valino_g11 a owl:NamedIndividual,
 
 d:CR_Valino_g12 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "Valino's tragedy — appears in — chapter XXVI (manuscript A) [source: chapter plan ««Devi essere figlio di una sig…]"@en,
-        "la tragedia del Valino — compare nel — cap. XXVI (manoscritto A) [fonte: scaletta ««Devi essere figlio di una signora…]"@it ;
+    rdfs:label "Valino's tragedy — appears in — chapter XXVI (manuscript A)"@en,
+        "la tragedia del Valino — compare nel — cap. XXVI (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:ValinoTragedy_fictional ;
     crm:P141_assigned d:Man_Chapter_26 ;
@@ -151436,8 +151363,8 @@ d:CR_Valino_g12 a owl:NamedIndividual,
 
 d:CR_Valino_g13 a owl:NamedIndividual,
         rtfo:ChapterRelation ;
-    rdfs:label "Valino's tragedy — appears in — chapter XXVI (manuscript A) [source: chapter plan «19. Cinto e festa lontana 20. …]"@en,
-        "la tragedia del Valino — compare nel — cap. XXVI (manoscritto A) [fonte: scaletta «19. Cinto e festa lontana 20. Scop…]"@it ;
+    rdfs:label "Valino's tragedy — appears in — chapter XXVI (manuscript A)"@en,
+        "la tragedia del Valino — compare nel — cap. XXVI (manoscritto A)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:ValinoTragedy_fictional ;
     crm:P141_assigned d:Man_Chapter_26 ;
@@ -151467,8 +151394,8 @@ d:Drawing_API10288_casa a owl:NamedIndividual,
 
 d:ER_Body_Santa_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter [source: note «Perché Pinolo non la dissotterrò subit…]"@en,
-        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo [fonte: appunto «Perché Pinolo non la dissotterrò su…]"@it ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
     hico:hasInterpretationCriterion crit:criticalInterpretation ;
     crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
     crm:P141_assigned d:Santina_fictional ;
@@ -151484,8 +151411,8 @@ d:ER_Body_Santa_notes a owl:NamedIndividual,
 
 d:ER_Body_cremation_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — happens in the manner — pyre [source: f. 293v, scaletta «2»]"@en,
-        "la sorte del corpo della donna uccisa (Santa) — avviene nel modo — rogo [fonte: c. 293v, scaletta «2»]"@it ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — happens in the manner — pyre"@en,
+        "la sorte del corpo della donna uccisa (Santa) — avviene nel modo — rogo"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
     crm:P141_assigned d:Cremation ;
@@ -151501,8 +151428,8 @@ d:ER_Body_cremation_notes a owl:NamedIndividual,
 
 d:ER_Discovery_victim_dA a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) [source: app_XII_35]"@en,
-        "la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) [fonte: Apparato, cap. XII]"@it ;
+    rdfs:label "the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X)"@en,
+        "la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:DiscoveryCorpses_fictional ;
     crm:P141_assigned d:RepublicanSpies_fictional ;
@@ -151518,8 +151445,8 @@ d:ER_Discovery_victim_dA a owl:NamedIndividual,
 
 d:ER_Discovery_victim_final a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X) [source: passage «C'era che uno, scassando un incolto…]"@en,
-        "la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X) [fonte: passo «C'era che uno, scassando un incolto, …]"@it ;
+    rdfs:label "the discovery of the corpses on the hill — has victim — the two Republican spies (ch. X)"@en,
+        "la scoperta dei cadaveri sulla collina — ha come vittima — le due spie repubblichine (cap. X)"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:DiscoveryCorpses_fictional ;
     crm:P141_assigned d:RepublicanSpies_fictional ;
@@ -151552,8 +151479,8 @@ d:ER_Festa_Gisella a owl:NamedIndividual,
 
 d:ER_Valino_victim_final a owl:NamedIndividual,
         rtfo:EventRelation ;
-    rdfs:label "Valino's tragedy — has victim — Rosina, Valino's sister-in-law [source: app_XVI_64 ; passage «Ha bruciato la casa, – ripeteva Cin…]"@en,
-        "la tragedia del Valino — ha come vittima — Rosina, la cognata del Valino [fonte: Apparato, cap. XVI: il nome Rosina entra nel… ; passo «Ha bruciato la casa, – ripeteva Cinto…]"@it ;
+    rdfs:label "Valino's tragedy — has victim — Rosina, Valino's sister-in-law"@en,
+        "la tragedia del Valino — ha come vittima — Rosina, la cognata del Valino"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:ValinoTragedy_fictional ;
     crm:P141_assigned d:Rosina_fictional ;
@@ -152257,8 +152184,8 @@ d:StateRelation_2 a owl:NamedIndividual,
 
 d:StateRelation_4 a owl:NamedIndividual,
         rtfo:StateRelation ;
-    rdfs:label "Nuto — works as — clarinet player [source: note «Di Nuto musicante sentii parlare a Oak…]"@en,
-        "Nuto — fa il mestiere di — suonatore di clarinetto [fonte: appunto «Di Nuto musicante sentii parlare a …]"@it ;
+    rdfs:label "Nuto — works as — clarinet player"@en,
+        "Nuto — fa il mestiere di — suonatore di clarinetto"@it ;
     hico:hasInterpretationCriterion crit:statedInSource ;
     crm:P140_assigned_attribute_to d:Nuto_fictional ;
     crm:P141_assigned d:clarinetPlayer ;
@@ -213860,15 +213787,6 @@ d:rdg_app_X_9_T a owl:NamedIndividual,
     rdf:value "un giardino" ;
     cao:isWitnessedBy d:E_Edition1950b .
 
-g:apparato-grasso a owl:NamedIndividual,
-        prov:Entity ;
-    rdfs:label "Genetic apparatus of the Grasso 2020 critical edition"@en,
-        "Apparato genetico dell'edizione critica Grasso 2020"@it ;
-    dcterms:description "The apparatus entries of M. Grasso's critical edition (2020), encoded by Giuseppe Arena with the Critical Apparatus Ontology: one reading per witness and phase. The apparatus notes (crm:P3_has_note) are by M. Grasso, reproduced with her permission. Entries with rtfo:apparatusWarning have a reading order to be checked against the edition."@en,
-        "Le voci d'apparato dell'edizione critica di M. Grasso (2020), codificate da Giuseppe Arena con la Critical Apparatus Ontology: una lezione per testimone e per fase. Le note d'apparato (crm:P3_has_note) sono di M. Grasso, riprodotte con la sua autorizzazione. Le voci con rtfo:apparatusWarning hanno un ordine delle lezioni da verificare sull'edizione."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom d:Grasso2020 .
-
 rtfo:CriticalEdition a owl:Class ;
     rdfs:label "Critical edition"@en,
         "Edizione critica"@it ;
@@ -213971,8 +213889,8 @@ rtfo:carriedOutBy a owl:ObjectProperty ;
         prov:wasAssociatedWith ;
     skos:definition "Real agent (author, witness, scholar, software) who carries out the activity or signs the attribution."@en,
         "Agente reale (autore, testimone, studioso, software) che compie l'attività o firma l'attribuzione."@it ;
-    skos:scopeNote "Used for genetic operations (rule R0 also writes crm:P14_carried_out_by); attributions use crm:P14_carried_out_by directly."@en,
-        "Usata per le operazioni genetiche (la regola R0 scrive anche crm:P14_carried_out_by); le attribuzioni usano direttamente crm:P14_carried_out_by."@it .
+    skos:scopeNote "Used for genetic operations; attributions use crm:P14_carried_out_by directly."@en,
+        "Usata per le operazioni genetiche; le attribuzioni usano direttamente crm:P14_carried_out_by."@it .
 
 rtfo:isInspiredBy a owl:ObjectProperty ;
     rdfs:label "is inspired by"@en,
@@ -271562,17 +271480,6 @@ d:Return_fictional a owl:NamedIndividual,
     rtfo:hasStoryTime d:TS_story_Return ;
     rtfo:isFictionalAnalogOf d:SoggiorniSantoStefano_real .
 
-d:derivazione a owl:NamedIndividual,
-        prov:Activity ;
-    rdfs:label "Application of the RTFO derivation rules"@en,
-        "Applicazione delle regole di derivazione RTFO"@it ;
-    prov:endedAtTime "2026-12-06T16:41:52+00:00"^^xsd:dateTime ;
-    prov:startedAtTime "2026-12-06T16:37:30+00:00"^^xsd:dateTime ;
-    prov:used g:apparato-grasso,
-        g:rtfo,
-        <https://w3id.org/rtfo/rules/rtfo-rules.ru> ;
-    prov:wasAssociatedWith d:GiuseppeArena .
-
 rtfo:ChapterPlan a owl:Class ;
     rdfs:label "Chapter plan"@en,
         "Scaletta"@it ;
@@ -272050,16 +271957,6 @@ d:TextChunk_10 a owl:NamedIndividual,
         d:HearingOfNuto_fictional,
         d:Nuto_fictional,
         d:Oakland_fictional .
-
-g:rtfo a owl:NamedIndividual,
-        prov:Entity ;
-    rdfs:label "RTFO: attributions, texts, avant-text, characters and places"@en,
-        "RTFO: attribuzioni, testi, avantesto, personaggi e luoghi"@it ;
-    dcterms:creator "Giuseppe Arena"@it ;
-    dcterms:description "Giuseppe Arena's research graph on the genesis of La luna e i falò. Each attribution (crm:E13_Attribute_Assignment) states who holds it (crm:P14_carried_out_by), on which source (rtfo:hasSource) and with which criterion (hico:hasInterpretationCriterion): attributions by other scholars (Grasso, Di Silvestro, Sichera, Vaccaneo) remain in their names. Derived shortcuts are generated only from Giuseppe Arena's attributions."@en,
-        "Grafo di ricerca di Giuseppe Arena sulla genesi della Luna e i falò. Ogni attribuzione (crm:E13_Attribute_Assignment) dice chi la sostiene (crm:P14_carried_out_by), su quale fonte (rtfo:hasSource) e con quale criterio (hico:hasInterpretationCriterion): le attribuzioni di altri studiosi (Grasso, Di Silvestro, Sichera, Vaccaneo) restano a nome loro. Le scorciatoie derivate partono solo dalle attribuzioni di Giuseppe Arena."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom <https://doi.org/10.3390/h14080162> .
 
 rtfo:RealToFictionalTransformation a owl:Class ;
     rdfs:label "Real-to-fictional transformation"@en,
@@ -274492,8 +274389,8 @@ d:Matteo_fictional a owl:NamedIndividual,
 rtfo:isGuidedBy a owl:ObjectProperty ;
     rdfs:label "is guided by"@en,
         "è guidata da"@it ;
-    rdfs:comment "The writing of an expression (F28) followed a plan (chapter plan, list of characters) without the text of the plan passing into it. A plan may be carried out in part or not at all, as crm:P15_was_influenced_by allows; a textual passage is a derivation (lrmoo:R76_is_derivative_of). Derived by rule R1b from the guidance assignments signed by Giuseppe Arena."@en,
-        "La stesura di un'espressione (F28) ha seguito un piano (scaletta, elenco di personaggi) senza che il testo del piano vi passasse. Un piano può essere eseguito in parte o non esserlo affatto, come ammette crm:P15_was_influenced_by; un passaggio di testo è invece una derivazione (lrmoo:R76_is_derivative_of). Ricavata dalla regola R1b dalle attribuzioni di guida firmate da Giuseppe Arena."@it ;
+    rdfs:comment "The writing of an expression (F28) followed a plan (chapter plan, list of characters) without the text of the plan passing into it. A plan may be carried out in part or not at all, as crm:P15_was_influenced_by allows; a textual passage is a derivation (lrmoo:R76_is_derivative_of). Derived from the guidance assignments signed by Giuseppe Arena."@en,
+        "La stesura di un'espressione (F28) ha seguito un piano (scaletta, elenco di personaggi) senza che il testo del piano vi passasse. Un piano può essere eseguito in parte o non esserlo affatto, come ammette crm:P15_was_influenced_by; un passaggio di testo è invece una derivazione (lrmoo:R76_is_derivative_of). Ricavata dalle attribuzioni di guida firmate da Giuseppe Arena."@it ;
     rdfs:domain lrmoo:F28_Expression_Creation ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:range crm:E29_Design_or_Procedure ;
@@ -274679,8 +274576,8 @@ rtfo:ChapterRelation a owl:Class ;
 rtfo:DerivationAssignment a owl:Class ;
     rdfs:label "Derivation assignment"@en,
         "Attribuzione di derivazione"@it ;
-    rdfs:comment "States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena rule R1 generates rtfo:evolvesTo between expressions and rule R1c rtfo:isGeneticPartOf between works."@en,
-        "Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo fra espressioni e la regola R1c rtfo:isGeneticPartOf fra opere."@it ;
+    rdfs:comment "States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena are derived rtfo:evolvesTo between expressions and rtfo:isGeneticPartOf between works."@en,
+        "Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena si ricavano rtfo:evolvesTo fra espressioni e rtfo:isGeneticPartOf fra opere."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom [ a owl:Class ;
@@ -274692,8 +274589,8 @@ rtfo:DerivationAssignment a owl:Class ;
             owl:onProperty rtfo:hasSubject ],
         prov:Activity,
         rtfo:Attribution ;
-    skos:definition "States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena rule R1 generates rtfo:evolvesTo between expressions and rule R1c rtfo:isGeneticPartOf between works."@en,
-        "Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena la regola R1 genera rtfo:evolvesTo fra espressioni e la regola R1c rtfo:isGeneticPartOf fra opere."@it .
+    skos:definition "States that one expression derives from another (lrmoo:R76_is_derivative_of, the default) or that one work derives from another (lrmoo:R2_is_derivative_of, as the finished work from its genetic work): rtfo:hasSubject = target, rtfo:hasObject = source, rtfo:assignsRelationPropertyOfType = the property (subproperties of P140, P141, P177). From the derivations signed by Giuseppe Arena are derived rtfo:evolvesTo between expressions and rtfo:isGeneticPartOf between works."@en,
+        "Afferma che un'espressione deriva da un'altra (lrmoo:R76_is_derivative_of, il caso di default) o che un'opera deriva da un'altra (lrmoo:R2_is_derivative_of, come l'opera compiuta dalla sua opera genetica): rtfo:hasSubject = punto d'arrivo, rtfo:hasObject = fonte, rtfo:assignsRelationPropertyOfType = la proprietà (sottoproprietà di P140, P141, P177). Dalle derivazioni firmate da Giuseppe Arena si ricavano rtfo:evolvesTo fra espressioni e rtfo:isGeneticPartOf fra opere."@it .
 
 role:endogenetic a crm:E55_Type,
         skos:Concept ;
@@ -275008,7 +274905,6 @@ d:Pub_Chapter_27 a owl:NamedIndividual,
         d:Rosina_fictional .
 
 d:E_Appunti_API10 a owl:NamedIndividual,
-        prov:Entity,
         rtfo:GeneticExpression ;
     rdfs:label "Preparatory notes (AP I 10, cc. 287–301, and notes on the folios of the manuscript)"@en,
         "Appunti preparatori (AP I 10, cc. 287-301 e appunti nelle carte del manoscritto)"@it ;
@@ -275062,12 +274958,7 @@ d:E_Appunti_API10 a owl:NamedIndividual,
         d:TextualUnit_5,
         d:TextualUnit_6,
         d:TextualUnit_7,
-        d:TextualUnit_8 ;
-    dcterms:description "Triples inferred by rules R4/R5 (563 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (563 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione .
+        d:TextualUnit_8 .
 
 rtfo:EventRelation a owl:Class ;
     rdfs:label "Event attribution"@en,
@@ -275678,40 +275569,22 @@ rtfo:ApparatusEntry a owl:Class ;
         "Voce dell'apparato genetico (lemma, lezioni, testimone, fasi), ricavata dall'edizione critica (Grasso 2020)."@it .
 
 d:E_Edition1950b a owl:NamedIndividual,
-        prov:Entity,
         rtfo:CompleteExpression ;
     rdfs:label "Second edition, Einaudi, October 1950 (base text of Grasso 2020 and Oscar 2021)"@en,
         "Seconda edizione, Einaudi, ottobre 1950 (testo base di Grasso 2020 e Oscar 2021)"@it ;
-    dcterms:description "Triples inferred by rules R4/R5 (1142 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (1142 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione ;
     rtfo:evolvesFrom d:E_Edition1950a .
 
 d:E_Typescript_FE16RomanziIV a owl:NamedIndividual,
-        prov:Entity,
         rtfo:CompleteExpression ;
     rdfs:label "Typescript dA (FE 16)"@en,
         "Dattiloscritto dA (FE 16)"@it ;
     lrmoo:R76_is_derivative_of d:E_Manuscript_API10 ;
-    dcterms:description "Triples inferred by rules R4/R5 (570 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (570 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione ;
     rtfo:evolvesFrom d:E_Manuscript_API10 .
 
 d:E_Manuscript_API10 a owl:NamedIndividual,
-        prov:Entity,
         rtfo:CompleteExpression ;
     rdfs:label "Manuscript A (AP I 10)"@en,
         "Manoscritto A (AP I 10)"@it ;
-    dcterms:description "Triples inferred by rules R4/R5 (819 triples), from the attributions by Giuseppe Arena and from the mentions (g:menzioni)."@en,
-        "Triple dedotte dalle regole R4/R5 (819 triple), dalle attribuzioni di Giuseppe Arena e dalle menzioni (g:menzioni)."@it ;
-    prov:wasAttributedTo d:GiuseppeArena ;
-    prov:wasDerivedFrom g:rtfo ;
-    prov:wasGeneratedBy d:derivazione ;
     rtfo:evolvesFrom d:E_Appunti_API10 .
 
 cao:Reading a owl:Class ;
