@@ -25,6 +25,7 @@
 | `docs/` | GitHub Pages: ontology documentation made with pyLODE (`ontology/index.html`, Italian `index-it.html`, vocabularies, apparatus module), bilingual index with usage counts, SPARQL page |
 | `endpoint/` | local Fuseki SPARQL server (Docker) |
 | `w3id/` | redirect rules for w3id.org |
+| `rtfo_ontology/` | **version 1.0 (2025)**, the ontology published with the article in *Humanities*: kept unchanged for reference (also in tag `v1.0`); not used by 1.1.0 |
 
 ## Data in numbers (1.1.0)
 536 attributions (455 by G. Arena; 62 by M. Grasso; 12 by A. Di Silvestro; 4 by F. Vaccaneo; 3 by A. Sichera), each with source and interpretation criterion; 117 operations (104 on fictional entities); 322 pages and 224 zones of the manuscript and the notes; 5,398 apparatus entries of the critical edition.
@@ -49,4 +50,4 @@ Shortcuts (`rtfo:evolvesTo`, `rtfo:isAvantTextOf`, `rtfo:isFictionalAnalogOf`) a
 See `LICENSE`. Ontology and public data CC BY 4.0; code MIT.
 
 ## Versions
-1.0 (2025): `rtfo_ontology/rtfo_v1.0_abox.owl` in the history of this repository. 1.1: see `CHANGELOG.md`.
+1.0 (2025): `rtfo_ontology/rtfo_v1.0_abox.owl`, kept unchanged in this folder and in tag `v1.0` (release *RTFO 1.0 (2025)*). 1.1.0: see `CHANGELOG.md` and release *RTFO 1.1.0*.
