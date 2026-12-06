@@ -2910,6 +2910,114 @@ d:ER_Bathing_place_Belbo a owl:NamedIndividual,
     rtfo:hasSubject d:Bathing_fictional ;
     rtfo:inStage d:E_Edition1950b .
 
+d:ER_Body_Santa_A__E_Edition1950a a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter (inherited)"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo (ereditata)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    prov:wasDerivedFrom d:ER_Body_Santa_A ;
+    rtfo:assignsRelationPropertyOfType d:eventVictim ;
+    rtfo:hasObject d:Santina_fictional ;
+    rtfo:hasSource d:Man_Chapter_32 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Edition1950a ;
+    rtfo:inferredByPersistence true .
+
+d:ER_Body_Santa_A__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter (inherited)"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo (ereditata)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    prov:wasDerivedFrom d:ER_Body_Santa_A ;
+    rtfo:assignsRelationPropertyOfType d:eventVictim ;
+    rtfo:hasObject d:Santina_fictional ;
+    rtfo:hasSource d:Man_Chapter_32 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Typescript_FE16RomanziIV ;
+    rtfo:inferredByPersistence true .
+
+d:ER_Body_agent_Baracca_A__E_Edition1950a a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has agent — Baracca (inherited)"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come agente — Baracca (ereditata)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    prov:wasDerivedFrom d:ER_Body_agent_Baracca_A ;
+    rtfo:assignsRelationPropertyOfType d:eventAgent ;
+    rtfo:hasObject d:Baracca_fictional ;
+    rtfo:hasSource d:Man_Chapter_32,
+        d:app_XXXII_109,
+        d:app_XXXII_133,
+        d:app_XXXII_201 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Edition1950a ;
+    rtfo:inferredByPersistence true .
+
+d:ER_Body_agent_Baracca_A__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has agent — Baracca (inherited)"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come agente — Baracca (ereditata)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    prov:wasDerivedFrom d:ER_Body_agent_Baracca_A ;
+    rtfo:assignsRelationPropertyOfType d:eventAgent ;
+    rtfo:hasObject d:Baracca_fictional ;
+    rtfo:hasSource d:Man_Chapter_32,
+        d:app_XXXII_109,
+        d:app_XXXII_133,
+        d:app_XXXII_201 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Typescript_FE16RomanziIV ;
+    rtfo:inferredByPersistence true .
+
+d:ER_Body_cremation_A__E_Edition1950a a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — happens in the manner — pyre (inherited)"@en,
+        "la sorte del corpo della donna uccisa (Santa) — avviene nel modo — rogo (ereditata)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    prov:wasDerivedFrom d:ER_Body_cremation_A ;
+    rtfo:assignsRelationPropertyOfType d:eventManner ;
+    rtfo:hasObject d:Cremation ;
+    rtfo:hasSource d:Man_Chapter_32,
+        d:app_XXXII_219,
+        d:app_XXXII_220,
+        d:app_XXXII_221,
+        d:app_XXXII_222 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Edition1950a ;
+    rtfo:inferredByPersistence true .
+
+d:ER_Body_motive_A__E_Edition1950a a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has motive — the body still desired («faceva ancora gola a troppi») (inherited)"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha il motivo — il corpo che «faceva ancora gola a troppi» (ereditata)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    prov:wasDerivedFrom d:ER_Body_motive_A ;
+    rtfo:assignsRelationPropertyOfType d:eventMotive ;
+    rtfo:hasObject d:Motive_desirability ;
+    rtfo:hasSource d:Man_Chapter_32 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Edition1950a ;
+    rtfo:inferredByPersistence true .
+
+d:ER_Body_motive_A__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has motive — the body still desired («faceva ancora gola a troppi») (inherited)"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha il motivo — il corpo che «faceva ancora gola a troppi» (ereditata)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    prov:wasDerivedFrom d:ER_Body_motive_A ;
+    rtfo:assignsRelationPropertyOfType d:eventMotive ;
+    rtfo:hasObject d:Motive_desirability ;
+    rtfo:hasSource d:Man_Chapter_32 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Typescript_FE16RomanziIV ;
+    rtfo:inferredByPersistence true .
+
 d:ER_CintoMagic_participant_Anguilla a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "Cinto and childhood magic (bonfires, woods) — has participant — Anguilla"@en,
@@ -3959,6 +4067,38 @@ d:ER_Valino_victim_final__E_Edition1950a a owl:NamedIndividual,
         d:app_XVI_64 ;
     rtfo:hasSubject d:ValinoTragedy_fictional ;
     rtfo:inStage d:E_Edition1950a ;
+    rtfo:inferredByPersistence true .
+
+d:ER_Visit_place_A__E_Edition1950a a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the visit to Santa's place — takes place at — Gaminella (in the novel) (inherited)"@en,
+        "la visita al luogo di Santa — si svolge a — Gaminella (nel romanzo) (ereditata)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    prov:wasDerivedFrom d:ER_Visit_place_A ;
+    rtfo:assignsRelationPropertyOfType d:eventPlace ;
+    rtfo:hasObject d:Gaminella_fictional ;
+    rtfo:hasSource d:Man_Chapter_32,
+        d:app_XXXII_116,
+        d:app_XXXII_137 ;
+    rtfo:hasSubject d:VisitToSantaPlace_fictional ;
+    rtfo:inStage d:E_Edition1950a ;
+    rtfo:inferredByPersistence true .
+
+d:ER_Visit_place_A__E_Typescript_FE16RomanziIV a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the visit to Santa's place — takes place at — Gaminella (in the novel) (inherited)"@en,
+        "la visita al luogo di Santa — si svolge a — Gaminella (nel romanzo) (ereditata)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    prov:wasDerivedFrom d:ER_Visit_place_A ;
+    rtfo:assignsRelationPropertyOfType d:eventPlace ;
+    rtfo:hasObject d:Gaminella_fictional ;
+    rtfo:hasSource d:Man_Chapter_32,
+        d:app_XXXII_116,
+        d:app_XXXII_137 ;
+    rtfo:hasSubject d:VisitToSantaPlace_fictional ;
+    rtfo:inStage d:E_Typescript_FE16RomanziIV ;
     rtfo:inferredByPersistence true .
 
 d:EventRelation_3__E_Edition1950a a owl:NamedIndividual,
@@ -7058,6 +7198,16 @@ d:TME_Body_Angiolina_Santa a owl:NamedIndividual,
     rtfo:modifiesAttribution d:ER_Body_Santa_notes ;
     rtfo:overridesAttribution d:ER_Body_Angiolina .
 
+d:TME_Body_Santa_A_1950 a owl:NamedIndividual,
+        rtfo:TextModificationEvent ;
+    rdfs:label "retention: the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter → the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
+        "mantenimento: la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo → la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
+    crm:P14_carried_out_by d:CesarePavese ;
+    rtfo:carriedOutBy d:CesarePavese ;
+    rtfo:hasOperationType op:retention ;
+    rtfo:modifiesAttribution d:ER_Body_Santa_final ;
+    rtfo:overridesAttribution d:ER_Body_Santa_A .
+
 d:TME_Body_Santa_retention a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
     rdfs:label "retention: the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter → the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
@@ -7081,6 +7231,16 @@ d:TME_Body_agent a owl:NamedIndividual,
     rtfo:modifiesAttribution d:ER_Body_agent_Baracca ;
     rtfo:overridesAttribution d:ER_Body_agent_Pinolo .
 
+d:TME_Body_agent_Baracca_A_1950 a owl:NamedIndividual,
+        rtfo:TextModificationEvent ;
+    rdfs:label "retention: the fate of the murdered woman's body (Santa) — has agent — Baracca → the fate of the murdered woman's body (Santa) — has agent — Baracca"@en,
+        "mantenimento: la sorte del corpo della donna uccisa (Santa) — ha come agente — Baracca → la sorte del corpo della donna uccisa (Santa) — ha come agente — Baracca"@it ;
+    crm:P14_carried_out_by d:CesarePavese ;
+    rtfo:carriedOutBy d:CesarePavese ;
+    rtfo:hasOperationType op:retention ;
+    rtfo:modifiesAttribution d:ER_Body_agent_Baracca ;
+    rtfo:overridesAttribution d:ER_Body_agent_Baracca_A .
+
 d:TME_Body_burial_cremation a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
     rdfs:label "alteration: the fate of the murdered woman's body (Santa) — happens in the manner — burial → the fate of the murdered woman's body (Santa) — happens in the manner — pyre"@en,
@@ -7092,6 +7252,16 @@ d:TME_Body_burial_cremation a owl:NamedIndividual,
     rtfo:hasOperationType op:alteration ;
     rtfo:modifiesAttribution d:ER_Body_cremation_notes ;
     rtfo:overridesAttribution d:ER_Body_burial .
+
+d:TME_Body_cremation_A_1950 a owl:NamedIndividual,
+        rtfo:TextModificationEvent ;
+    rdfs:label "retention: the fate of the murdered woman's body (Santa) — happens in the manner — pyre → the fate of the murdered woman's body (Santa) — happens in the manner — pyre"@en,
+        "mantenimento: la sorte del corpo della donna uccisa (Santa) — avviene nel modo — rogo → la sorte del corpo della donna uccisa (Santa) — avviene nel modo — rogo"@it ;
+    crm:P14_carried_out_by d:CesarePavese ;
+    rtfo:carriedOutBy d:CesarePavese ;
+    rtfo:hasOperationType op:retention ;
+    rtfo:modifiesAttribution d:ER_Body_cremation_final ;
+    rtfo:overridesAttribution d:ER_Body_cremation_A .
 
 d:TME_Body_cremation_retention a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
@@ -7114,6 +7284,16 @@ d:TME_Body_ending a owl:NamedIndividual,
     rtfo:hasOperationType op:retention ;
     rtfo:modifiesAttribution d:CR_Body_XXXII ;
     rtfo:overridesAttribution d:CR_Body_chiusa_notes .
+
+d:TME_Body_motive_A_1950 a owl:NamedIndividual,
+        rtfo:TextModificationEvent ;
+    rdfs:label "retention: the fate of the murdered woman's body (Santa) — has motive — the body still desired («faceva ancora gola a troppi») → the fate of the murdered woman's body (Santa) — has motive — the body still desired («faceva ancora gola a troppi»)"@en,
+        "mantenimento: la sorte del corpo della donna uccisa (Santa) — ha il motivo — il corpo che «faceva ancora gola a troppi» → la sorte del corpo della donna uccisa (Santa) — ha il motivo — il corpo che «faceva ancora gola a troppi»"@it ;
+    crm:P14_carried_out_by d:CesarePavese ;
+    rtfo:carriedOutBy d:CesarePavese ;
+    rtfo:hasOperationType op:retention ;
+    rtfo:modifiesAttribution d:ER_Body_motive_final ;
+    rtfo:overridesAttribution d:ER_Body_motive_A .
 
 d:TME_BubbioMan_origin a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
@@ -7886,6 +8066,16 @@ d:TME_Visit_place a owl:NamedIndividual,
     rtfo:hasOperationType op:alteration ;
     rtfo:modifiesAttribution d:ER_Visit_place_final ;
     rtfo:overridesAttribution d:ER_Visit_place_notes .
+
+d:TME_Visit_place_A_1950 a owl:NamedIndividual,
+        rtfo:TextModificationEvent ;
+    rdfs:label "retention: the visit to Santa's place — takes place at — Gaminella (in the novel) → the visit to Santa's place — takes place at — Gaminella (in the novel)"@en,
+        "mantenimento: la visita al luogo di Santa — si svolge a — Gaminella (nel romanzo) → la visita al luogo di Santa — si svolge a — Gaminella (nel romanzo)"@it ;
+    crm:P14_carried_out_by d:CesarePavese ;
+    rtfo:carriedOutBy d:CesarePavese ;
+    rtfo:hasOperationType op:retention ;
+    rtfo:modifiesAttribution d:ER_Visit_place_final ;
+    rtfo:overridesAttribution d:ER_Visit_place_A .
 
 d:TME_Wife a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
@@ -83789,22 +83979,6 @@ d:app_XXXII_108 a owl:NamedIndividual,
     rtfo:isWithin d:Pub_Chapter_32 ;
     rtfo:lemma "tutta una notte" .
 
-d:app_XXXII_109 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus XXXII.109: «con Baracca»"@en,
-        "Apparato XXXII.109: «con Baracca»"@it ;
-    crm:P3_has_note "con Baracca] agg. in interl. sup." ;
-    cao:hasBaseReading d:rdg_app_XXXII_109_T ;
-    cao:hasReading d:rdg_app_XXXII_109_1,
-        d:rdg_app_XXXII_109_2,
-        d:rdg_app_XXXII_109_3,
-        d:rdg_app_XXXII_109_T ;
-    rtfo:inStage d:E_Manuscript_API10 ;
-    rtfo:isOnPage d:Page_API10280 ;
-    rtfo:isWithin d:Pub_Chapter_32 ;
-    rtfo:lemma "con Baracca" .
-
 d:app_XXXII_11 a owl:NamedIndividual,
         cao:VariationUnit,
         rtfo:ApparatusEntry ;
@@ -83920,23 +84094,6 @@ d:app_XXXII_115 a owl:NamedIndividual,
     rtfo:isOnPage d:Page_API10280 ;
     rtfo:isWithin d:Pub_Chapter_32 ;
     rtfo:lemma "intorno" .
-
-d:app_XXXII_116 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus XXXII.116: «le vigne vuote»"@en,
-        "Apparato XXXII.116: «le vigne vuote»"@it ;
-    crm:P3_has_note "le vigne vuote] precede 1i boschetti, le canne di Gaminella 2le gobbe, le rive, le macchie cass." ;
-    cao:hasBaseReading d:rdg_app_XXXII_116_T ;
-    cao:hasReading d:rdg_app_XXXII_116_1,
-        d:rdg_app_XXXII_116_2,
-        d:rdg_app_XXXII_116_3,
-        d:rdg_app_XXXII_116_4,
-        d:rdg_app_XXXII_116_T ;
-    rtfo:inStage d:E_Manuscript_API10 ;
-    rtfo:isOnPage d:Page_API10280 ;
-    rtfo:isWithin d:Pub_Chapter_32 ;
-    rtfo:lemma "le vigne vuote" .
 
 d:app_XXXII_117 a owl:NamedIndividual,
         cao:VariationUnit,
@@ -84234,23 +84391,6 @@ d:app_XXXII_132 a owl:NamedIndividual,
     rtfo:isOnPage d:Page_API10281 ;
     rtfo:isWithin d:Pub_Chapter_32 ;
     rtfo:lemma "questa" .
-
-d:app_XXXII_133 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus XXXII.133: «Baracca volesse»"@en,
-        "Apparato XXXII.133: «Baracca volesse»"@it ;
-    crm:P3_has_note "Baracca volesse] l’ordine iniziale volesse Baracca è modificato con un segno di inversione" ;
-    cao:hasBaseReading d:rdg_app_XXXII_133_T ;
-    cao:hasReading d:rdg_app_XXXII_133_1,
-        d:rdg_app_XXXII_133_2,
-        d:rdg_app_XXXII_133_3,
-        d:rdg_app_XXXII_133_T ;
-    rtfo:apparatusWarning "ordine delle lezioni da verificare sull'edizione"@it ;
-    rtfo:inStage d:E_Manuscript_API10 ;
-    rtfo:isOnPage d:Page_API10281 ;
-    rtfo:isWithin d:Pub_Chapter_32 ;
-    rtfo:lemma "Baracca volesse" .
 
 d:app_XXXII_134 a owl:NamedIndividual,
         cao:VariationUnit,
@@ -85445,22 +85585,6 @@ d:app_XXXII_200 a owl:NamedIndividual,
     rtfo:isWithin d:Pub_Chapter_32 ;
     rtfo:lemma "che non finiva più" .
 
-d:app_XXXII_201 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus XXXII.201: «Uscimmo»"@en,
-        "Apparato XXXII.201: «Uscimmo»"@it ;
-    crm:P3_has_note "Uscimmo] precede Baracca, cass." ;
-    cao:hasBaseReading d:rdg_app_XXXII_201_T ;
-    cao:hasReading d:rdg_app_XXXII_201_1,
-        d:rdg_app_XXXII_201_2,
-        d:rdg_app_XXXII_201_3,
-        d:rdg_app_XXXII_201_T ;
-    rtfo:inStage d:E_Manuscript_API10 ;
-    rtfo:isOnPage d:Page_API10283 ;
-    rtfo:isWithin d:Pub_Chapter_32 ;
-    rtfo:lemma "Uscimmo" .
-
 d:app_XXXII_202 a owl:NamedIndividual,
         cao:VariationUnit,
         rtfo:ApparatusEntry ;
@@ -85766,22 +85890,6 @@ d:app_XXXII_218 a owl:NamedIndividual,
     rtfo:isWithin d:Pub_Chapter_32 ;
     rtfo:lemma "troppi" .
 
-d:app_XXXII_219 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus XXXII.219: «sarmento»"@en,
-        "Apparato XXXII.219: «sarmento»"@it ;
-    crm:P3_has_note "sarmento] da tante fascine con cassatura e aggiunta interlineare" ;
-    cao:hasBaseReading d:rdg_app_XXXII_219_T ;
-    cao:hasReading d:rdg_app_XXXII_219_1,
-        d:rdg_app_XXXII_219_2,
-        d:rdg_app_XXXII_219_3,
-        d:rdg_app_XXXII_219_T ;
-    rtfo:inStage d:E_Manuscript_API10 ;
-    rtfo:isOnPage d:Page_API10284 ;
-    rtfo:isWithin d:Pub_Chapter_32 ;
-    rtfo:lemma "sarmento" .
-
 d:app_XXXII_22 a owl:NamedIndividual,
         cao:VariationUnit,
         rtfo:ApparatusEntry ;
@@ -85797,57 +85905,6 @@ d:app_XXXII_22 a owl:NamedIndividual,
     rtfo:isOnPage d:Page_API10276 ;
     rtfo:isWithin d:Pub_Chapter_32 ;
     rtfo:lemma "schiaffo" .
-
-d:app_XXXII_220 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus XXXII.220: «fin che bastò»"@en,
-        "Apparato XXXII.220: «fin che bastò»"@it ;
-    crm:P3_has_note "fin che bastò] in interl. sopra di fascine cass." ;
-    cao:hasBaseReading d:rdg_app_XXXII_220_T ;
-    cao:hasReading d:rdg_app_XXXII_220_1,
-        d:rdg_app_XXXII_220_2,
-        d:rdg_app_XXXII_220_3,
-        d:rdg_app_XXXII_220_T ;
-    rtfo:inStage d:E_Manuscript_API10 ;
-    rtfo:isOnPage d:Page_API10284 ;
-    rtfo:isWithin d:Pub_Chapter_32 ;
-    rtfo:lemma "fin che bastò" .
-
-d:app_XXXII_221 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus XXXII.221: «Poi ci versammo la benzina e demmo fuoco»"@en,
-        "Apparato XXXII.221: «Poi ci versammo la benzina e demmo fuoco»"@it ;
-    crm:P3_has_note "Poi… fuoco.] Poi gli diedero fuoco. preceduto da Gli diede fuoco sui sul mezzogiorno. cass. A nel marg. inf. sotto Poi gli diedero fuoco. cass. dA" ;
-    cao:hasBaseReading d:rdg_app_XXXII_221_T ;
-    cao:hasReading d:rdg_app_XXXII_221_1,
-        d:rdg_app_XXXII_221_2,
-        d:rdg_app_XXXII_221_3,
-        d:rdg_app_XXXII_221_4,
-        d:rdg_app_XXXII_221_5,
-        d:rdg_app_XXXII_221_T ;
-    rtfo:apparatusWarning "ordine delle lezioni da verificare sull'edizione"@it ;
-    rtfo:inStage d:E_Typescript_FE16RomanziIV ;
-    rtfo:isOnPage d:Page_API10284 ;
-    rtfo:isWithin d:Pub_Chapter_32 ;
-    rtfo:lemma "Poi ci versammo la benzina e demmo fuoco" .
-
-d:app_XXXII_222 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus XXXII.222: «tutta cenere»"@en,
-        "Apparato XXXII.222: «tutta cenere»"@it ;
-    crm:P3_has_note "tutta cenere] da tutto bruciato con cassatura e aggiunta interlineare" ;
-    cao:hasBaseReading d:rdg_app_XXXII_222_T ;
-    cao:hasReading d:rdg_app_XXXII_222_1,
-        d:rdg_app_XXXII_222_2,
-        d:rdg_app_XXXII_222_3,
-        d:rdg_app_XXXII_222_T ;
-    rtfo:inStage d:E_Manuscript_API10 ;
-    rtfo:isOnPage d:Page_API10284 ;
-    rtfo:isWithin d:Pub_Chapter_32 ;
-    rtfo:lemma "tutta cenere" .
 
 d:app_XXXII_223 a owl:NamedIndividual,
         cao:VariationUnit,
@@ -107475,42 +107532,6 @@ d:ER_Body_Angiolina a owl:NamedIndividual,
     rtfo:hasSubject d:FateOfSantaBody_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
 
-d:ER_Body_Santa_final a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
-        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
-    crm:P141_assigned d:Santina_fictional ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:eventVictim ;
-    crm:P17_was_motivated_by d:Pub_Chapter_32,
-        d:TextChunk_9 ;
-    rtfo:assignsRelationPropertyOfType d:eventVictim ;
-    rtfo:hasNote "Cap. XXXII: «la loro Santa faceva la spia»."@it ;
-    rtfo:hasObject d:Santina_fictional ;
-    rtfo:hasSource d:Pub_Chapter_32,
-        d:TextChunk_9 ;
-    rtfo:hasSubject d:FateOfSantaBody_fictional ;
-    rtfo:inStage d:E_Edition1950b .
-
-d:ER_Body_agent_Baracca a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — has agent — Baracca"@en,
-        "la sorte del corpo della donna uccisa (Santa) — ha come agente — Baracca"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
-    crm:P141_assigned d:Baracca_fictional ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:eventAgent ;
-    crm:P17_was_motivated_by d:TC_XXXII_rogo ;
-    rtfo:assignsRelationPropertyOfType d:eventAgent ;
-    rtfo:hasNote "«Ci pensò Baracca.»"@it ;
-    rtfo:hasObject d:Baracca_fictional ;
-    rtfo:hasSource d:TC_XXXII_rogo ;
-    rtfo:hasSubject d:FateOfSantaBody_fictional ;
-    rtfo:inStage d:E_Edition1950b .
-
 d:ER_Body_agent_Pinolo a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the fate of the murdered woman's body (Santa) — has agent — Nuto («Pinolo» in the notes)"@en,
@@ -107544,38 +107565,6 @@ d:ER_Body_burial a owl:NamedIndividual,
     rtfo:hasSource d:TextualUnit_6 ;
     rtfo:hasSubject d:FateOfSantaBody_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
-
-d:ER_Body_cremation_final a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — happens in the manner — pyre"@en,
-        "la sorte del corpo della donna uccisa (Santa) — avviene nel modo — rogo"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
-    crm:P141_assigned d:Cremation ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:eventManner ;
-    crm:P17_was_motivated_by d:TC_XXXII_rogo ;
-    rtfo:assignsRelationPropertyOfType d:eventManner ;
-    rtfo:hasObject d:Cremation ;
-    rtfo:hasSource d:TC_XXXII_rogo ;
-    rtfo:hasSubject d:FateOfSantaBody_fictional ;
-    rtfo:inStage d:E_Edition1950b .
-
-d:ER_Body_motive_final a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — has motive — the body still desired («faceva ancora gola a troppi»)"@en,
-        "la sorte del corpo della donna uccisa (Santa) — ha il motivo — il corpo che «faceva ancora gola a troppi»"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
-    crm:P141_assigned d:Motive_desirability ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:eventMotive ;
-    crm:P17_was_motivated_by d:TextChunk_9 ;
-    rtfo:assignsRelationPropertyOfType d:eventMotive ;
-    rtfo:hasObject d:Motive_desirability ;
-    rtfo:hasSource d:TextChunk_9 ;
-    rtfo:hasSubject d:FateOfSantaBody_fictional ;
-    rtfo:inStage d:E_Edition1950b .
 
 d:ER_Body_motive_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
@@ -108326,22 +108315,6 @@ d:ER_Visit_guide_notes a owl:NamedIndividual,
     rtfo:hasSubject d:VisitToSantaPlace_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
 
-d:ER_Visit_place_final a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the visit to Santa's place — takes place at — Gaminella (in the novel)"@en,
-        "la visita al luogo di Santa — si svolge a — Gaminella (nel romanzo)"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:VisitToSantaPlace_fictional ;
-    crm:P141_assigned d:Gaminella_fictional ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:eventPlace ;
-    crm:P17_was_motivated_by d:TC_XXXII_visita ;
-    rtfo:assignsRelationPropertyOfType d:eventPlace ;
-    rtfo:hasObject d:Gaminella_fictional ;
-    rtfo:hasSource d:TC_XXXII_visita ;
-    rtfo:hasSubject d:VisitToSantaPlace_fictional ;
-    rtfo:inStage d:E_Edition1950b .
-
 d:ER_Visit_place_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the visit to Santa's place — takes place at — the daughter's grave (notes of 8 September)"@en,
@@ -109052,12 +109025,12 @@ d:StateRelation_6 a owl:NamedIndividual,
 
 d:TME_Visit_guide a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
-    rdfs:label "transfer: the visit to Santa's place — has participant — Pinolo Scaglione → the visit to Santa's place — has participant — Nuto"@en,
-        "trasferimento: la visita al luogo di Santa — ha come partecipante — Pinolo Scaglione → la visita al luogo di Santa — ha come partecipante — Nuto"@it ;
+    rdfs:label "retention: the visit to Santa's place — has participant — Nuto → the visit to Santa's place — has participant — Nuto"@en,
+        "mantenimento: la visita al luogo di Santa — ha come partecipante — Nuto → la visita al luogo di Santa — ha come partecipante — Nuto"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
-    rdfs:comment "Negli appunti la guida è «Pinolo», nome del modello reale; nel romanzo è Nuto."@it ;
+    rdfs:comment "Negli appunti la guida è chiamata «Pinolo», nome del modello reale, ma è già Nuto; nel romanzo la visita la guida ancora Nuto."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
-    rtfo:hasOperationType op:transfer ;
+    rtfo:hasOperationType op:retention ;
     rtfo:modifiesAttribution d:ER_Visit_guide_final ;
     rtfo:overridesAttribution d:ER_Visit_guide_notes .
 
@@ -151392,6 +151365,25 @@ d:Drawing_API10288_casa a owl:NamedIndividual,
     rtfo:isAnnotatedIn d:Page_API10288 ;
     rtfo:isAvantTextOf d:W_LaLunaEIFalo .
 
+d:ER_Body_Santa_final a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
+    crm:P141_assigned d:Santina_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventVictim ;
+    crm:P17_was_motivated_by d:Pub_Chapter_32,
+        d:TextChunk_9 ;
+    rtfo:assignsRelationPropertyOfType d:eventVictim ;
+    rtfo:hasNote "Cap. XXXII: «la loro Santa faceva la spia»."@it ;
+    rtfo:hasObject d:Santina_fictional ;
+    rtfo:hasSource d:Pub_Chapter_32,
+        d:TextChunk_9 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Edition1950b .
+
 d:ER_Body_Santa_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
@@ -151409,6 +151401,65 @@ d:ER_Body_Santa_notes a owl:NamedIndividual,
     rtfo:hasSubject d:FateOfSantaBody_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
 
+d:ER_Body_agent_Baracca a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has agent — Baracca"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come agente — Baracca"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
+    crm:P141_assigned d:Baracca_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventAgent ;
+    crm:P17_was_motivated_by d:TC_XXXII_rogo ;
+    rtfo:assignsRelationPropertyOfType d:eventAgent ;
+    rtfo:hasNote "«Ci pensò Baracca.»"@it ;
+    rtfo:hasObject d:Baracca_fictional ;
+    rtfo:hasSource d:TC_XXXII_rogo ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Edition1950b .
+
+d:ER_Body_cremation_A a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — happens in the manner — pyre"@en,
+        "la sorte del corpo della donna uccisa (Santa) — avviene nel modo — rogo"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
+    crm:P141_assigned d:Cremation ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventManner ;
+    crm:P17_was_motivated_by d:Man_Chapter_32,
+        d:app_XXXII_219,
+        d:app_XXXII_220,
+        d:app_XXXII_221,
+        d:app_XXXII_222 ;
+    rtfo:assignsRelationPropertyOfType d:eventManner ;
+    rtfo:hasNote "In A il corpo è già bruciato. Varianti: A scrive prima «Gli diede fuoco sul mezzogiorno», cassato, poi «Poi gli diedero fuoco», in terza persona; la prima persona plurale «Poi ci versammo la benzina e demmo fuoco» compare solo in dA (app. XXXII.221). In A «tante fascine» diventa «sarmento» (XXXII.219), «di fascine» diventa «fin che bastò» (XXXII.220), «tutto bruciato» diventa «tutta cenere» (XXXII.222)."@it ;
+    rtfo:hasObject d:Cremation ;
+    rtfo:hasSource d:Man_Chapter_32,
+        d:app_XXXII_219,
+        d:app_XXXII_220,
+        d:app_XXXII_221,
+        d:app_XXXII_222 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Manuscript_API10,
+        d:E_Typescript_FE16RomanziIV .
+
+d:ER_Body_cremation_final a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — happens in the manner — pyre"@en,
+        "la sorte del corpo della donna uccisa (Santa) — avviene nel modo — rogo"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
+    crm:P141_assigned d:Cremation ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventManner ;
+    crm:P17_was_motivated_by d:TC_XXXII_rogo ;
+    rtfo:assignsRelationPropertyOfType d:eventManner ;
+    rtfo:hasObject d:Cremation ;
+    rtfo:hasSource d:TC_XXXII_rogo ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Edition1950b .
+
 d:ER_Body_cremation_notes a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the fate of the murdered woman's body (Santa) — happens in the manner — pyre"@en,
@@ -151425,6 +151476,22 @@ d:ER_Body_cremation_notes a owl:NamedIndividual,
     rtfo:hasSource d:TU_293v_bruciammo ;
     rtfo:hasSubject d:FateOfSantaBody_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
+
+d:ER_Body_motive_final a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has motive — the body still desired («faceva ancora gola a troppi»)"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha il motivo — il corpo che «faceva ancora gola a troppi»"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
+    crm:P141_assigned d:Motive_desirability ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventMotive ;
+    crm:P17_was_motivated_by d:TextChunk_9 ;
+    rtfo:assignsRelationPropertyOfType d:eventMotive ;
+    rtfo:hasObject d:Motive_desirability ;
+    rtfo:hasSource d:TextChunk_9 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Edition1950b .
 
 d:ER_Discovery_victim_dA a owl:NamedIndividual,
         rtfo:EventRelation ;
@@ -151496,6 +151563,22 @@ d:ER_Valino_victim_final a owl:NamedIndividual,
     rtfo:hasSubject d:ValinoTragedy_fictional ;
     rtfo:inStage d:E_Edition1950b,
         d:E_Typescript_FE16RomanziIV .
+
+d:ER_Visit_place_final a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the visit to Santa's place — takes place at — Gaminella (in the novel)"@en,
+        "la visita al luogo di Santa — si svolge a — Gaminella (nel romanzo)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:VisitToSantaPlace_fictional ;
+    crm:P141_assigned d:Gaminella_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventPlace ;
+    crm:P17_was_motivated_by d:TC_XXXII_visita ;
+    rtfo:assignsRelationPropertyOfType d:eventPlace ;
+    rtfo:hasObject d:Gaminella_fictional ;
+    rtfo:hasSource d:TC_XXXII_visita ;
+    rtfo:hasSubject d:VisitToSantaPlace_fictional ;
+    rtfo:inStage d:E_Edition1950b .
 
 d:F27_LaLunaEIFalo a lrmoo:F27_Work_Creation,
         owl:NamedIndividual ;
@@ -151950,11 +152033,6 @@ d:Motive_blood a crm:E55_Type,
         owl:NamedIndividual ;
     rdfs:label "blood («Varino sangue crudele»): inherited cruelty"@en,
         "il sangue («Varino sangue crudele»): crudeltà ereditaria"@it .
-
-d:Motive_desirability a crm:E55_Type,
-        owl:NamedIndividual ;
-    rdfs:label "the body still desired («faceva ancora gola a troppi»)"@en,
-        "il corpo che «faceva ancora gola a troppi»"@it .
 
 d:Motive_fearOfBody a crm:E55_Type,
         owl:NamedIndividual ;
@@ -153397,25 +153475,6 @@ d:app_XXI_116 a owl:NamedIndividual,
     rtfo:isOnPage d:Page_API10187 ;
     rtfo:isWithin d:Pub_Chapter_21 ;
     rtfo:lemma "your looks, you know, are your only free advertising agent" .
-
-d:app_XXXII_137 a owl:NamedIndividual,
-        cao:VariationUnit,
-        rtfo:ApparatusEntry ;
-    rdfs:label "Apparatus XXXII.137: «Nuto aveva visto»"@en,
-        "Apparato XXXII.137: «Nuto aveva visto»"@it,
-        "Apparato, cap. XXXII"@it ;
-    crm:P3_has_note "Nuto aveva visto] – Qui era A in interl. sopra – Qui era cass. dA" ;
-    cao:hasBaseReading d:rdg_app_XXXII_137_T ;
-    cao:hasReading d:rdg_app_XXXII_137_1,
-        d:rdg_app_XXXII_137_2,
-        d:rdg_app_XXXII_137_3,
-        d:rdg_app_XXXII_137_T ;
-    rtfo:hasTextContent "– Qui era [A] → Nuto aveva visto [dA]" ;
-    rtfo:inStage d:E_Manuscript_API10,
-        d:E_Typescript_FE16RomanziIV ;
-    rtfo:isOnPage d:Page_API10281 ;
-    rtfo:isWithin d:Pub_Chapter_32 ;
-    rtfo:lemma "Nuto aveva visto" .
 
 d:app_XXXII_155 a owl:NamedIndividual,
         cao:VariationUnit,
@@ -214259,6 +214318,63 @@ d:Alba_real a owl:NamedIndividual,
         "Alba"@it ;
     rtfo:isRealAnalogOf d:Alba_fictional .
 
+d:ER_Body_Santa_A a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
+    crm:P141_assigned d:Santina_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventVictim ;
+    crm:P17_was_motivated_by d:Man_Chapter_32 ;
+    rtfo:assignsRelationPropertyOfType d:eventVictim ;
+    rtfo:hasNote "Cap. XXXII di A (8-9 novembre 1949): la donna uccisa è Santa; nessuna voce d'apparato su questo punto, la lezione di A coincide con il testo."@it ;
+    rtfo:hasObject d:Santina_fictional ;
+    rtfo:hasSource d:Man_Chapter_32 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Manuscript_API10 .
+
+d:ER_Body_agent_Baracca_A a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has agent — Baracca"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come agente — Baracca"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
+    crm:P141_assigned d:Baracca_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventAgent ;
+    crm:P17_was_motivated_by d:Man_Chapter_32,
+        d:app_XXXII_109,
+        d:app_XXXII_133,
+        d:app_XXXII_201 ;
+    rtfo:assignsRelationPropertyOfType d:eventAgent ;
+    rtfo:hasNote "In A è già Baracca a decidere della sorte del corpo. Varianti interne ad A: «con Baracca» aggiunto in interlinea (app. XXXII.109); «volesse Baracca» invertito in «Baracca volesse» (XXXII.133); «Baracca,» cassato prima di «Uscimmo» (XXXII.201)."@it ;
+    rtfo:hasObject d:Baracca_fictional ;
+    rtfo:hasSource d:Man_Chapter_32,
+        d:app_XXXII_109,
+        d:app_XXXII_133,
+        d:app_XXXII_201 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Manuscript_API10 .
+
+d:ER_Body_motive_A a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has motive — the body still desired («faceva ancora gola a troppi»)"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha il motivo — il corpo che «faceva ancora gola a troppi»"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
+    crm:P141_assigned d:Motive_desirability ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventMotive ;
+    crm:P17_was_motivated_by d:Man_Chapter_32 ;
+    rtfo:assignsRelationPropertyOfType d:eventMotive ;
+    rtfo:hasNote "Cap. XXXII di A: il corpo va bruciato perché «faceva ancora gola a troppi»; nessuna voce d'apparato su questo punto, la lezione di A coincide con il testo."@it ;
+    rtfo:hasObject d:Motive_desirability ;
+    rtfo:hasSource d:Man_Chapter_32 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Manuscript_API10 .
+
 d:ER_Courtship_Irene_final a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "Arturo courts one of the sisters — has participant — Irene"@en,
@@ -214400,6 +214516,27 @@ d:ER_TalkContino_final a owl:NamedIndividual,
     rtfo:inStage d:E_Edition1950b,
         d:E_Manuscript_API10 ;
     rtfo:sourceLocus "cap. XXIV" .
+
+d:ER_Visit_place_A a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the visit to Santa's place — takes place at — Gaminella (in the novel)"@en,
+        "la visita al luogo di Santa — si svolge a — Gaminella (nel romanzo)"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:VisitToSantaPlace_fictional ;
+    crm:P141_assigned d:Gaminella_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventPlace ;
+    crm:P17_was_motivated_by d:Man_Chapter_32,
+        d:app_XXXII_116,
+        d:app_XXXII_137 ;
+    rtfo:assignsRelationPropertyOfType d:eventPlace ;
+    rtfo:hasNote "In A la visita al luogo di Santa si svolge già a Gaminella. Varianti: in A Pavese cassa «i boschetti, le canne di Gaminella» e poi «le gobbe, le rive, le macchie» prima di «le vigne vuote» (app. XXXII.116); A ha «– Qui era», cassato in dA e sostituito da «Nuto aveva visto» (XXXII.137)."@it ;
+    rtfo:hasObject d:Gaminella_fictional ;
+    rtfo:hasSource d:Man_Chapter_32,
+        d:app_XXXII_116,
+        d:app_XXXII_137 ;
+    rtfo:hasSubject d:VisitToSantaPlace_fictional ;
+    rtfo:inStage d:E_Manuscript_API10 .
 
 d:Einaudi a owl:NamedIndividual,
         rtfo:PublishingHouse ;
@@ -215110,6 +215247,73 @@ d:app_XXI_116_A a owl:NamedIndividual,
     rtfo:inStage d:E_Manuscript_API10 ;
     rtfo:isWithin d:TC_XXI_looks ;
     rtfo:lemma "your looks, you know, are your only free advertising agent" .
+
+d:app_XXXII_219 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus XXXII.219: «sarmento»"@en,
+        "Apparato XXXII.219: «sarmento»"@it ;
+    crm:P3_has_note "sarmento] da tante fascine con cassatura e aggiunta interlineare" ;
+    cao:hasBaseReading d:rdg_app_XXXII_219_T ;
+    cao:hasReading d:rdg_app_XXXII_219_1,
+        d:rdg_app_XXXII_219_2,
+        d:rdg_app_XXXII_219_3,
+        d:rdg_app_XXXII_219_T ;
+    rtfo:inStage d:E_Manuscript_API10 ;
+    rtfo:isOnPage d:Page_API10284 ;
+    rtfo:isWithin d:Pub_Chapter_32 ;
+    rtfo:lemma "sarmento" .
+
+d:app_XXXII_220 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus XXXII.220: «fin che bastò»"@en,
+        "Apparato XXXII.220: «fin che bastò»"@it ;
+    crm:P3_has_note "fin che bastò] in interl. sopra di fascine cass." ;
+    cao:hasBaseReading d:rdg_app_XXXII_220_T ;
+    cao:hasReading d:rdg_app_XXXII_220_1,
+        d:rdg_app_XXXII_220_2,
+        d:rdg_app_XXXII_220_3,
+        d:rdg_app_XXXII_220_T ;
+    rtfo:inStage d:E_Manuscript_API10 ;
+    rtfo:isOnPage d:Page_API10284 ;
+    rtfo:isWithin d:Pub_Chapter_32 ;
+    rtfo:lemma "fin che bastò" .
+
+d:app_XXXII_221 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus XXXII.221: «Poi ci versammo la benzina e demmo fuoco»"@en,
+        "Apparato XXXII.221: «Poi ci versammo la benzina e demmo fuoco»"@it ;
+    crm:P3_has_note "Poi… fuoco.] Poi gli diedero fuoco. preceduto da Gli diede fuoco sui sul mezzogiorno. cass. A nel marg. inf. sotto Poi gli diedero fuoco. cass. dA" ;
+    cao:hasBaseReading d:rdg_app_XXXII_221_T ;
+    cao:hasReading d:rdg_app_XXXII_221_1,
+        d:rdg_app_XXXII_221_2,
+        d:rdg_app_XXXII_221_3,
+        d:rdg_app_XXXII_221_4,
+        d:rdg_app_XXXII_221_5,
+        d:rdg_app_XXXII_221_T ;
+    rtfo:apparatusWarning "ordine delle lezioni da verificare sull'edizione"@it ;
+    rtfo:inStage d:E_Typescript_FE16RomanziIV ;
+    rtfo:isOnPage d:Page_API10284 ;
+    rtfo:isWithin d:Pub_Chapter_32 ;
+    rtfo:lemma "Poi ci versammo la benzina e demmo fuoco" .
+
+d:app_XXXII_222 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus XXXII.222: «tutta cenere»"@en,
+        "Apparato XXXII.222: «tutta cenere»"@it ;
+    crm:P3_has_note "tutta cenere] da tutto bruciato con cassatura e aggiunta interlineare" ;
+    cao:hasBaseReading d:rdg_app_XXXII_222_T ;
+    cao:hasReading d:rdg_app_XXXII_222_1,
+        d:rdg_app_XXXII_222_2,
+        d:rdg_app_XXXII_222_3,
+        d:rdg_app_XXXII_222_T ;
+    rtfo:inStage d:E_Manuscript_API10 ;
+    rtfo:isOnPage d:Page_API10284 ;
+    rtfo:isWithin d:Pub_Chapter_32 ;
+    rtfo:lemma "tutta cenere" .
 
 d:origin_Canelli a owl:NamedIndividual,
         rtfo:State ;
@@ -266751,11 +266955,6 @@ d:Costanzo_real a owl:NamedIndividual,
         "Costanzo, trovatello di Santo Stefano Belbo (Archivio Scaglione)"@it ;
     rtfo:isRealAnalogOf d:Valino_fictional .
 
-d:Cremation a crm:E55_Type,
-        owl:NamedIndividual ;
-    rdfs:label "pyre"@en,
-        "rogo"@it .
-
 d:EventRelation_3 a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the discovery of the corpses on the hill — takes place at — unidentified place"@en,
@@ -267590,6 +267789,56 @@ d:app_XVII_4 a owl:NamedIndividual,
         d:TC_XVII_maiale ;
     rtfo:lemma "massaro" .
 
+d:app_XXXII_109 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus XXXII.109: «con Baracca»"@en,
+        "Apparato XXXII.109: «con Baracca»"@it ;
+    crm:P3_has_note "con Baracca] agg. in interl. sup." ;
+    cao:hasBaseReading d:rdg_app_XXXII_109_T ;
+    cao:hasReading d:rdg_app_XXXII_109_1,
+        d:rdg_app_XXXII_109_2,
+        d:rdg_app_XXXII_109_3,
+        d:rdg_app_XXXII_109_T ;
+    rtfo:inStage d:E_Manuscript_API10 ;
+    rtfo:isOnPage d:Page_API10280 ;
+    rtfo:isWithin d:Pub_Chapter_32 ;
+    rtfo:lemma "con Baracca" .
+
+d:app_XXXII_116 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus XXXII.116: «le vigne vuote»"@en,
+        "Apparato XXXII.116: «le vigne vuote»"@it ;
+    crm:P3_has_note "le vigne vuote] precede 1i boschetti, le canne di Gaminella 2le gobbe, le rive, le macchie cass." ;
+    cao:hasBaseReading d:rdg_app_XXXII_116_T ;
+    cao:hasReading d:rdg_app_XXXII_116_1,
+        d:rdg_app_XXXII_116_2,
+        d:rdg_app_XXXII_116_3,
+        d:rdg_app_XXXII_116_4,
+        d:rdg_app_XXXII_116_T ;
+    rtfo:inStage d:E_Manuscript_API10 ;
+    rtfo:isOnPage d:Page_API10280 ;
+    rtfo:isWithin d:Pub_Chapter_32 ;
+    rtfo:lemma "le vigne vuote" .
+
+d:app_XXXII_133 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus XXXII.133: «Baracca volesse»"@en,
+        "Apparato XXXII.133: «Baracca volesse»"@it ;
+    crm:P3_has_note "Baracca volesse] l’ordine iniziale volesse Baracca è modificato con un segno di inversione" ;
+    cao:hasBaseReading d:rdg_app_XXXII_133_T ;
+    cao:hasReading d:rdg_app_XXXII_133_1,
+        d:rdg_app_XXXII_133_2,
+        d:rdg_app_XXXII_133_3,
+        d:rdg_app_XXXII_133_T ;
+    rtfo:apparatusWarning "ordine delle lezioni da verificare sull'edizione"@it ;
+    rtfo:inStage d:E_Manuscript_API10 ;
+    rtfo:isOnPage d:Page_API10281 ;
+    rtfo:isWithin d:Pub_Chapter_32 ;
+    rtfo:lemma "Baracca volesse" .
+
 d:app_XXXII_160 a owl:NamedIndividual,
         cao:VariationUnit,
         rtfo:ApparatusEntry ;
@@ -267609,6 +267858,22 @@ d:app_XXXII_160 a owl:NamedIndividual,
     rtfo:isOnPage d:Page_API10282 ;
     rtfo:isWithin d:Pub_Chapter_32 ;
     rtfo:lemma "disse Nuto" .
+
+d:app_XXXII_201 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus XXXII.201: «Uscimmo»"@en,
+        "Apparato XXXII.201: «Uscimmo»"@it ;
+    crm:P3_has_note "Uscimmo] precede Baracca, cass." ;
+    cao:hasBaseReading d:rdg_app_XXXII_201_T ;
+    cao:hasReading d:rdg_app_XXXII_201_1,
+        d:rdg_app_XXXII_201_2,
+        d:rdg_app_XXXII_201_3,
+        d:rdg_app_XXXII_201_T ;
+    rtfo:inStage d:E_Manuscript_API10 ;
+    rtfo:isOnPage d:Page_API10283 ;
+    rtfo:isWithin d:Pub_Chapter_32 ;
+    rtfo:lemma "Uscimmo" .
 
 d:app_sys_Gisella_Silvia a owl:NamedIndividual,
         rtfo:ApparatusEntry ;
@@ -268424,6 +268689,11 @@ d:MarkType a crm:E55_Type,
         "tipo di segno sulla carta"@it ;
     rdfs:comment "Tipi di segno grafico d'autore (non verbale) sugli appunti e sui testimoni."@it .
 
+d:Motive_desirability a crm:E55_Type,
+        owl:NamedIndividual ;
+    rdfs:label "the body still desired («faceva ancora gola a troppi»)"@en,
+        "il corpo che «faceva ancora gola a troppi»"@it .
+
 d:Page_API10125 a owl:NamedIndividual,
         rtfo:Page ;
     rdfs:label "manuscript A, f. 125 (= XIII.9 in Grasso's edition)"@en,
@@ -268680,16 +268950,30 @@ d:W_PaesiTuoi a owl:NamedIndividual,
         "Paesi tuoi (1941)"@it ;
     rtfo:hasAuthor d:CesarePavese .
 
+d:app_XXXII_137 a owl:NamedIndividual,
+        cao:VariationUnit,
+        rtfo:ApparatusEntry ;
+    rdfs:label "Apparatus XXXII.137: «Nuto aveva visto»"@en,
+        "Apparato XXXII.137: «Nuto aveva visto»"@it,
+        "Apparato, cap. XXXII"@it ;
+    crm:P3_has_note "Nuto aveva visto] – Qui era A in interl. sopra – Qui era cass. dA" ;
+    cao:hasBaseReading d:rdg_app_XXXII_137_T ;
+    cao:hasReading d:rdg_app_XXXII_137_1,
+        d:rdg_app_XXXII_137_2,
+        d:rdg_app_XXXII_137_3,
+        d:rdg_app_XXXII_137_T ;
+    rtfo:hasTextContent "– Qui era [A] → Nuto aveva visto [dA]" ;
+    rtfo:inStage d:E_Manuscript_API10,
+        d:E_Typescript_FE16RomanziIV ;
+    rtfo:isOnPage d:Page_API10281 ;
+    rtfo:isWithin d:Pub_Chapter_32 ;
+    rtfo:lemma "Nuto aveva visto" .
+
 d:carpenter a owl:NamedIndividual,
         rtfo:State ;
     rdfs:label "carpenter"@en,
         "falegname"@it ;
     crm:P127_has_broader_term d:occupation .
-
-d:eventManner a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event manner"@en,
-        "modo dell'evento"@it .
 
 d:friendshipRelation a owl:NamedIndividual,
         rtfo:HumanRelationType ;
@@ -268880,6 +269164,11 @@ d:Bubbio_fictional a owl:NamedIndividual,
     rdfs:label "Bubbio"@en,
         "Bubbio"@it ;
     skos:hiddenLabel "Bubbio"@it .
+
+d:Cremation a crm:E55_Type,
+        owl:NamedIndividual ;
+    rdfs:label "pyre"@en,
+        "rogo"@it .
 
 d:DiscoveryCorpses_real a owl:NamedIndividual,
         rtfo:HistoricalEvent ;
@@ -269633,11 +269922,6 @@ d:clarinetPlayer a owl:NamedIndividual,
         "suonatore di clarinetto"@it ;
     crm:P127_has_broader_term d:occupation .
 
-d:eventMotive a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event motive"@en,
-        "motivo dell'evento"@it .
-
 d:mfn_carryOver a crm:E55_Type,
         owl:NamedIndividual ;
     rdfs:label "carry-over"@en,
@@ -269907,6 +270191,11 @@ d:Virgilia_fictional a owl:NamedIndividual,
     rdfs:label "the Virgilia"@en,
         "la Virgilia"@it ;
     skos:hiddenLabel "Virgilia"@it .
+
+d:eventManner a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event manner"@en,
+        "modo dell'evento"@it .
 
 rtfo:FictionalCity a owl:Class ;
     rdfs:label "Fictional town"@en,
@@ -270843,6 +271132,11 @@ d:app_XXIX_155 a owl:NamedIndividual,
     rtfo:isWithin d:Pub_Chapter_29 ;
     rtfo:lemma "Irene" .
 
+d:eventMotive a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event motive"@en,
+        "motivo dell'evento"@it .
+
 d:Cassinasco_fictional a owl:NamedIndividual,
         rtfo:FictionalCity ;
     rdfs:label "Cassinasco"@en,
@@ -271023,15 +271317,6 @@ di sabbia del Belbo mista all’amaro delle albere, di polvere e buoi""" ;
     rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
     rtfo:refersTo d:Belbo_fictional,
         d:Canelli_fictional .
-
-d:VisitToSantaPlace_fictional a owl:NamedIndividual,
-        rtfo:FictionalEvent ;
-    rdfs:label "the visit to Santa's place"@en,
-        "la visita al luogo di Santa"@it ;
-    rtfo:fictionallyTookPlaceIn d:Gaminella_fictional,
-        d:Tomb_fictional ;
-    rtfo:hasFictionalParticipant d:Nuto_fictional ;
-    rtfo:hasStoryTime d:TS_story_VisitToSantaPlace .
 
 rtfo:FictionalPlace a owl:Class ;
     rdfs:label "Fictional place"@en,
@@ -271575,19 +271860,6 @@ d:Draft_4 a owl:NamedIndividual,
         d:Moro_fictional,
         d:UnknownPlace .
 
-d:Man_Chapter_32 a owl:NamedIndividual,
-        rtfo:Chapter ;
-    rdfs:label "chapter XXXII (manuscript A)"@en,
-        "cap. XXXII (manoscritto A)"@it ;
-    rtfo:evolvesFrom d:TU_293v_bruciammo,
-        d:TU_301_ricerca,
-        d:TextualUnit_5 ;
-    rtfo:hasChapterTitle "XXXII" ;
-    rtfo:hasWritingDate d:TimeSpan_17 ;
-    rtfo:inStage d:E_Manuscript_API10 ;
-    rtfo:isTextualPartOf d:E_Manuscript_API10 ;
-    rtfo:refersTo d:FateOfSantaBody_fictional .
-
 d:Man_Chapter_7 a owl:NamedIndividual,
         rtfo:Chapter ;
     rdfs:label "chapter VII (manuscript A)"@en,
@@ -271987,12 +272259,6 @@ VIC Grande festa ascensione.""" ;
         d:Mora_fictional,
         d:Nuto_fictional .
 
-d:E_Edition1950a a owl:NamedIndividual,
-        rtfo:CompleteExpression ;
-    rdfs:label "First edition, Einaudi, April 1950"@en,
-        "Prima edizione, Einaudi, aprile 1950"@it ;
-    rtfo:evolvesFrom d:E_Typescript_FE16RomanziIV .
-
 d:Man_Chapter_9 a owl:NamedIndividual,
         rtfo:Chapter ;
     rdfs:label "chapter IX (manuscript A)"@en,
@@ -272240,6 +272506,15 @@ d:TextualUnit_2 a owl:NamedIndividual,
     rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
     rtfo:isInfluencedBy d:JournalEntry_3 ;
     rtfo:refersTo d:MentinaRoggero .
+
+d:VisitToSantaPlace_fictional a owl:NamedIndividual,
+        rtfo:FictionalEvent ;
+    rdfs:label "the visit to Santa's place"@en,
+        "la visita al luogo di Santa"@it ;
+    rtfo:fictionallyTookPlaceIn d:Gaminella_fictional,
+        d:Tomb_fictional ;
+    rtfo:hasFictionalParticipant d:Nuto_fictional ;
+    rtfo:hasStoryTime d:TS_story_VisitToSantaPlace .
 
 d:wishToEscape a owl:NamedIndividual,
         rtfo:Trait ;
@@ -273178,6 +273453,12 @@ d:Departure_fictional a owl:NamedIndividual,
         d:Nuto_fictional ;
     rtfo:hasStoryTime d:TS_story_Departure .
 
+d:E_Edition1950a a owl:NamedIndividual,
+        rtfo:CompleteExpression ;
+    rdfs:label "First edition, Einaudi, April 1950"@en,
+        "Prima edizione, Einaudi, aprile 1950"@it ;
+    rtfo:evolvesFrom d:E_Typescript_FE16RomanziIV .
+
 d:Giulia_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "Giulia"@en,
@@ -273716,12 +273997,6 @@ d:topographicSimilarity a owl:NamedIndividual,
     rdfs:label "topographic similarity"@en,
         "somiglianza di luogo"@it .
 
-d:Baracca_fictional a owl:NamedIndividual,
-        rtfo:FictionalCharacter ;
-    rdfs:label "Baracca"@en,
-        "Baracca"@it ;
-    skos:hiddenLabel "Baracca"@it .
-
 d:NidoGirls_fictional a owl:NamedIndividual,
         rtfo:FictionalEvent ;
     rdfs:label "the girls and the Nido"@en,
@@ -274020,11 +274295,6 @@ d:Rosina_fictional a owl:NamedIndividual,
         "Rosina, la cognata del Valino"@it ;
     skos:hiddenLabel "Rosina"@it .
 
-d:eventVictim a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event victim"@en,
-        "vittima dell'evento"@it .
-
 d:residence a owl:NamedIndividual,
         rtfo:StateType ;
     rdfs:label "residence"@en,
@@ -274085,6 +274355,12 @@ d:TextualUnit_4 a owl:NamedIndividual,
         d:DomesticViolence_fictional,
         d:Gianni_fictional,
         d:Nizza_fictional .
+
+d:Baracca_fictional a owl:NamedIndividual,
+        rtfo:FictionalCharacter ;
+    rdfs:label "Baracca"@en,
+        "Baracca"@it ;
+    skos:hiddenLabel "Baracca"@it .
 
 rtfo:StateRelation a owl:Class ;
     rdfs:label "State attribution"@en,
@@ -274184,6 +274460,28 @@ d:Page_API10201 a owl:NamedIndividual,
     rtfo:hasSignature "API10,201" ;
     rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
 
+d:eventVictim a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event victim"@en,
+        "vittima dell'evento"@it .
+
+d:Man_Chapter_32 a owl:NamedIndividual,
+        rtfo:Chapter ;
+    rdfs:label "chapter XXXII (manuscript A)"@en,
+        "cap. XXXII (manoscritto A)"@it ;
+    rtfo:evolvesFrom d:TU_293v_bruciammo,
+        d:TU_301_ricerca,
+        d:TextualUnit_5 ;
+    rtfo:hasChapterTitle "XXXII" ;
+    rtfo:hasWritingDate d:TimeSpan_17 ;
+    rtfo:inStage d:E_Manuscript_API10 ;
+    rtfo:isTextualPartOf d:E_Manuscript_API10 ;
+    rtfo:refersTo d:Baracca_fictional,
+        d:FateOfSantaBody_fictional,
+        d:Gaminella_fictional,
+        d:Santina_fictional,
+        d:VisitToSantaPlace_fictional .
+
 rtfo:FictionalEvent a owl:Class ;
     rdfs:label "Fictional event"@en,
         "Evento finzionale"@it ;
@@ -274251,17 +274549,6 @@ rtfo:MarkFunctionAssignment a owl:Class ;
         rtfo:InterpretativeRelation ;
     skos:definition "Assigns to a mark on a page (crm:E37_Mark) its function in the genesis: tick marking use, emphasis, ordering of the folios, closure, carry-over, supersession."@en,
         "Assegna a un segno sulla carta (crm:E37_Mark) la sua funzione nella genesi: spunta d'uso, evidenziazione, ordinamento delle carte, chiusura, riporto, superamento."@it .
-
-d:FateOfSantaBody_fictional a owl:NamedIndividual,
-        rtfo:FictionalEvent ;
-    rdfs:label "the fate of the murdered woman's body (Santa)"@en,
-        "la sorte del corpo della donna uccisa (Santa)"@it ;
-    rtfo:fictionallyTookPlaceIn d:Gaminella_fictional ;
-    rtfo:hasFictionalParticipant d:Angiolina_fictional,
-        d:Baracca_fictional,
-        d:Nuto_fictional,
-        d:Santina_fictional ;
-    rtfo:hasStoryTime d:TS_story_FateOfSantaBody .
 
 rtfo:TextualUnit a owl:Class ;
     rdfs:label "Textual unit"@en,
@@ -274398,17 +274685,6 @@ rtfo:isGuidedBy a owl:ObjectProperty ;
     skos:definition "The writing of an expression (F28) followed a plan without the text of the plan passing into it."@en,
         "La stesura di un'espressione (F28) ha seguito un piano senza che il testo del piano vi passasse."@it .
 
-op:retention a crm:E55_Type,
-        skos:Concept ;
-    skos:definition "The later stage keeps the same attribution: same subject and same object. Chapters of A and of the print with the same number count as the same chapter."@en,
-        "Lo stadio successivo conserva la stessa attribuzione: stesso soggetto e stesso oggetto. I capitoli di A e della stampa con lo stesso numero valgono come lo stesso capitolo."@it ;
-    skos:example "Nuto plays the clarinet in the notes and in the novel."@en,
-        "Nuto suona il clarino negli appunti e nel romanzo."@it ;
-    skos:inScheme op:fictional ;
-    skos:prefLabel "retention"@en,
-        "mantenimento"@it ;
-    skos:topConceptOf op:fictional .
-
 d:Valino_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "Valino"@en,
@@ -274425,6 +274701,17 @@ d:Arturo_fictional a owl:NamedIndividual,
         "Arturo"@it ;
     skos:hiddenLabel "Arturo"@it ;
     rtfo:hasTrait d:Trait_gambler .
+
+d:FateOfSantaBody_fictional a owl:NamedIndividual,
+        rtfo:FictionalEvent ;
+    rdfs:label "the fate of the murdered woman's body (Santa)"@en,
+        "la sorte del corpo della donna uccisa (Santa)"@it ;
+    rtfo:fictionallyTookPlaceIn d:Gaminella_fictional ;
+    rtfo:hasFictionalParticipant d:Angiolina_fictional,
+        d:Baracca_fictional,
+        d:Nuto_fictional,
+        d:Santina_fictional ;
+    rtfo:hasStoryTime d:TS_story_FateOfSantaBody .
 
 d:ListOfCharacters_1 a owl:NamedIndividual,
         rtfo:ListOfCharacters ;
@@ -274456,11 +274743,6 @@ d:ThematicAssignment a owl:NamedIndividual,
     rdfs:label "thematic assignment"@en,
         "attribuzione di tema"@it .
 
-d:eventAgent a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event agent"@en,
-        "autore dell'evento"@it .
-
 rtfo:FictionalCharacter a owl:Class ;
     rdfs:label "Fictional character"@en,
         "Personaggio"@it ;
@@ -274470,6 +274752,17 @@ rtfo:FictionalCharacter a owl:Class ;
     rdfs:subClassOf rtfo:FictionalEntity ;
     skos:definition "Person of the storyworld."@en,
         "Persona del mondo narrativo."@it .
+
+op:retention a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "The later stage keeps the same attribution: same subject and same object. Chapters of A and of the print with the same number count as the same chapter."@en,
+        "Lo stadio successivo conserva la stessa attribuzione: stesso soggetto e stesso oggetto. I capitoli di A e della stampa con lo stesso numero valgono come lo stesso capitolo."@it ;
+    skos:example "Nuto plays the clarinet in the notes and in the novel."@en,
+        "Nuto suona il clarino negli appunti e nel romanzo."@it ;
+    skos:inScheme op:fictional ;
+    skos:prefLabel "retention"@en,
+        "mantenimento"@it ;
+    skos:topConceptOf op:fictional .
 
 op:transfer a crm:E55_Type,
         skos:Concept ;
@@ -274486,6 +274779,11 @@ d:IntertextualReference a owl:NamedIndividual,
         rtfo:IntertextualityType ;
     rdfs:label "intertextual reference"@en,
         "riferimento intertestuale"@it .
+
+d:eventAgent a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event agent"@en,
+        "autore dell'evento"@it .
 
 d:Emilia_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
@@ -274632,14 +274930,6 @@ rtfo:Chapter a owl:Class ;
     skos:definition "Structural part of a complete expression (lrmoo:R5)."@en,
         "Parte di un'espressione compiuta (R5)."@it .
 
-d:Gaminella_fictional a owl:NamedIndividual,
-        rtfo:FictionalLandscape ;
-    rdfs:label "Gaminella (in the novel)"@en,
-        "Gaminella (nel romanzo)"@it ;
-    skos:hiddenLabel "Gaminella"@it ;
-    rtfo:isFictionalAnalogOf d:FrazioneRobini_real,
-        d:Gaminella_real .
-
 role:biographical a crm:E55_Type,
         skos:Concept ;
     skos:broader role:exogenetic ;
@@ -274649,10 +274939,13 @@ role:biographical a crm:E55_Type,
     skos:prefLabel "biographical avant-text"@en,
         "avantesto biografico"@it .
 
-d:eventPlace a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event place"@en,
-        "luogo dell'evento"@it .
+d:Gaminella_fictional a owl:NamedIndividual,
+        rtfo:FictionalLandscape ;
+    rdfs:label "Gaminella (in the novel)"@en,
+        "Gaminella (nel romanzo)"@it ;
+    skos:hiddenLabel "Gaminella"@it ;
+    rtfo:isFictionalAnalogOf d:FrazioneRobini_real,
+        d:Gaminella_real .
 
 crit:laterTestimony a hico:InterpretationCriterion,
         skos:Concept,
@@ -274663,6 +274956,11 @@ crit:laterTestimony a hico:InterpretationCriterion,
     skos:prefLabel "later testimony"@en,
         "testimonianza posteriore"@it ;
     skos:topConceptOf crit: .
+
+d:eventPlace a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event place"@en,
+        "luogo dell'evento"@it .
 
 rdg:alternative a skos:Concept,
         cao:ReadingType ;
@@ -274716,14 +275014,6 @@ d:Anguilla_fictional a owl:NamedIndividual,
     rtfo:hasTrait d:wishToEscape ;
     rtfo:isFictionalAnalogOf d:SilvioPavese .
 
-d:Santina_fictional a owl:NamedIndividual,
-        rtfo:FictionalCharacter ;
-    rdfs:label "Santa (Santina), sor Matteo's youngest daughter"@en,
-        "Santa (Santina), la figlia minore del sor Matteo"@it ;
-    skos:hiddenLabel "Santa"@it,
-        "Santina"@it ;
-    rtfo:hasTrait d:Trait_cagnetta .
-
 d:Cinto_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "Cinto"@en,
@@ -274731,6 +275021,14 @@ d:Cinto_fictional a owl:NamedIndividual,
     skos:hiddenLabel "Cinto"@it ;
     rtfo:hasTrait d:Trait_lameLegs ;
     rtfo:isFictionalAnalogOf d:CintoReale .
+
+d:Santina_fictional a owl:NamedIndividual,
+        rtfo:FictionalCharacter ;
+    rdfs:label "Santa (Santina), sor Matteo's youngest daughter"@en,
+        "Santa (Santina), la figlia minore del sor Matteo"@it ;
+    skos:hiddenLabel "Santa"@it,
+        "Santina"@it ;
+    rtfo:hasTrait d:Trait_cagnetta .
 
 d:eventParticipant a owl:NamedIndividual,
         rtfo:EventRelationType ;
@@ -274960,20 +275258,6 @@ d:E_Appunti_API10 a owl:NamedIndividual,
         d:TextualUnit_7,
         d:TextualUnit_8 .
 
-rtfo:EventRelation a owl:Class ;
-    rdfs:label "Event attribution"@en,
-        "Attribuzione di evento"@it ;
-    rdfs:comment "Assigns participants, place, agent, victim or motive to an event."@en,
-        "Assegna partecipanti o luogo a un evento."@it ;
-    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
-    rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom [ a owl:Class ;
-                    owl:unionOf ( rtfo:FictionalEvent rtfo:RealEvent ) ] ;
-            owl:onProperty rtfo:hasSubject ],
-        rtfo:InterpretativeRelation ;
-    skos:definition "Assigns participants, place, agent, victim or motive to an event."@en,
-        "Assegna partecipanti o luogo a un evento."@it .
-
 d:Pub_Chapter_22 a owl:NamedIndividual,
         rtfo:Chapter ;
     rdfs:label "chapter XXII (1950 edition)"@en,
@@ -275099,6 +275383,20 @@ d:Pub_Chapter_7 a owl:NamedIndividual,
         d:Maurino_fictional,
         d:Nizza_fictional,
         d:Valino_fictional .
+
+rtfo:EventRelation a owl:Class ;
+    rdfs:label "Event attribution"@en,
+        "Attribuzione di evento"@it ;
+    rdfs:comment "Assigns participants, place, agent, victim or motive to an event."@en,
+        "Assegna partecipanti o luogo a un evento."@it ;
+    rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( rtfo:FictionalEvent rtfo:RealEvent ) ] ;
+            owl:onProperty rtfo:hasSubject ],
+        rtfo:InterpretativeRelation ;
+    skos:definition "Assigns participants, place, agent, victim or motive to an event."@en,
+        "Assegna partecipanti o luogo a un evento."@it .
 
 d:Pub_Chapter_21 a owl:NamedIndividual,
         rtfo:Chapter ;
