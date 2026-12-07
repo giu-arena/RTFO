@@ -275496,7 +275496,7 @@ d:Pub_Chapter_29 a owl:NamedIndividual,
         d:Silvia_fictional .
 
 <https://w3id.org/rtfo/ontology> a owl:Ontology ;
-    dcterms:bibliographicCitation "Arena, G. (2025). Avant-Texts, Characters and Factoids: Interpreting the Genesis of La luna e i falò Through an Ontology. Humanities, 14(8), 162. https://doi.org/10.3390/h14080162" ;
+    dcterms:bibliographicCitation "Arena, G. (2026). RTFO — Real-To-Fictional Ontology, version 1.1.0. https://w3id.org/rtfo/ontology/1.1.0. Version 1.0 is described in: Arena, G. (2025). Avant-Texts, Characters and Factoids: Interpreting the Genesis of La luna e i falò Through an Ontology. Humanities, 14(8), 162. https://doi.org/10.3390/h14080162" ;
     dcterms:created "2024-06-01"^^xsd:date ;
     dcterms:creator <https://orcid.org/0009-0004-7190-0134> ;
     dcterms:description "Ontology for the genesis of literary works: textual and biographical avant-text, genetic operations, transposition from the real to the fictional, and signed attributions (factoids). It extends CIDOC CRM 7.1.3 and LRMoo 1.1.1, uses the Critical Apparatus Ontology (Giovannetti 2019) for the genetic apparatus, and is aligned in separate modules to RiC-O 1.1, PROV-O and GENO. Case study: Cesare Pavese, La luna e i falò (1950)."@en,

@@ -12,7 +12,7 @@
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-rtfo:StoryTimeShape a sh:NodeShape ;
+rs:StoryTimeShape a sh:NodeShape ;
     sh:property [ sh:class rtfo:FictionalEvent ;
             sh:message "holdsBefore deve puntare a un evento della storia (FictionalEvent)."@it ;
             sh:path rtfo:holdsBefore ],

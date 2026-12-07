@@ -6,7 +6,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/rtfo/align/prov> a owl:Ontology ;
-    dcterms:description "Signed attributions and genetic operations read as PROV activities. The provenance of each named graph is recorded with PROV-O in g:meta."@en ;
+    dcterms:description "Signed attributions and genetic operations read as PROV activities."@en ;
     dcterms:isPartOf <https://w3id.org/rtfo/ontology> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-12-06"^^xsd:date ;
