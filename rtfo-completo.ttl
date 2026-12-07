@@ -7158,10 +7158,10 @@ d:TME_Body_Angiolina_Santa a owl:NamedIndividual,
     rdfs:label "transfer: the fate of the murdered woman's body (Santa) — has victim — Angiolina → the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
         "trasferimento: la sorte del corpo della donna uccisa (Santa) — ha come vittima — Angiolina → la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
     crm:P14_carried_out_by d:CesarePavese ;
-    rdfs:comment "Il 4 settembre la donna che non si trova è Angiolina (c. 301); l'8 settembre è «la figlia» sepolta (cc. 299v e TextualUnit_5), che diventerà Santa. Il nome Angiolina resta alla sorella di latte del narratore (cap. I)."@it ;
+    rdfs:comment "Il 4 settembre la donna che non si trova è Angiolina (c. 301); nel cap. XXXII di A la donna uccisa è Santa. Il nome Angiolina resta alla sorella di latte del narratore (cap. I)."@it ;
     rtfo:carriedOutBy d:CesarePavese ;
     rtfo:hasOperationType op:transfer ;
-    rtfo:modifiesAttribution d:ER_Body_Santa_notes ;
+    rtfo:modifiesAttribution d:ER_Body_Santa_A ;
     rtfo:overridesAttribution d:ER_Body_Angiolina .
 
 d:TME_Body_Santa_A_1950 a owl:NamedIndividual,
@@ -7173,17 +7173,6 @@ d:TME_Body_Santa_A_1950 a owl:NamedIndividual,
     rtfo:hasOperationType op:retention ;
     rtfo:modifiesAttribution d:ER_Body_Santa_final ;
     rtfo:overridesAttribution d:ER_Body_Santa_A .
-
-d:TME_Body_Santa_retention a owl:NamedIndividual,
-        rtfo:TextModificationEvent ;
-    rdfs:label "retention: the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter → the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
-        "mantenimento: la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo → la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
-    crm:P14_carried_out_by d:CesarePavese ;
-    rdfs:comment "Dagli appunti dell'8 settembre al cap. XXXII la vittima resta la figlia, Santa."@it ;
-    rtfo:carriedOutBy d:CesarePavese ;
-    rtfo:hasOperationType op:retention ;
-    rtfo:modifiesAttribution d:ER_Body_Santa_final ;
-    rtfo:overridesAttribution d:ER_Body_Santa_notes .
 
 d:TME_Body_agent a owl:NamedIndividual,
         rtfo:TextModificationEvent ;
@@ -107531,6 +107520,25 @@ d:ER_Body_Angiolina a owl:NamedIndividual,
     rtfo:hasSubject d:FateOfSantaBody_fictional ;
     rtfo:inStage d:E_Appunti_API10 .
 
+d:ER_Body_Santa_final a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
+    crm:P141_assigned d:Santina_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventVictim ;
+    crm:P17_was_motivated_by d:Pub_Chapter_32,
+        d:TextChunk_9 ;
+    rtfo:assignsRelationPropertyOfType d:eventVictim ;
+    rtfo:hasNote "Cap. XXXII: «la loro Santa faceva la spia»."@it ;
+    rtfo:hasObject d:Santina_fictional ;
+    rtfo:hasSource d:Pub_Chapter_32,
+        d:TextChunk_9 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Edition1950b .
+
 d:ER_Body_agent_Pinolo a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the fate of the murdered woman's body (Santa) — has agent — Nuto («Pinolo» in the notes)"@en,
@@ -151389,42 +151397,6 @@ d:Drawing_API10288_casa a owl:NamedIndividual,
         "Disegno a lapis di una casa, c. 288 recto, accanto all'appunto dell'8 giugno («8 g.»)"@it ;
     rtfo:isAnnotatedIn d:Page_API10288 ;
     rtfo:isAvantTextOf d:W_LaLunaEIFalo .
-
-d:ER_Body_Santa_final a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
-        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
-    crm:P141_assigned d:Santina_fictional ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:eventVictim ;
-    crm:P17_was_motivated_by d:Pub_Chapter_32,
-        d:TextChunk_9 ;
-    rtfo:assignsRelationPropertyOfType d:eventVictim ;
-    rtfo:hasNote "Cap. XXXII: «la loro Santa faceva la spia»."@it ;
-    rtfo:hasObject d:Santina_fictional ;
-    rtfo:hasSource d:Pub_Chapter_32,
-        d:TextChunk_9 ;
-    rtfo:hasSubject d:FateOfSantaBody_fictional ;
-    rtfo:inStage d:E_Edition1950b .
-
-d:ER_Body_Santa_notes a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
-        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
-    hico:hasInterpretationCriterion crit:criticalInterpretation ;
-    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
-    crm:P141_assigned d:Santina_fictional ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:eventVictim ;
-    crm:P17_was_motivated_by d:TextualUnit_6 ;
-    rtfo:assignsRelationPropertyOfType d:eventVictim ;
-    rtfo:hasNote "«Perché Pinolo non la dissotterrò subito dopo il 25? Perché ne temeva ancora il corpo...» (c. 299v, 8 settembre). Lo stesso giorno (TextualUnit_5): «Pinolo rievoca con lui il passato. l’Angiolina – crisi cadaveri – Prete Pinolo lo conduce alla tomba della figlia e ne parla». Angiolina è ormai tra i ricordi del passato; la donna sepolta è «la figlia», non ancora nominata, che dal 20 ottobre si chiamerà Santa (CP_20ott: «Santa era poppante»). Interpretazione di G. Arena, 5/12/2026."@it ;
-    rtfo:hasObject d:Santina_fictional ;
-    rtfo:hasSource d:TextualUnit_6 ;
-    rtfo:hasSubject d:FateOfSantaBody_fictional ;
-    rtfo:inStage d:E_Appunti_API10 .
 
 d:ER_Body_agent_Baracca a owl:NamedIndividual,
         rtfo:EventRelation ;
@@ -214346,23 +214318,6 @@ d:Alba_real a owl:NamedIndividual,
         "Alba"@it ;
     rtfo:isRealAnalogOf d:Alba_fictional .
 
-d:ER_Body_Santa_A a owl:NamedIndividual,
-        rtfo:EventRelation ;
-    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
-        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
-    hico:hasInterpretationCriterion crit:statedInSource ;
-    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
-    crm:P141_assigned d:Santina_fictional ;
-    crm:P14_carried_out_by d:GiuseppeArena ;
-    crm:P177_assigned_property_of_type d:eventVictim ;
-    crm:P17_was_motivated_by d:Man_Chapter_32 ;
-    rtfo:assignsRelationPropertyOfType d:eventVictim ;
-    rtfo:hasNote "Cap. XXXII di A (8-9 novembre 1949): la donna uccisa è Santa; nessuna voce d'apparato su questo punto, la lezione di A coincide con il testo."@it ;
-    rtfo:hasObject d:Santina_fictional ;
-    rtfo:hasSource d:Man_Chapter_32 ;
-    rtfo:hasSubject d:FateOfSantaBody_fictional ;
-    rtfo:inStage d:E_Manuscript_API10 .
-
 d:ER_Body_agent_Baracca_A a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the fate of the murdered woman's body (Santa) — has agent — Baracca"@en,
@@ -266990,6 +266945,23 @@ d:Costanzo_real a owl:NamedIndividual,
         "Costanzo, trovatello di Santo Stefano Belbo (Archivio Scaglione)"@it ;
     rtfo:isRealAnalogOf d:Valino_fictional .
 
+d:ER_Body_Santa_A a owl:NamedIndividual,
+        rtfo:EventRelation ;
+    rdfs:label "the fate of the murdered woman's body (Santa) — has victim — Santa (Santina), sor Matteo's youngest daughter"@en,
+        "la sorte del corpo della donna uccisa (Santa) — ha come vittima — Santa (Santina), la figlia minore del sor Matteo"@it ;
+    hico:hasInterpretationCriterion crit:statedInSource ;
+    crm:P140_assigned_attribute_to d:FateOfSantaBody_fictional ;
+    crm:P141_assigned d:Santina_fictional ;
+    crm:P14_carried_out_by d:GiuseppeArena ;
+    crm:P177_assigned_property_of_type d:eventVictim ;
+    crm:P17_was_motivated_by d:Man_Chapter_32 ;
+    rtfo:assignsRelationPropertyOfType d:eventVictim ;
+    rtfo:hasNote "Cap. XXXII di A (8-9 novembre 1949): la donna uccisa è Santa; nessuna voce d'apparato su questo punto, la lezione di A coincide con il testo."@it ;
+    rtfo:hasObject d:Santina_fictional ;
+    rtfo:hasSource d:Man_Chapter_32 ;
+    rtfo:hasSubject d:FateOfSantaBody_fictional ;
+    rtfo:inStage d:E_Manuscript_API10 .
+
 d:EventRelation_3 a owl:NamedIndividual,
         rtfo:EventRelation ;
     rdfs:label "the discovery of the corpses on the hill — takes place at — unidentified place"@en,
@@ -272792,6 +272764,20 @@ d:TU_301_ricerca a owl:NamedIndividual,
         d:Moro_fictional,
         d:Return_fictional .
 
+d:TextualUnit_6 a owl:NamedIndividual,
+        rtfo:TextualUnit ;
+    rdfs:label "note «Perché Pinolo non la dissotterrò subito dopo il…» (f. 299v)"@en,
+        "appunto «Perché Pinolo non la dissotterrò subito dopo il…» (c. 299v)"@it ;
+    rtfo:evolvesTo d:Draft_8 ;
+    rtfo:hasTextContent "Perché Pinolo non la dissotterrò subito dopo il 25? Perché ne temeva ancora il corpo..." ;
+    rtfo:hasWritingDate d:TimeSpan_5 ;
+    rtfo:inStage d:E_Appunti_API10 ;
+    rtfo:isAnnotatedIn d:Page_API10299v ;
+    rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
+    rtfo:refersTo d:FateOfSantaBody_fictional,
+        d:Nuto_fictional,
+        d:PinoloScaglione .
+
 d:CP_20ott a owl:NamedIndividual,
         rtfo:ChapterPlan ;
     rdfs:label "chapter plan «20 ott. f XIV – Santa era poppante…» (f. 295)"@en,
@@ -273196,21 +273182,6 @@ d:Page_API1066 a owl:NamedIndividual,
     rtfo:hasPageNumber "66" ;
     rtfo:hasSignature "API10,66" ;
     rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
-
-d:TextualUnit_6 a owl:NamedIndividual,
-        rtfo:TextualUnit ;
-    rdfs:label "note «Perché Pinolo non la dissotterrò subito dopo il…» (f. 299v)"@en,
-        "appunto «Perché Pinolo non la dissotterrò subito dopo il…» (c. 299v)"@it ;
-    rtfo:evolvesTo d:Draft_8 ;
-    rtfo:hasTextContent "Perché Pinolo non la dissotterrò subito dopo il 25? Perché ne temeva ancora il corpo..." ;
-    rtfo:hasWritingDate d:TimeSpan_5 ;
-    rtfo:inStage d:E_Appunti_API10 ;
-    rtfo:isAnnotatedIn d:Page_API10299v ;
-    rtfo:isAvantTextOf d:W_LaLunaEIFalo ;
-    rtfo:refersTo d:FateOfSantaBody_fictional,
-        d:Nuto_fictional,
-        d:PinoloScaglione,
-        d:Santina_fictional .
 
 d:familyRelation a owl:NamedIndividual,
         rtfo:HumanRelationType ;
@@ -274378,6 +274349,11 @@ d:Baracca_fictional a owl:NamedIndividual,
         "Baracca"@it ;
     skos:hiddenLabel "Baracca"@it .
 
+d:eventVictim a owl:NamedIndividual,
+        rtfo:EventRelationType ;
+    rdfs:label "event victim"@en,
+        "vittima dell'evento"@it .
+
 rtfo:StateRelation a owl:Class ;
     rdfs:label "State attribution"@en,
         "Attribuzione di stato"@it ;
@@ -274475,11 +274451,6 @@ d:Page_API10201 a owl:NamedIndividual,
     rtfo:hasPageNumber "201" ;
     rtfo:hasSignature "API10,201" ;
     rtfo:isPhysicalPartOf d:M_Manuscript_API10 .
-
-d:eventVictim a owl:NamedIndividual,
-        rtfo:EventRelationType ;
-    rdfs:label "event victim"@en,
-        "vittima dell'evento"@it .
 
 d:Man_Chapter_32 a owl:NamedIndividual,
         rtfo:Chapter ;
@@ -274701,6 +274672,17 @@ rtfo:isGuidedBy a owl:ObjectProperty ;
     skos:definition "The writing of an expression (F28) followed a plan without the text of the plan passing into it."@en,
         "La stesura di un'espressione (F28) ha seguito un piano senza che il testo del piano vi passasse."@it .
 
+d:FateOfSantaBody_fictional a owl:NamedIndividual,
+        rtfo:FictionalEvent ;
+    rdfs:label "the fate of the murdered woman's body (Santa)"@en,
+        "la sorte del corpo della donna uccisa (Santa)"@it ;
+    rtfo:fictionallyTookPlaceIn d:Gaminella_fictional ;
+    rtfo:hasFictionalParticipant d:Angiolina_fictional,
+        d:Baracca_fictional,
+        d:Nuto_fictional,
+        d:Santina_fictional ;
+    rtfo:hasStoryTime d:TS_story_FateOfSantaBody .
+
 d:Valino_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "Valino"@en,
@@ -274717,17 +274699,6 @@ d:Arturo_fictional a owl:NamedIndividual,
         "Arturo"@it ;
     skos:hiddenLabel "Arturo"@it ;
     rtfo:hasTrait d:Trait_gambler .
-
-d:FateOfSantaBody_fictional a owl:NamedIndividual,
-        rtfo:FictionalEvent ;
-    rdfs:label "the fate of the murdered woman's body (Santa)"@en,
-        "la sorte del corpo della donna uccisa (Santa)"@it ;
-    rtfo:fictionallyTookPlaceIn d:Gaminella_fictional ;
-    rtfo:hasFictionalParticipant d:Angiolina_fictional,
-        d:Baracca_fictional,
-        d:Nuto_fictional,
-        d:Santina_fictional ;
-    rtfo:hasStoryTime d:TS_story_FateOfSantaBody .
 
 d:ListOfCharacters_1 a owl:NamedIndividual,
         rtfo:ListOfCharacters ;
@@ -275030,14 +275001,6 @@ d:Anguilla_fictional a owl:NamedIndividual,
     rtfo:hasTrait d:wishToEscape ;
     rtfo:isFictionalAnalogOf d:SilvioPavese .
 
-d:Cinto_fictional a owl:NamedIndividual,
-        rtfo:FictionalCharacter ;
-    rdfs:label "Cinto"@en,
-        "Cinto"@it ;
-    skos:hiddenLabel "Cinto"@it ;
-    rtfo:hasTrait d:Trait_lameLegs ;
-    rtfo:isFictionalAnalogOf d:CintoReale .
-
 d:Santina_fictional a owl:NamedIndividual,
         rtfo:FictionalCharacter ;
     rdfs:label "Santa (Santina), sor Matteo's youngest daughter"@en,
@@ -275045,6 +275008,14 @@ d:Santina_fictional a owl:NamedIndividual,
     skos:hiddenLabel "Santa"@it,
         "Santina"@it ;
     rtfo:hasTrait d:Trait_cagnetta .
+
+d:Cinto_fictional a owl:NamedIndividual,
+        rtfo:FictionalCharacter ;
+    rdfs:label "Cinto"@en,
+        "Cinto"@it ;
+    skos:hiddenLabel "Cinto"@it ;
+    rtfo:hasTrait d:Trait_lameLegs ;
+    rtfo:isFictionalAnalogOf d:CintoReale .
 
 d:eventParticipant a owl:NamedIndividual,
         rtfo:EventRelationType ;
@@ -275207,17 +275178,6 @@ d:Pub_Chapter_14 a owl:NamedIndividual,
         d:Santina_fictional,
         d:Silvia_fictional .
 
-d:Pub_Chapter_27 a owl:NamedIndividual,
-        rtfo:Chapter ;
-    rdfs:label "chapter XXVII (1950 edition)"@en,
-        "cap. XXVII (edizione 1950)"@it ;
-    rtfo:hasChapterTitle "XXVII" ;
-    rtfo:inStage d:E_Edition1950b ;
-    rtfo:isTextualPartOf d:E_Edition1950b ;
-    rtfo:refersTo d:Cinto_fictional,
-        d:Nuto_fictional,
-        d:Rosina_fictional .
-
 d:E_Appunti_API10 a owl:NamedIndividual,
         rtfo:GeneticExpression ;
     rdfs:label "Preparatory notes (AP I 10, cc. 287–301, and notes on the folios of the manuscript)"@en,
@@ -275273,6 +275233,17 @@ d:E_Appunti_API10 a owl:NamedIndividual,
         d:TextualUnit_6,
         d:TextualUnit_7,
         d:TextualUnit_8 .
+
+d:Pub_Chapter_27 a owl:NamedIndividual,
+        rtfo:Chapter ;
+    rdfs:label "chapter XXVII (1950 edition)"@en,
+        "cap. XXVII (edizione 1950)"@it ;
+    rtfo:hasChapterTitle "XXVII" ;
+    rtfo:inStage d:E_Edition1950b ;
+    rtfo:isTextualPartOf d:E_Edition1950b ;
+    rtfo:refersTo d:Cinto_fictional,
+        d:Nuto_fictional,
+        d:Rosina_fictional .
 
 d:Pub_Chapter_22 a owl:NamedIndividual,
         rtfo:Chapter ;
