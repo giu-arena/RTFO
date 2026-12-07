@@ -9,7 +9,7 @@
 - Ontology IRI: `https://w3id.org/rtfo/ontology` — version 1.1.0 (`https://w3id.org/rtfo/ontology/1.1.0`)
 - Documentation: https://giu-arena.github.io/RTFO/ontology/
 - SPARQL in the browser: https://giu-arena.github.io/RTFO/sparql.html
-- Article: Arena, G. (2025). *Humanities* 14(8), 162. https://doi.org/10.3390/h14080162
+- Article (on version 1.0): Arena, G. (2025). *Humanities* 14(8), 162. https://doi.org/10.3390/h14080162
 
 ## Files
 | File or folder | Content |
