@@ -20,8 +20,6 @@
 | `rules/` | the SPARQL file that produces the derived links included in `rtfo-completo.ttl` |
 | `docs/` | the web pages: documentation of the ontology and SPARQL in the browser |
 
-Each attribution carries the stage of the text it belongs to (`rtfo:inStage`); attributions carried into a later stage because nothing changes them there have `rtfo:inferredByPersistence true` and `prov:wasDerivedFrom` the original attribution. Derived links come only from the attributions held by G. Arena; attributions by other scholars remain queryable in their names. Third-party texts are shortened in the public version.
-
 ## Licence
 See `LICENSE`. Ontology and public data CC BY 4.0; code MIT (`LICENSE-CODE`).
 
