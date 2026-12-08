@@ -3433,7 +3433,7 @@ lrmoo:F2_Expression a owl:Class .
 crm:E55_Type a owl:Class .
 
 <https://w3id.org/rtfo/ontology> a owl:Ontology ;
-    dcterms:bibliographicCitation "Arena, G. (2026). RTFO — Real-To-Fictional Ontology, version 1.1.0. https://w3id.org/rtfo/ontology/1.1.0. Version 1.0 is described in: Arena, G. (2025). Avant-Texts, Characters and Factoids: Interpreting the Genesis of La luna e i falò Through an Ontology. Humanities, 14(8), 162. https://doi.org/10.3390/h14080162" ;
+    dcterms:bibliographicCitation "Arena, G. (2026). RTFO — Real-To-Fictional Ontology, version 1.1.0. https://w3id.org/rtfo/ontology/1.1.0." ;
     dcterms:created "2024-06-01"^^xsd:date ;
     dcterms:creator <https://orcid.org/0009-0004-7190-0134> ;
     dcterms:description "Ontology for the genesis of literary works: textual and biographical avant-text, genetic operations, transposition from the real to the fictional, and signed attributions (factoids). It extends CIDOC CRM 7.1.3 and LRMoo 1.1.1, uses the Critical Apparatus Ontology (Giovannetti 2019) for the genetic apparatus, and is aligned in separate modules to RiC-O 1.1, PROV-O and GENO. Case study: Cesare Pavese, La luna e i falò (1950)."@en,
@@ -3445,7 +3445,6 @@ crm:E55_Type a owl:Class .
         <https://w3id.org/rtfo/ontology/cao>,
         <https://w3id.org/rtfo/shapes>,
         <https://w3id.org/rtfo/vocab> ;
-    dcterms:isReferencedBy <https://doi.org/10.3390/h14080162> ;
     dcterms:language "en",
         "it" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -3457,6 +3456,8 @@ crm:E55_Type a owl:Class .
     vann:preferredNamespacePrefix "rtfo" ;
     vann:preferredNamespaceUri "https://w3id.org/rtfo/ontology#" ;
     rdfs:comment "Term identifiers (https://w3id.org/rtfo/ontology#…) are stable across versions; each version has its own versionIRI (https://w3id.org/rtfo/ontology/<version>)."@en,
+        "The ontology is published in modules: /vocab (SKOS controlled vocabularies), /shapes (SHACL shapes that check data completeness), /ontology/cao (critical apparatus module) and /align/… (alignments to CAO, GENO, PROV-O and RiC-O)."@en,
+        "L'ontologia è pubblicata in moduli: /vocab (vocabolari controllati SKOS), /shapes (forme SHACL che controllano la completezza dei dati), /ontology/cao (modulo dell'apparato critico) e /align/… (allineamenti a CAO, GENO, PROV-O e RiC-O)."@it,
         "Two files are the entry points: rtfo-struttura.owl (the structure only: classes, properties, axioms, vocabularies, apparatus module, with CIDOC CRM and LRMoo included) and rtfo-completo.ttl (the structure and all the population: data, apparatus, mentions and the derived links)."@en,
         "Due file sono i punti d'ingresso: rtfo-struttura.owl (solo la struttura: classi, proprietà, assiomi, vocabolari, modulo dell'apparato, con CIDOC CRM e LRMoo inclusi) e rtfo-completo.ttl (la struttura e tutto il popolamento: dati, apparato, menzioni e collegamenti dedotti)."@it,
         "Gli identificativi dei termini (https://w3id.org/rtfo/ontology#…) restano stabili fra le versioni; ogni versione ha un proprio versionIRI (https://w3id.org/rtfo/ontology/<versione>)."@it ;
@@ -3467,9 +3468,9 @@ crm:E55_Type a owl:Class .
     owl:versionIRI <https://w3id.org/rtfo/ontology/1.1.0> ;
     owl:versionInfo "1.1.0" ;
     skos:editorialNote "The OWL axioms describe the model and let a reasoner detect inconsistencies; data completeness is checked by the SHACL shapes (rtfo-shapes.ttl), since under the open-world assumption missing data is not an error."@en,
-        "Gli assiomi OWL (restrizioni, disgiunzioni, proprietà funzionali e transitive) descrivono il modello e permettono al reasoner di trovare incoerenze; la completezza dei dati si controlla con le forme SHACL (rtfo-shapes.ttl), perché in OWL un dato mancante non è un errore (ipotesi del mondo aperto). RTFO non aggiunge assiomi ai termini importati: la separazione dei livelli di LRMoo (opera, espressione, manifestazione, item) è espressa da disgiunzioni fra classi RTFO e controllata sui dati dalle forme rs:WEMI_F1, rs:WEMI_F2 e rs:WEMI_F3."@it ;
-    skos:historyNote "Version 1.0 (2025) had the provisional Protégé IRI http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology; the file is rtfo_ontology/rtfo_v1.0_abox.owl in tag v1.0 of the repository."@en,
-        "La versione 1.0 (2025) aveva l'IRI provvisorio di Protégé http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology; il file è rtfo_ontology/rtfo_v1.0_abox.owl nel tag v1.0 del repository."@it .
+        "Gli assiomi OWL descrivono il modello e permettono a un reasoner di trovare incoerenze; la completezza dei dati si controlla con le forme SHACL (rtfo-shapes.ttl), perché nel mondo aperto un dato mancante non è un errore."@it ;
+    skos:historyNote "Version 1.0 (2025) had the provisional Protégé IRI http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology; the file is rtfo_ontology/rtfo_v1.0_abox.owl in tag v1.0 of the repository. It is described in: Arena, G. (2025). Avant-Texts, Characters and Factoids: Interpreting the Genesis of La luna e i falò Through an Ontology. Humanities, 14(8), 162. https://doi.org/10.3390/h14080162"@en,
+        "La versione 1.0 (2025) aveva l'IRI provvisorio di Protégé http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology; il file è rtfo_ontology/rtfo_v1.0_abox.owl nel tag v1.0 del repository. È descritta in: Arena, G. (2025). Avant-Texts, Characters and Factoids: Interpreting the Genesis of La luna e i falò Through an Ontology. Humanities, 14(8), 162. https://doi.org/10.3390/h14080162"@it .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( rtfo:TextualRelation rtfo:IntertextualRelation rtfo:SimilarityRelation rtfo:SymbolicRelation rtfo:ThematicRelation rtfo:EventRelation rtfo:MarkFunctionAssignment rtfo:NarratologicalClassification ) .

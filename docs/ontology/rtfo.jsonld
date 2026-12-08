@@ -823,7 +823,7 @@
     ],
     "http://purl.org/dc/terms/bibliographicCitation": [
       {
-        "@value": "Arena, G. (2026). RTFO — Real-To-Fictional Ontology, version 1.1.0. https://w3id.org/rtfo/ontology/1.1.0. Version 1.0 is described in: Arena, G. (2025). Avant-Texts, Characters and Factoids: Interpreting the Genesis of La luna e i falò Through an Ontology. Humanities, 14(8), 162. https://doi.org/10.3390/h14080162"
+        "@value": "Arena, G. (2026). RTFO — Real-To-Fictional Ontology, version 1.1.0. https://w3id.org/rtfo/ontology/1.1.0."
       }
     ],
     "http://purl.org/dc/terms/created": [
@@ -868,11 +868,6 @@
       },
       {
         "@id": "https://w3id.org/rtfo/vocab"
-      }
-    ],
-    "http://purl.org/dc/terms/isReferencedBy": [
-      {
-        "@id": "https://doi.org/10.3390/h14080162"
       }
     ],
     "http://purl.org/dc/terms/language": [
@@ -938,8 +933,16 @@
         "@value": "Term identifiers (https://w3id.org/rtfo/ontology#…) are stable across versions; each version has its own versionIRI (https://w3id.org/rtfo/ontology/<version>)."
       },
       {
+        "@language": "en",
+        "@value": "The ontology is published in modules: /vocab (SKOS controlled vocabularies), /shapes (SHACL shapes that check data completeness), /ontology/cao (critical apparatus module) and /align/… (alignments to CAO, GENO, PROV-O and RiC-O)."
+      },
+      {
         "@language": "it",
         "@value": "Gli identificativi dei termini (https://w3id.org/rtfo/ontology#…) restano stabili fra le versioni; ogni versione ha un proprio versionIRI (https://w3id.org/rtfo/ontology/<versione>)."
+      },
+      {
+        "@language": "it",
+        "@value": "L'ontologia è pubblicata in moduli: /vocab (vocabolari controllati SKOS), /shapes (forme SHACL che controllano la completezza dei dati), /ontology/cao (modulo dell'apparato critico) e /align/… (allineamenti a CAO, GENO, PROV-O e RiC-O)."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
@@ -977,17 +980,17 @@
       },
       {
         "@language": "it",
-        "@value": "Gli assiomi OWL (restrizioni, disgiunzioni, proprietà funzionali e transitive) descrivono il modello e permettono al reasoner di trovare incoerenze; la completezza dei dati si controlla con le forme SHACL (rtfo-shapes.ttl), perché in OWL un dato mancante non è un errore (ipotesi del mondo aperto). RTFO non aggiunge assiomi ai termini importati: la separazione dei livelli di LRMoo (opera, espressione, manifestazione, item) è espressa da disgiunzioni fra classi RTFO e controllata sui dati dalle forme rs:WEMI_F1, rs:WEMI_F2 e rs:WEMI_F3."
+        "@value": "Gli assiomi OWL descrivono il modello e permettono a un reasoner di trovare incoerenze; la completezza dei dati si controlla con le forme SHACL (rtfo-shapes.ttl), perché nel mondo aperto un dato mancante non è un errore."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#historyNote": [
       {
         "@language": "en",
-        "@value": "Version 1.0 (2025) had the provisional Protégé IRI http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology; the file is rtfo_ontology/rtfo_v1.0_abox.owl in tag v1.0 of the repository."
+        "@value": "Version 1.0 (2025) had the provisional Protégé IRI http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology; the file is rtfo_ontology/rtfo_v1.0_abox.owl in tag v1.0 of the repository. It is described in: Arena, G. (2025). Avant-Texts, Characters and Factoids: Interpreting the Genesis of La luna e i falò Through an Ontology. Humanities, 14(8), 162. https://doi.org/10.3390/h14080162"
       },
       {
         "@language": "it",
-        "@value": "La versione 1.0 (2025) aveva l'IRI provvisorio di Protégé http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology; il file è rtfo_ontology/rtfo_v1.0_abox.owl nel tag v1.0 del repository."
+        "@value": "La versione 1.0 (2025) aveva l'IRI provvisorio di Protégé http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology; il file è rtfo_ontology/rtfo_v1.0_abox.owl nel tag v1.0 del repository. È descritta in: Arena, G. (2025). Avant-Texts, Characters and Factoids: Interpreting the Genesis of La luna e i falò Through an Ontology. Humanities, 14(8), 162. https://doi.org/10.3390/h14080162"
       }
     ]
   },
