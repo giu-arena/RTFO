@@ -16,8 +16,9 @@
 
 <http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#Arturo_fictional> dcterms:isReplacedBy <https://w3id.org/rtfo/data/Arturo_fictional> .
 
-<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#AvantTextualMaterial> dcterms:isReplacedBy rtfo:AuthorialPreparatoryMaterial ;
-    skos:changeNote "Renamed: authorial preparatory material. Being avant-text of a work is an attribution (rtfo:GeneticRoleAssignment)."@en .
+<http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#AvantTextualMaterial> dcterms:isReplacedBy rtfo:AuthorialPreparatoryMaterial,
+        rtfo:ContextualMaterial ;
+    skos:changeNote "Split by what the document is: rtfo:AuthorialPreparatoryMaterial for the author's materials, rtfo:ContextualMaterial for non-authorial documents (biographical, historical). Being avant-text of a work is an attribution (rtfo:GeneticRoleAssignment)."@en .
 
 <http://www.semanticweb.org/utente/ontologies/2024/5/RealToFictionOntology#BiographicalAvantText> dcterms:isReplacedBy rtfo:ContextualMaterial ;
     skos:changeNote "Being avant-text is an attribution (rtfo:GeneticRoleAssignment, role:biographical), not a class."@en .

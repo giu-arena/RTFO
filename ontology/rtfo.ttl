@@ -1691,12 +1691,12 @@ rtfo:isTextualPartOf a owl:ObjectProperty,
 rtfo:AuthorialPreparatoryMaterial a owl:Class ;
     rdfs:label "Authorial preparatory material"@en,
         "Materiale preparatorio d'autore"@it ;
-    rdfs:comment "Material written by the author to prepare the work: notes, plans, drafts, marks on the folio. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial."@en,
-        "Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il suo ruolo nell'avantesto di un'opera (endogenetico, esogenetico, biografico…) è un'attribuzione (rtfo:GeneticRoleAssignment). Nella v1.0: AvantTextualMaterial."@it ;
+    rdfs:comment "Material written by the author to prepare the work: notes, plans, drafts, marks on the folio. The class says what the document is; its role in the avant-text (usually endogenetic) is an attribution (rtfo:GeneticRoleAssignment). It replaces the v1.0 class AvantTextualMaterial only for the author's materials: the non-authorial documents of the avant-text, such as biographical and historical ones, are rtfo:ContextualMaterial."@en,
+        "Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il ruolo nell'avantesto (di solito endogenetico) è un'attribuzione (rtfo:GeneticRoleAssignment). Sostituisce la classe AvantTextualMaterial della v1.0 solo per i materiali d'autore: i documenti non d'autore dell'avantesto, come quelli biografici e storici, sono rtfo:ContextualMaterial."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf rtfo:GeneticExpression ;
-    skos:definition "Material written by the author to prepare the work: notes, plans, drafts, marks on the folio. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial."@en,
-        "Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il suo ruolo nell'avantesto di un'opera (endogenetico, esogenetico, biografico…) è un'attribuzione (rtfo:GeneticRoleAssignment). Nella v1.0: AvantTextualMaterial."@it .
+    skos:definition "Material written by the author to prepare the work: notes, plans, drafts, marks on the folio. The class says what the document is; its role in the avant-text (usually endogenetic) is an attribution (rtfo:GeneticRoleAssignment). It replaces the v1.0 class AvantTextualMaterial only for the author's materials: the non-authorial documents of the avant-text, such as biographical and historical ones, are rtfo:ContextualMaterial."@en,
+        "Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il ruolo nell'avantesto (di solito endogenetico) è un'attribuzione (rtfo:GeneticRoleAssignment). Sostituisce la classe AvantTextualMaterial della v1.0 solo per i materiali d'autore: i documenti non d'autore dell'avantesto, come quelli biografici e storici, sono rtfo:ContextualMaterial."@it .
 
 rtfo:CriticalSource a owl:Class ;
     rdfs:label "Critical source"@en,
@@ -1944,14 +1944,14 @@ rtfo:FictionalCharacter a owl:Class ;
 rtfo:ContextualMaterial a owl:Class ;
     rdfs:label "Contextual document"@en,
         "Documento di contesto"@it ;
-    rdfs:comment "Document typed by what it is (journal entry, letter, testimony, historical document); its role in the genesis is attributed with rtfo:GeneticRoleAssignment."@en,
-        "Documento tipizzato per ciò che è (voce di diario, lettera, testimonianza, documento storico); il suo ruolo nella genesi è attribuito con rtfo:GeneticRoleAssignment."@it ;
+    rdfs:comment "Document, also not written by the author (journal entry, letter, testimony, historical document), typed by what it is; its role in the genesis (for example biographical or historical avant-text) is attributed with rtfo:GeneticRoleAssignment."@en,
+        "Documento, anche non scritto dall'autore (diario, lettera, testimonianza, documento storico), tipizzato per quello che è; il suo ruolo nella genesi (per esempio avantesto biografico o storico) si attribuisce con rtfo:GeneticRoleAssignment."@it ;
     rdfs:isDefinedBy <https://w3id.org/rtfo/ontology> ;
     rdfs:subClassOf lrmoo:F2_Expression ;
     owl:disjointWith rtfo:Edition,
         rtfo:PhysicalSupport ;
-    skos:definition "Document typed by what it is (journal entry, letter, testimony, historical document); its role in the genesis is attributed with rtfo:GeneticRoleAssignment."@en,
-        "Documento tipizzato per ciò che è (voce di diario, lettera, testimonianza, documento storico); il suo ruolo nella genesi è attribuito con rtfo:GeneticRoleAssignment."@it .
+    skos:definition "Document, also not written by the author (journal entry, letter, testimony, historical document), typed by what it is; its role in the genesis (for example biographical or historical avant-text) is attributed with rtfo:GeneticRoleAssignment."@en,
+        "Documento, anche non scritto dall'autore (diario, lettera, testimonianza, documento storico), tipizzato per quello che è; il suo ruolo nella genesi (per esempio avantesto biografico o storico) si attribuisce con rtfo:GeneticRoleAssignment."@it .
 
 rtfo:Edition a owl:Class ;
     rdfs:label "Printed edition"@en,

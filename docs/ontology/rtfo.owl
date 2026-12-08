@@ -1616,14 +1616,14 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">Contextual document</rdfs:label>
     <rdfs:label xml:lang="it">Documento di contesto</rdfs:label>
-    <rdfs:comment xml:lang="en">Document typed by what it is (journal entry, letter, testimony, historical document); its role in the genesis is attributed with rtfo:GeneticRoleAssignment.</rdfs:comment>
-    <rdfs:comment xml:lang="it">Documento tipizzato per ciò che è (voce di diario, lettera, testimonianza, documento storico); il suo ruolo nella genesi è attribuito con rtfo:GeneticRoleAssignment.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Document, also not written by the author (journal entry, letter, testimony, historical document), typed by what it is; its role in the genesis (for example biographical or historical avant-text) is attributed with rtfo:GeneticRoleAssignment.</rdfs:comment>
+    <rdfs:comment xml:lang="it">Documento, anche non scritto dall'autore (diario, lettera, testimonianza, documento storico), tipizzato per quello che è; il suo ruolo nella genesi (per esempio avantesto biografico o storico) si attribuisce con rtfo:GeneticRoleAssignment.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/rtfo/ontology"/>
     <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
     <owl:disjointWith rdf:resource="https://w3id.org/rtfo/ontology#Edition"/>
     <owl:disjointWith rdf:resource="https://w3id.org/rtfo/ontology#PhysicalSupport"/>
-    <skos:definition xml:lang="en">Document typed by what it is (journal entry, letter, testimony, historical document); its role in the genesis is attributed with rtfo:GeneticRoleAssignment.</skos:definition>
-    <skos:definition xml:lang="it">Documento tipizzato per ciò che è (voce di diario, lettera, testimonianza, documento storico); il suo ruolo nella genesi è attribuito con rtfo:GeneticRoleAssignment.</skos:definition>
+    <skos:definition xml:lang="en">Document, also not written by the author (journal entry, letter, testimony, historical document), typed by what it is; its role in the genesis (for example biographical or historical avant-text) is attributed with rtfo:GeneticRoleAssignment.</skos:definition>
+    <skos:definition xml:lang="it">Documento, anche non scritto dall'autore (diario, lettera, testimonianza, documento storico), tipizzato per quello che è; il suo ruolo nella genesi (per esempio avantesto biografico o storico) si attribuisce con rtfo:GeneticRoleAssignment.</skos:definition>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/rtfo/ontology#isModifiedAttributionBy">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -2116,12 +2116,12 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">Authorial preparatory material</rdfs:label>
     <rdfs:label xml:lang="it">Materiale preparatorio d'autore</rdfs:label>
-    <rdfs:comment xml:lang="en">Material written by the author to prepare the work: notes, plans, drafts, marks on the folio. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial.</rdfs:comment>
-    <rdfs:comment xml:lang="it">Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il suo ruolo nell'avantesto di un'opera (endogenetico, esogenetico, biografico…) è un'attribuzione (rtfo:GeneticRoleAssignment). Nella v1.0: AvantTextualMaterial.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Material written by the author to prepare the work: notes, plans, drafts, marks on the folio. The class says what the document is; its role in the avant-text (usually endogenetic) is an attribution (rtfo:GeneticRoleAssignment). It replaces the v1.0 class AvantTextualMaterial only for the author's materials: the non-authorial documents of the avant-text, such as biographical and historical ones, are rtfo:ContextualMaterial.</rdfs:comment>
+    <rdfs:comment xml:lang="it">Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il ruolo nell'avantesto (di solito endogenetico) è un'attribuzione (rtfo:GeneticRoleAssignment). Sostituisce la classe AvantTextualMaterial della v1.0 solo per i materiali d'autore: i documenti non d'autore dell'avantesto, come quelli biografici e storici, sono rtfo:ContextualMaterial.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/rtfo/ontology"/>
     <rdfs:subClassOf rdf:resource="https://w3id.org/rtfo/ontology#GeneticExpression"/>
-    <skos:definition xml:lang="en">Material written by the author to prepare the work: notes, plans, drafts, marks on the folio. The class says what the document is; its role in the avant-text of a work (endogenetic, exogenetic, biographical…) is an attribution (rtfo:GeneticRoleAssignment). In v1.0: AvantTextualMaterial.</skos:definition>
-    <skos:definition xml:lang="it">Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il suo ruolo nell'avantesto di un'opera (endogenetico, esogenetico, biografico…) è un'attribuzione (rtfo:GeneticRoleAssignment). Nella v1.0: AvantTextualMaterial.</skos:definition>
+    <skos:definition xml:lang="en">Material written by the author to prepare the work: notes, plans, drafts, marks on the folio. The class says what the document is; its role in the avant-text (usually endogenetic) is an attribution (rtfo:GeneticRoleAssignment). It replaces the v1.0 class AvantTextualMaterial only for the author's materials: the non-authorial documents of the avant-text, such as biographical and historical ones, are rtfo:ContextualMaterial.</skos:definition>
+    <skos:definition xml:lang="it">Materiale scritto dall'autore per preparare l'opera: appunti, scalette, abbozzi, note sulla carta. La classe dice che cosa è il documento; il ruolo nell'avantesto (di solito endogenetico) è un'attribuzione (rtfo:GeneticRoleAssignment). Sostituisce la classe AvantTextualMaterial della v1.0 solo per i materiali d'autore: i documenti non d'autore dell'avantesto, come quelli biografici e storici, sono rtfo:ContextualMaterial.</skos:definition>
   </rdf:Description>
   <rdf:Description rdf:nodeID="n8d022dd194b14f70a48c86e1f36fee5eb81">
     <rdf:first rdf:resource="https://w3id.org/rtfo/ontology#SimilarityRelation"/>
