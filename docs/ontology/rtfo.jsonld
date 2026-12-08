@@ -973,7 +973,7 @@
     "http://www.w3.org/2004/02/skos/core#editorialNote": [
       {
         "@language": "en",
-        "@value": "The OWL axioms (restrictions, disjointness, functional and transitive properties) describe the model and let a reasoner find inconsistencies; data completeness is checked with the SHACL shapes (rtfo-shapes.ttl), because in OWL missing data is not an error (open-world assumption). RTFO adds no axiom to imported terms: the separation of the LRMoo levels (work, expression, manifestation, item) is expressed by disjointness between RTFO classes and checked on the data by the shapes rs:WEMI_F1, rs:WEMI_F2 and rs:WEMI_F3."
+        "@value": "The OWL axioms describe the model and let a reasoner detect inconsistencies; data completeness is checked by the SHACL shapes (rtfo-shapes.ttl), since under the open-world assumption missing data is not an error."
       },
       {
         "@language": "it",
